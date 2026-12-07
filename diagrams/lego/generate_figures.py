@@ -130,19 +130,17 @@ def build_fig_01() -> SvgScene:
     # dimensions
     s.dimension(P(0, W, 0), P(0, W, H), "9.6 mm", offset=14, tone="muted")
     zt = H + 0.21  # top face of studs
-    x_dim, x_ext = -0.36, -0.46
-    for sy in (0.5, 1.5):
-        line(s, "annotations", P(0.5, sy - 0.11, zt), P(0.5, sy + 0.11, zt),
-             stroke=INK["muted"], sw=DETAIL, extra='data-role="dim-ext"')
-        line(s, "annotations", P(0.5 + 0.11, sy, zt), P(x_ext, sy, zt),
-             stroke=INK["muted"], sw=DETAIL, extra='data-role="dim-ext"')
-    a_dim, b_dim = P(x_dim, 0.5, zt), P(x_dim, 1.5, zt)
-    line(s, "annotations", a_dim, b_dim, stroke=INK["muted"], sw=EDGE, extra='data-role="dim"')
-    for sy in (0.5, 1.5):
-        line(s, "annotations", P(x_dim - 0.08, sy, zt), P(x_dim + 0.08, sy, zt),
-             stroke=INK["muted"], sw=EDGE, extra='data-role="dim"')
-    pitch_mid = ((a_dim[0] + b_dim[0]) / 2, (a_dim[1] + b_dim[1]) / 2)
-    s.label(pitch_mid[0] - 14, pitch_mid[1] - 4, "8.0 mm stud pitch", cls="ms-lbl", anchor="end", role="dim-text")
+    s.iso_dimension(
+        cam,
+        (0.5, 0.5, zt),
+        (0.5, 1.5, zt),
+        "8.0 mm stud pitch",
+        ext_axis=(-1, 0, 0),
+        offset=0.86,
+        overshoot=0.10,
+        tone="muted",
+        center_marks=True,
+    )
 
     right = P(L, 0, 0)[0] + 28
     s.set_rails(right=right)

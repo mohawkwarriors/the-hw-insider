@@ -19,6 +19,7 @@ from pathlib import Path
 KIT_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_article import parse_frontmatter, slugify  # noqa: E402
+from build_site import load_site_config  # noqa: E402
 
 
 def _next_issue_number() -> int:
@@ -62,6 +63,9 @@ def main() -> int:
         print(f"Error: '{slug}' already exists. Pass --force to overwrite.", file=sys.stderr)
         return 1
 
+    site_cfg = load_site_config(KIT_ROOT / "site.yaml")
+    pub_title = str(site_cfg.get("site", {}).get("title") or "THE HW INSIDER").strip()
+    manual_name = pub_title.upper()
     num = _next_issue_number()
     today = datetime.now().strftime("%Y-%m-%d")
     year = today[:4]
@@ -76,7 +80,7 @@ date: {today}
 status: draft
 tags: {args.tags}
 hero_figure: FIG_001
-manual: HARDWARE BLUEPRINT
+manual: {manual_name}
 byline_line1: A technical reference monograph on physical craft.
 byline_line2: Issue {num:02d} · {args.title}
 version: v1.0
@@ -109,7 +113,7 @@ OUT: State the underlying physics, tooling, or tolerance bottleneck in two direc
 """
 
     gen_tpl = f'''#!/usr/bin/env python3
-"""Generate v4 figures for Issue {num:02d} — {args.title}."""
+"""Generate v4.1 figures for Issue {num:02d} — {args.title}."""
 
 from __future__ import annotations
 
@@ -120,12 +124,10 @@ KIT_ROOT = Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(KIT_ROOT / "scripts"))
 
 from iso_draw import (  # noqa: E402
-    INK,
-    STROKE,
     IsoCamera,
     SvgScene,
     draw_iso_box,
-    fmt,
+    run_figure_builders,
 )
 
 OUT_DIR = Path(__file__).resolve().parent
@@ -144,26 +146,14 @@ def build_fig_01() -> SvgScene:
     pt_sub = cam.p(0.0, 2.4, 0.22)
     s.callout(pt_top, "focal component", side="right", y=pt_top[1] - 18, tone="blue")
     s.callout(pt_sub, "neutral housing", side="left", y=pt_sub[1] + 10, tone="ink")
+    s.iso_dimension(cam, (2.4, 0.0, 0.0), (2.4, 2.4, 0.0), "24.0 mm", ext_axis=(1, 0, 0), offset=0.45, tone="muted")
 
     s.auto_center()
     return s
 
 
 def main() -> int:
-    builders = [
-        ("fig-01-overview.svg", build_fig_01),
-    ]
-    issues = []
-    for fname, fn in builders:
-        scene = fn()
-        errs = scene.check_label_overlaps()
-        be, bw = scene.check_bounds()
-        errs.extend(be)
-        errs.extend(bw)
-        (OUT_DIR / fname).write_text(scene.render(), encoding="utf-8")
-        print(f"Generated {{fname}} (tier {{scene.tier}}) -> {{'OK' if not errs else 'FAIL'}}")
-        issues.extend(f"{{fname}}: {{e}}" for e in errs)
-    return 1 if issues else 0
+    return run_figure_builders(OUT_DIR, [("fig-01-overview.svg", build_fig_01)])
 
 
 if __name__ == "__main__":

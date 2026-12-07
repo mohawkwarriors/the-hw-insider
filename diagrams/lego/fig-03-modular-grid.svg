@@ -17,7 +17,7 @@
     <text x="129" y="22" text-anchor="middle" class="ms-lbl-ink" data-role="heading">0.2 mm play gap</text>
     <text x="412" y="22" text-anchor="middle" class="ms-lbl-blue" data-role="heading">5 bricks = 6 studs</text>
   </g>
-  <g data-auto-center="true" transform="translate(9.53, 0.61)">
+  <g data-auto-center="true" transform="translate(9.53, -0.89)">
   <g data-layer="guides_back">
     <rect x="118" y="110" width="22" height="84" fill="#2563eb" stroke="none" fill-opacity="0.08"/>
     <line x1="129" y1="90" x2="129" y2="202" stroke="#94a3b8" stroke-width="0.5" stroke-dasharray="3 3"/>
@@ -51,7 +51,7 @@
     <line x1="118" y1="107.5" x2="118" y2="76.5" stroke="#2563eb" stroke-width="0.5" data-role="dim-ext" />
     <line x1="140" y1="107.5" x2="140" y2="76.5" stroke="#2563eb" stroke-width="0.5" data-role="dim-ext" />
     <line x1="118" y1="80" x2="140" y2="80" stroke="#2563eb" stroke-width="0.75" marker-start="url(#l3-tick-blue)" marker-end="url(#l3-tick-blue)" data-role="dim" />
-    <text x="129" y="73" text-anchor="middle" class="ms-lbl-blue" data-role="dim-text">0.2 mm (0.1 / side)</text>
+    <text x="129" y="70" text-anchor="middle" class="ms-lbl-blue" data-role="dim-text">0.2 mm (0.1 / side)</text>
     <text x="129" y="221" text-anchor="middle" class="ms-lbl-muted" data-role="label">no bind on long walls</text>
     <line x1="486.5" y1="50" x2="501.5" y2="50" stroke="#2563eb" stroke-width="0.5" data-role="dim-ext" />
     <line x1="486.5" y1="194" x2="501.5" y2="194" stroke="#2563eb" stroke-width="0.5" data-role="dim-ext" />
@@ -60,7 +60,7 @@
     <line x1="340" y1="196.5" x2="340" y2="209.5" stroke="#2563eb" stroke-width="0.5" data-role="dim-ext" />
     <line x1="484" y1="196.5" x2="484" y2="209.5" stroke="#2563eb" stroke-width="0.5" data-role="dim-ext" />
     <line x1="340" y1="206" x2="484" y2="206" stroke="#2563eb" stroke-width="0.75" marker-start="url(#l3-tick-blue)" marker-end="url(#l3-tick-blue)" data-role="dim" />
-    <text x="412" y="221" text-anchor="middle" class="ms-lbl-blue" data-role="dim-text">6 × 8.0 = 48.0 mm</text>
+    <text x="412" y="224" text-anchor="middle" class="ms-lbl-blue" data-role="dim-text">6 × 8.0 = 48.0 mm</text>
     <path d="M 340,64.4 L 322,64.4" fill="none" stroke="#2563eb" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#l3-dot-blue)" />
     <text x="316" y="68.3" text-anchor="end" class="ms-lbl-blue" data-role="callout">3 × 3.2 mm</text>
   </g>

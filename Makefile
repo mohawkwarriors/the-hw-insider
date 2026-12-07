@@ -16,10 +16,17 @@ help:
 	@echo "  make clean         Remove generated site/ and figure hash cache"
 
 lint:
+	python3 scripts/test_guardrails.py
 	@for dir in diagrams/*/; do \
 		if [ -f "$${dir}generate_figures.py" ]; then \
 			echo "Checking $$dir..."; \
 			python3 scripts/figure_lint.py "$$dir" || exit 1; \
+		fi; \
+	done
+	@for page in site/issues/*/index.html; do \
+		if [ -f "$$page" ]; then \
+			echo "Checking $$page..."; \
+			python3 scripts/figure_lint.py "$$page" || exit 1; \
 		fi; \
 	done
 

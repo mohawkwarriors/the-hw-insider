@@ -791,11 +791,11 @@ def build_site(
         if not skip_lint:
             for ddir in diag_dirs:
                 if ddir not in linted_dirs:
-                    errs = figure_lint.run(ddir)
+                    errs = figure_lint.run(ddir, static_only=True)
                     if errs:
                         for e in errs:
                             print(f"  [LINT FAIL] {e}", file=sys.stderr)
-                        raise RuntimeError(f"Figure lint failed on {ddir.relative_to(KIT_ROOT)}")
+                        raise RuntimeError(f"Static figure lint failed on {ddir.relative_to(KIT_ROOT)}")
                     linted_dirs.add(ddir)
         raw_items.append({"md_path": md_path, "meta": meta, "body": body, "slug": slug})
 
@@ -877,6 +877,12 @@ def build_site(
         html_path.write_text(item["html"], encoding="utf-8")
         (issue_dir / "newsletter.md").write_text(item["nl_md"], encoding="utf-8")
         (issue_dir / "newsletter.html").write_text(item["nl_html"], encoding="utf-8")
+        if not skip_lint:
+            errs = figure_lint.run(html_path)
+            if errs:
+                for e in errs:
+                    print(f"  [LINT FAIL] {e}", file=sys.stderr)
+                raise RuntimeError(f"Rendered figure lint failed on {html_path.relative_to(KIT_ROOT)}")
 
         # Export 2x retina PNGs (hash-cached)
         fig_dir = issue_dir / "figures"

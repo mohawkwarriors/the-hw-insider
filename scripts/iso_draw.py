@@ -17,6 +17,7 @@ import math
 import re
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass, field
+from pathlib import Path
 from typing import Callable, Dict, List, Sequence, Tuple
 
 COS30 = math.cos(math.radians(30.0))  # 0.8660254037844387
@@ -282,6 +283,26 @@ class LabelBox:
     y1: float
 
 
+def _validate_tone(tone: str) -> None:
+    if tone not in TONE_CLASS:
+        raise ValueError(f"Unknown tone '{tone}' (allowed: {sorted(TONE_CLASS)})")
+
+
+def _seg_dist_to_box(p: Tuple[float, float], q: Tuple[float, float], box: LabelBox, steps: int = 40) -> float:
+    """Minimum Euclidean distance between line segment p->q and axis-aligned box."""
+    md = float("inf")
+    for k in range(steps + 1):
+        t = k / steps
+        x = p[0] + (q[0] - p[0]) * t
+        y = p[1] + (q[1] - p[1]) * t
+        dx = max(box.x0 - x, 0.0, x - box.x1)
+        dy = max(box.y0 - y, 0.0, y - box.y1)
+        d = math.hypot(dx, dy)
+        if d < md:
+            md = d
+    return md
+
+
 class SvgScene:
     """Layered SVG composer with canvas tiers, heading lane, margin-rail callouts, bounds checks and auto-centering.
 
@@ -451,7 +472,8 @@ class SvgScene:
 
     def heading(self, x: float, text: str, *, tone: str = "ink", anchor: str = "middle") -> None:
         """Panel heading on the fixed header-lane baseline (identical y on every figure)."""
-        cls = TONE_CLASS.get(tone, "ms-lbl-ink")
+        _validate_tone(tone)
+        cls = TONE_CLASS[tone]
         self.headings.append(
             f'<text x="{fmt(x)}" y="{fmt(HEADER_Y)}" text-anchor="{anchor}" class="{cls}" data-role="heading">'
             f"{html.escape(text)}</text>"
@@ -470,6 +492,7 @@ class SvgScene:
         layer: str = "annotations",
     ) -> None:
         """Margin-rail callout: anchor dot on target -> one straight run -> horizontal stub -> rail text."""
+        _validate_tone(tone)
         if side not in ("left", "right"):
             raise ValueError("callout side must be 'left' or 'right'")
         rail = self.rail_right if side == "right" else self.rail_left
@@ -488,7 +511,7 @@ class SvgScene:
         else:
             self.leader(target, elbow, end, tone=tone, layer=layer)
         anchor = "start" if side == "right" else "end"
-        self.label(rail, y + 3.9, text, cls=TONE_CLASS.get(tone, "ms-lbl"), anchor=anchor, layer=layer, role="callout")
+        self.label(rail, y + 3.9, text, cls=TONE_CLASS[tone], anchor=anchor, layer=layer, role="callout")
         if note:
             self.label(rail, y + 3.9 + 15, note, cls="ms-lbl-muted", anchor=anchor, layer=layer, role="note")
         self.callouts.append((side, y, text))
@@ -504,13 +527,22 @@ class SvgScene:
         flip: bool = False,
         layer: str = "annotations",
     ) -> None:
-        """Dimension line with extension lines + end ticks; text always sits clear of the line.
+        """Orthographic (horizontal or vertical) dimension line with extension lines, end ticks, and clear label.
 
         The dimension is offset along the left-hand normal of p1->p2 (upwards for a left-to-right
-        horizontal span). `flip=True` places it on the other side.
+        horizontal span). `flip=True` places it on the other side. For 30-degree isometric spans,
+        use `scene.iso_dimension(...)` instead.
         """
-        col = TONE_STROKE.get(tone, INK["blue"])
+        _validate_tone(tone)
+        if not text or not text.strip():
+            raise ValueError("dimension(): text must be non-empty (do not bolt a callout leader onto a blank dimension bar)")
         dx, dy = p2[0] - p1[0], p2[1] - p1[1]
+        if abs(dx) > 0.5 and abs(dy) > 0.5:
+            raise ValueError(
+                f"dimension('{text}'): sloped 2D span dx={dx:.1f}, dy={dy:.1f}; use scene.iso_dimension(cam, p1_3d, p2_3d, text, ext_axis=...) "
+                "for 3D isometric edges so extension lines follow true isometric axes"
+            )
+        col = TONE_STROKE[tone]
         ln = math.hypot(dx, dy) or 1.0
         ux, uy = dx / ln, dy / ln
         nx, ny = uy, -ux
@@ -523,21 +555,131 @@ class SvgScene:
             s1 = (q[0] + nx * 3.5, q[1] + ny * 3.5)
             self.add(layer, f'<line x1="{fmt(s0[0])}" y1="{fmt(s0[1])}" x2="{fmt(s1[0])}" y2="{fmt(s1[1])}" '
                             f'stroke="{col}" stroke-width="{fmt(STROKE["detail"])}" data-role="dim-ext" />')
-        tone_key = tone if tone in ("blue", "muted", "defect") else "blue"
+        tone_key = tone if tone in ("blue", "muted", "defect") else "muted"
         self.add(layer, f'<line x1="{fmt(a[0])}" y1="{fmt(a[1])}" x2="{fmt(b[0])}" y2="{fmt(b[1])}" stroke="{col}" '
                         f'stroke-width="{fmt(STROKE["edge"])}" marker-start="url(#{self.prefix}-tick-{tone_key})" '
                         f'marker-end="url(#{self.prefix}-tick-{tone_key})" data-role="dim" />')
         mx, my = (a[0] + b[0]) / 2, (a[1] + b[1]) / 2
-        gap = 7.0
-        if abs(nx) < 0.4:  # mostly horizontal dimension -> centred text above/below
+        if abs(nx) < 0.4:  # horizontal dimension -> clear extension overshoot + ascenders/descenders
+            gap = 10.0
             anchor = "middle"
             ty = my - gap if ny < 0 else my + gap + 8.0
             tx = mx
-        else:              # mostly vertical -> text beside the line
+        else:              # vertical dimension -> text beside the line
+            gap = 7.0
             anchor = "start" if nx > 0 else "end"
             tx = mx + (gap if nx > 0 else -gap)
             ty = my + 3.9
-        self.label(tx, ty, text, cls=TONE_CLASS.get(tone, "ms-lbl-blue"), anchor=anchor, layer=layer, role="dim-text")
+        self.label(tx, ty, text, cls=TONE_CLASS[tone], anchor=anchor, layer=layer, role="dim-text")
+
+    def iso_dimension(
+        self,
+        cam: IsoCamera,
+        p1_3d: Tuple[float, float, float],
+        p2_3d: Tuple[float, float, float],
+        text: str,
+        *,
+        ext_axis: Tuple[float, float, float],
+        offset: float = 0.86,
+        overshoot: float = 0.10,
+        tone: str = "muted",
+        center_marks: bool = False,
+        mark_size: float = 0.11,
+        label_side: str = "auto",
+        label_gap: float = 9.0,
+        layer: str = "annotations",
+    ) -> Tuple[float, float]:
+        """True 30-degree isometric dimension projected along a principal 3D axis with collinear ticks."""
+        _validate_tone(tone)
+        if not text or not text.strip():
+            raise ValueError("iso_dimension(): text must be non-empty")
+        if offset <= 0:
+            raise ValueError("iso_dimension(): offset must be > 0")
+        if overshoot < 0:
+            raise ValueError("iso_dimension(): overshoot must be >= 0")
+
+        dv = (p2_3d[0] - p1_3d[0], p2_3d[1] - p1_3d[1], p2_3d[2] - p1_3d[2])
+        if len([c for c in dv if abs(c) > 1e-6]) != 1:
+            raise ValueError(f"iso_dimension('{text}'): p1_3d -> p2_3d must align with one principal axis (dv={dv})")
+        span_len = math.hypot(*dv)
+        u = (dv[0] / span_len, dv[1] / span_len, dv[2] / span_len)
+
+        nz_ext = [i for i, c in enumerate(ext_axis) if abs(c) > 1e-6]
+        if len(nz_ext) != 1:
+            raise ValueError(f"iso_dimension('{text}'): ext_axis must have exactly one non-zero component (got {ext_axis})")
+        elen = abs(ext_axis[nz_ext[0]])
+        e = (ext_axis[0] / elen, ext_axis[1] / elen, ext_axis[2] / elen)
+        if abs(u[0] * e[0] + u[1] * e[1] + u[2] * e[2]) > 1e-6:
+            raise ValueError(f"iso_dimension('{text}'): ext_axis {ext_axis} must be orthogonal to span {dv}")
+
+        def add3(pt: Tuple[float, float, float], k: float, vec: Tuple[float, float, float]) -> Tuple[float, float, float]:
+            return (pt[0] + k * vec[0], pt[1] + k * vec[1], pt[2] + k * vec[2])
+
+        col = TONE_STROKE[tone]
+        ext_segs: List[Tuple[Tuple[float, float], Tuple[float, float]]] = []
+        for pt in (p1_3d, p2_3d):
+            if center_marks:
+                ca = cam.p(*add3(pt, -mark_size, u))
+                cb = cam.p(*add3(pt, mark_size, u))
+                self.add(layer, f'<line x1="{fmt(ca[0])}" y1="{fmt(ca[1])}" x2="{fmt(cb[0])}" y2="{fmt(cb[1])}" '
+                                f'stroke="{col}" stroke-width="{fmt(STROKE["detail"])}" data-role="dim-ext" />')
+                ea = cam.p(*add3(pt, -mark_size, e))
+            else:
+                ea = cam.p(*add3(pt, 2.5 / cam.scale, e))
+            eb = cam.p(*add3(pt, offset + overshoot, e))
+            self.add(layer, f'<line x1="{fmt(ea[0])}" y1="{fmt(ea[1])}" x2="{fmt(eb[0])}" y2="{fmt(eb[1])}" '
+                            f'stroke="{col}" stroke-width="{fmt(STROKE["detail"])}" data-role="dim-ext" />')
+            ext_segs.append((ea, eb))
+
+        a = cam.p(*add3(p1_3d, offset, e))
+        b = cam.p(*add3(p2_3d, offset, e))
+        self.add(layer, f'<line x1="{fmt(a[0])}" y1="{fmt(a[1])}" x2="{fmt(b[0])}" y2="{fmt(b[1])}" '
+                        f'stroke="{col}" stroke-width="{fmt(STROKE["edge"])}" data-role="dim" />')
+
+        tick_3d = 3.8 / cam.scale
+        for pt in (p1_3d, p2_3d):
+            dim_pt = add3(pt, offset, e)
+            ta = cam.p(*add3(dim_pt, -tick_3d, e))
+            tb = cam.p(*add3(dim_pt, tick_3d, e))
+            self.add(layer, f'<line x1="{fmt(ta[0])}" y1="{fmt(ta[1])}" x2="{fmt(tb[0])}" y2="{fmt(tb[1])}" '
+                            f'stroke="{col}" stroke-width="{fmt(STROKE["edge"])}" data-role="dim" />')
+
+        mx, my = (a[0] + b[0]) / 2.0, (a[1] + b[1]) / 2.0
+        p0s = cam.p(0.0, 0.0, 0.0)
+        pes = cam.p(*e)
+        vx, vy = pes[0] - p0s[0], pes[1] - p0s[1]
+        vlen = math.hypot(vx, vy) or 1.0
+        edx, edy = vx / vlen, vy / vlen
+
+        if label_side == "left":
+            anchor = "end"
+        elif label_side == "right":
+            anchor = "start"
+        elif edx < -0.25:
+            anchor = "end"
+        elif edx > 0.25:
+            anchor = "start"
+        else:
+            anchor = "middle"
+
+        y_bias = 3.9 if abs(edy) < 0.25 else (0.0 if edy < 0 else 8.0)
+        tx, ty = mx + edx * label_gap, my + edy * label_gap + y_bias
+        push = label_gap
+        while push <= 48.0:
+            cand_x = mx + edx * push
+            cand_y = my + edy * push + y_bias
+            cand_box = self._text_box(cand_x, cand_y, text, anchor)
+            clear = all(
+                _seg_dist_to_box(seg_a, seg_b, cand_box) >= label_gap
+                for seg_a, seg_b in ((a, b), ext_segs[0], ext_segs[1])
+            )
+            tx, ty = cand_x, cand_y
+            if clear:
+                break
+            push += 2.0
+
+        self.label(tx, ty, text, cls=TONE_CLASS[tone], anchor=anchor, layer=layer, role="dim-text")
+        return (mx, my)
 
     # ------------------------------------------------------------ geometry qa
     def compute_bounds(self, *, include_headings: bool = True) -> Tuple[float, float, float, float]:
@@ -756,6 +898,11 @@ class SvgScene:
                     issues.append(f"Callouts '{t0}' and '{t1}' on {side} rail only {y1 - y0:.0f} apart (< {CALLOUT_MIN_DY:.0f})")
         return issues
 
+    def validate(self) -> List[str]:
+        """Run all construction-time overlap and bounds gates -> combined issue list."""
+        errs, warns = self.check_bounds()
+        return self.check_label_overlaps() + errs + warns
+
     def render(self, extra_svg_attrs: str = "") -> str:
         defs_block = "\n    ".join(self.defs)
         body_parts = []
@@ -780,6 +927,40 @@ class SvgScene:
             f"{body}\n"
             f"</svg>\n"
         )
+
+
+def run_figure_builders(
+    out_dir: Path,
+    builders: Sequence[Tuple[str, Callable[[], SvgScene]]],
+    *,
+    extra_attrs: Dict[str, str] | None = None,
+) -> int:
+    """Execute figure builders, validate geometry/labels/bounds, write SVGs, and return exit code."""
+    out_dir.mkdir(parents=True, exist_ok=True)
+    all_issues: List[str] = []
+    for fname, fn in builders:
+        try:
+            scene = fn()
+        except ValueError as exc:
+            print(f"FAILED {fname}: {exc}")
+            all_issues.append(f"{fname}: {exc}")
+            continue
+        issues = scene.validate()
+        x0, y0, x1, y1 = scene.compute_bounds()
+        attr = (extra_attrs or {}).get(fname, "")
+        (out_dir / fname).write_text(scene.render(extra_svg_attrs=attr), encoding="utf-8")
+        print(
+            f"Generated {fname} (tier {scene.tier or '-'} {scene.width}x{scene.height}, "
+            f"L={x0:.0f} R={scene.width - x1:.0f} T={y0:.0f} B={scene.height - y1:.0f}) -> "
+            f"{'OK' if not issues else f'FAIL ({len(issues)})'}"
+        )
+        for iss in issues:
+            print(f"  [ERROR] {iss}")
+            all_issues.append(f"{fname}: {iss}")
+    if all_issues:
+        print(f"Found {len(all_issues)} layout issue(s).")
+        return 1
+    return 0
 
 
 # ==========================================================================

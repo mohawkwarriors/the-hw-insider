@@ -8,20 +8,20 @@
     "width_px": 1456,
     "height_px": 932,
     "opaque_paper_bg": true,
-    "bytes": 124095,
+    "bytes": 123639,
     "framing": {
       "viewBox": [
         680,
         300
       ],
       "margins": {
-        "left": 100.3,
-        "right": 99.8,
+        "left": 100.8,
+        "right": 100.3,
         "top": 12,
-        "bottom": 21.9
+        "bottom": 20.3
       },
       "hDelta": 0.5,
-      "vDelta": 9.9,
+      "vDelta": 8.3,
       "asymmetric": false
     }
   },
@@ -60,7 +60,7 @@
     "width_px": 1456,
     "height_px": 818,
     "opaque_paper_bg": true,
-    "bytes": 84728,
+    "bytes": 84842,
     "framing": {
       "viewBox": [
         680,
@@ -70,10 +70,10 @@
         "left": 49.5,
         "right": 51.4,
         "top": 12,
-        "bottom": 14.4
+        "bottom": 12.9
       },
       "hDelta": 1.9,
-      "vDelta": 2.4,
+      "vDelta": 0.9,
       "asymmetric": false
     }
   },
