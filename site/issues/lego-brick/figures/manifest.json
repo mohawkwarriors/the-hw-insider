@@ -8,20 +8,20 @@
     "width_px": 1456,
     "height_px": 932,
     "opaque_paper_bg": true,
-    "bytes": 122175,
+    "bytes": 124095,
     "framing": {
       "viewBox": [
         680,
         300
       ],
       "margins": {
-        "left": 89.3,
-        "right": 88.8,
+        "left": 100.3,
+        "right": 99.8,
         "top": 12,
-        "bottom": 21.5
+        "bottom": 21.9
       },
       "hDelta": 0.5,
-      "vDelta": 9.5,
+      "vDelta": 9.9,
       "asymmetric": false
     }
   },

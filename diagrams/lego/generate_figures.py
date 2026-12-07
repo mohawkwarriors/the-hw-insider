@@ -129,16 +129,23 @@ def build_fig_01() -> SvgScene:
 
     # dimensions
     s.dimension(P(0, W, 0), P(0, W, H), "9.6 mm", offset=14, tone="muted")
-    p1, p2 = P(0, 0.5, H), P(0, 1.5, H)
-    s.dimension(p1, p2, "", offset=22, tone="blue", flip=True)  # text goes on the rail (sloped dim)
-    dx, dy = p2[0] - p1[0], p2[1] - p1[1]
-    ln = math.hypot(dx, dy)
-    nx, ny = -dy / ln, dx / ln
-    pitch_mid = ((p1[0] + p2[0]) / 2 + nx * 22, (p1[1] + p2[1]) / 2 + ny * 22)
+    zt = H + 0.21  # top face of studs
+    x_dim, x_ext = -0.36, -0.46
+    for sy in (0.5, 1.5):
+        line(s, "annotations", P(0.5, sy - 0.11, zt), P(0.5, sy + 0.11, zt),
+             stroke=INK["muted"], sw=DETAIL, extra='data-role="dim-ext"')
+        line(s, "annotations", P(0.5 + 0.11, sy, zt), P(x_ext, sy, zt),
+             stroke=INK["muted"], sw=DETAIL, extra='data-role="dim-ext"')
+    a_dim, b_dim = P(x_dim, 0.5, zt), P(x_dim, 1.5, zt)
+    line(s, "annotations", a_dim, b_dim, stroke=INK["muted"], sw=EDGE, extra='data-role="dim"')
+    for sy in (0.5, 1.5):
+        line(s, "annotations", P(x_dim - 0.08, sy, zt), P(x_dim + 0.08, sy, zt),
+             stroke=INK["muted"], sw=EDGE, extra='data-role="dim"')
+    pitch_mid = ((a_dim[0] + b_dim[0]) / 2, (a_dim[1] + b_dim[1]) / 2)
+    s.label(pitch_mid[0] - 14, pitch_mid[1] - 4, "8.0 mm stud pitch", cls="ms-lbl", anchor="end", role="dim-text")
 
     right = P(L, 0, 0)[0] + 28
-    s.set_rails(left=pitch_mid[0] - 40, right=right)
-    s.callout(pitch_mid, "8.0 mm stud pitch", side="left", y=pitch_mid[1], tone="blue")
+    s.set_rails(right=right)
     a_rim = math.radians(-45)
     stud_top = P(1.5 + 0.30 * math.cos(a_rim), 0.5 + 0.30 * math.sin(a_rim), H + 0.21)
     s.callout(stud_top, "Ø 4.8 mm stud", side="right", y=stud_top[1] - 20, tone="blue")
