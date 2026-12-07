@@ -1,0 +1,115 @@
+<svg class="ms-svg" viewBox="0 0 680 240" data-tier="S" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="True-scale orthographic section: 15 and 30 micrometre DualSense icons next to a 70 micrometre human hair resting on the same datum.">
+  <defs>
+    <marker id="f3-dot" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.2" markerHeight="4.2"><circle cx="4" cy="4" r="2.2" fill="#687080" /></marker>
+    <marker id="f3-dot-ink" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.2" markerHeight="4.2"><circle cx="4" cy="4" r="2.2" fill="#565e6d" /></marker>
+    <marker id="f3-dot-blue" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.4" markerHeight="4.4"><circle cx="4" cy="4" r="2.3" fill="#2563eb" /></marker>
+    <marker id="f3-dot-defect" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.4" markerHeight="4.4"><circle cx="4" cy="4" r="2.3" fill="#b93815" /></marker>
+    <marker id="f3-arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#2563eb" /></marker>
+    <marker id="f3-arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#687080" /></marker>
+    <marker id="f3-arr-defect" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#b93815" /></marker>
+    <marker id="f3-tick-blue" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#2563eb" stroke-width="1" /></marker>
+    <marker id="f3-tick-muted" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#687080" stroke-width="1" /></marker>
+    <marker id="f3-tick-defect" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#b93815" stroke-width="1" /></marker>
+    <pattern id="f3-hatch-steel" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fbfcfd" /><line x1="0" y1="0" x2="0" y2="6" stroke="#cfd5e2" stroke-width="0.5" /></pattern>
+    <pattern id="f3-stipple-abs" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#f5f8ff" /><circle cx="1.8" cy="1.8" r="0.55" fill="#93b4e8" opacity="0.55" /><circle cx="5.2" cy="5.2" r="0.55" fill="#93b4e8" opacity="0.45" /></pattern>
+  </defs>
+  <g data-auto-center="true" transform="translate(-7.18, 4)">
+  <g data-layer="substrate">
+    <line x1="128" y1="180" x2="578" y2="180" stroke="#11141a" stroke-width="1.25" stroke-linecap="round" />
+    <rect x="128" y="180" width="450" height="12" fill="url(#f3-stipple-abs)" stroke="none" />
+  </g>
+  <g data-layer="mid_relief">
+    <polygon points="150,180 151.6,150 204.4,150 206,180" fill="#f4f6f9" stroke="#11141a" stroke-width="1.25" stroke-linejoin="round" />
+    <polygon points="266,180 267.6,150 344.4,150 346,180" fill="#f4f6f9" stroke="#11141a" stroke-width="1.25" stroke-linejoin="round" />
+    <circle cx="492" cy="110" r="70" fill="#f4f6f9" stroke="none" />
+    <circle cx="452" cy="160" r="0.44" fill="#94a3b8" opacity="0.55" />
+    <circle cx="462" cy="150" r="0.44" fill="#94a3b8" opacity="0.55" />
+    <circle cx="462" cy="160" r="0.53" fill="#94a3b8" opacity="0.55" />
+    <circle cx="472" cy="140" r="0.44" fill="#94a3b8" opacity="0.55" />
+    <circle cx="472" cy="150" r="0.53" fill="#94a3b8" opacity="0.55" />
+    <circle cx="472" cy="160" r="0.62" fill="#94a3b8" opacity="0.55" />
+    <circle cx="472" cy="170" r="0.71" fill="#94a3b8" opacity="0.55" />
+    <circle cx="482" cy="130" r="0.44" fill="#94a3b8" opacity="0.55" />
+    <circle cx="482" cy="140" r="0.53" fill="#94a3b8" opacity="0.55" />
+    <circle cx="482" cy="150" r="0.62" fill="#94a3b8" opacity="0.55" />
+    <circle cx="482" cy="160" r="0.71" fill="#94a3b8" opacity="0.55" />
+    <circle cx="482" cy="170" r="0.8" fill="#94a3b8" opacity="0.55" />
+    <circle cx="492" cy="120" r="0.44" fill="#94a3b8" opacity="0.55" />
+    <circle cx="492" cy="130" r="0.53" fill="#94a3b8" opacity="0.55" />
+    <circle cx="492" cy="140" r="0.62" fill="#94a3b8" opacity="0.55" />
+    <circle cx="492" cy="150" r="0.71" fill="#94a3b8" opacity="0.55" />
+    <circle cx="492" cy="160" r="0.8" fill="#94a3b8" opacity="0.55" />
+    <circle cx="492" cy="170" r="0.89" fill="#94a3b8" opacity="0.55" />
+    <circle cx="502" cy="110" r="0.44" fill="#94a3b8" opacity="0.55" />
+    <circle cx="502" cy="120" r="0.53" fill="#94a3b8" opacity="0.55" />
+    <circle cx="502" cy="130" r="0.62" fill="#94a3b8" opacity="0.55" />
+    <circle cx="502" cy="140" r="0.71" fill="#94a3b8" opacity="0.55" />
+    <circle cx="502" cy="150" r="0.8" fill="#94a3b8" opacity="0.55" />
+    <circle cx="502" cy="160" r="0.89" fill="#94a3b8" opacity="0.55" />
+    <circle cx="502" cy="170" r="0.97" fill="#94a3b8" opacity="0.55" />
+    <circle cx="512" cy="100" r="0.44" fill="#94a3b8" opacity="0.55" />
+    <circle cx="512" cy="110" r="0.53" fill="#94a3b8" opacity="0.55" />
+    <circle cx="512" cy="120" r="0.62" fill="#94a3b8" opacity="0.55" />
+    <circle cx="512" cy="130" r="0.71" fill="#94a3b8" opacity="0.55" />
+    <circle cx="512" cy="140" r="0.8" fill="#94a3b8" opacity="0.55" />
+    <circle cx="512" cy="150" r="0.89" fill="#94a3b8" opacity="0.55" />
+    <circle cx="512" cy="160" r="0.97" fill="#94a3b8" opacity="0.55" />
+    <circle cx="512" cy="170" r="1.06" fill="#94a3b8" opacity="0.55" />
+    <circle cx="522" cy="90" r="0.44" fill="#94a3b8" opacity="0.55" />
+    <circle cx="522" cy="100" r="0.53" fill="#94a3b8" opacity="0.55" />
+    <circle cx="522" cy="110" r="0.62" fill="#94a3b8" opacity="0.55" />
+    <circle cx="522" cy="120" r="0.71" fill="#94a3b8" opacity="0.55" />
+    <circle cx="522" cy="130" r="0.8" fill="#94a3b8" opacity="0.55" />
+    <circle cx="522" cy="140" r="0.89" fill="#94a3b8" opacity="0.55" />
+    <circle cx="522" cy="150" r="0.97" fill="#94a3b8" opacity="0.55" />
+    <circle cx="522" cy="160" r="1.06" fill="#94a3b8" opacity="0.55" />
+    <circle cx="532" cy="80" r="0.44" fill="#94a3b8" opacity="0.55" />
+    <circle cx="532" cy="90" r="0.53" fill="#94a3b8" opacity="0.55" />
+    <circle cx="532" cy="100" r="0.62" fill="#94a3b8" opacity="0.55" />
+    <circle cx="532" cy="110" r="0.71" fill="#94a3b8" opacity="0.55" />
+    <circle cx="532" cy="120" r="0.8" fill="#94a3b8" opacity="0.55" />
+    <circle cx="532" cy="130" r="0.89" fill="#94a3b8" opacity="0.55" />
+    <circle cx="532" cy="140" r="0.97" fill="#94a3b8" opacity="0.55" />
+    <circle cx="532" cy="150" r="1.06" fill="#94a3b8" opacity="0.55" />
+    <circle cx="532" cy="160" r="1.15" fill="#94a3b8" opacity="0.55" />
+    <circle cx="542" cy="70" r="0.44" fill="#94a3b8" opacity="0.55" />
+    <circle cx="542" cy="80" r="0.53" fill="#94a3b8" opacity="0.55" />
+    <circle cx="542" cy="90" r="0.62" fill="#94a3b8" opacity="0.55" />
+    <circle cx="542" cy="100" r="0.71" fill="#94a3b8" opacity="0.55" />
+    <circle cx="542" cy="110" r="0.8" fill="#94a3b8" opacity="0.55" />
+    <circle cx="542" cy="120" r="0.89" fill="#94a3b8" opacity="0.55" />
+    <circle cx="542" cy="130" r="0.97" fill="#94a3b8" opacity="0.55" />
+    <circle cx="542" cy="140" r="1.06" fill="#94a3b8" opacity="0.55" />
+    <circle cx="542" cy="150" r="1.15" fill="#94a3b8" opacity="0.55" />
+    <circle cx="552" cy="90" r="0.71" fill="#94a3b8" opacity="0.55" />
+    <circle cx="552" cy="100" r="0.8" fill="#94a3b8" opacity="0.55" />
+    <circle cx="552" cy="110" r="0.89" fill="#94a3b8" opacity="0.55" />
+    <circle cx="552" cy="120" r="0.97" fill="#94a3b8" opacity="0.55" />
+    <circle cx="552" cy="130" r="1.06" fill="#94a3b8" opacity="0.55" />
+    <circle cx="492" cy="110" r="70" fill="none" stroke="#11141a" stroke-width="1.25" />
+  </g>
+  <g data-layer="upper_relief">
+    <polygon points="286,150 287.6,120 324.4,120 326,150" fill="#ddebfd" stroke="#2563eb" stroke-width="1.25" stroke-linejoin="round" />
+  </g>
+  <g data-layer="annotations">
+    <line x1="147.5" y1="180" x2="134.5" y2="180" stroke="#687080" stroke-width="0.5" data-role="dim-ext" />
+    <line x1="147.5" y1="150" x2="134.5" y2="150" stroke="#687080" stroke-width="0.5" data-role="dim-ext" />
+    <line x1="138" y1="180" x2="138" y2="150" stroke="#687080" stroke-width="0.75" marker-start="url(#f3-tick-muted)" marker-end="url(#f3-tick-muted)" data-role="dim" />
+    <text x="131" y="168.9" text-anchor="end" class="ms-lbl" data-role="dim-text">15 µm</text>
+    <line x1="285.1" y1="180" x2="250.5" y2="180" stroke="#2563eb" stroke-width="0.5" data-role="dim-ext" />
+    <line x1="285.1" y1="120" x2="250.5" y2="120" stroke="#2563eb" stroke-width="0.5" data-role="dim-ext" />
+    <line x1="254" y1="180" x2="254" y2="120" stroke="#2563eb" stroke-width="0.75" marker-start="url(#f3-tick-blue)" marker-end="url(#f3-tick-blue)" data-role="dim" />
+    <text x="247" y="153.9" text-anchor="end" class="ms-lbl-blue" data-role="dim-text">30 µm</text>
+    <line x1="489.5" y1="180" x2="404.5" y2="180" stroke="#687080" stroke-width="0.5" data-role="dim-ext" />
+    <line x1="489.5" y1="40" x2="404.5" y2="40" stroke="#687080" stroke-width="0.5" data-role="dim-ext" />
+    <line x1="408" y1="180" x2="408" y2="40" stroke="#687080" stroke-width="0.75" marker-start="url(#f3-tick-muted)" marker-end="url(#f3-tick-muted)" data-role="dim" />
+    <text x="401" y="113.9" text-anchor="end" class="ms-lbl" data-role="dim-text">Ø 70 µm</text>
+    <path d="M 184,150 L 140,128 L 126,128" fill="none" stroke="#687080" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#f3-dot)" />
+    <text x="120" y="131.9" text-anchor="end" class="ms-lbl" data-role="callout">base tier</text>
+    <path d="M 321.4,120 L 140,70 L 126,70" fill="none" stroke="#2563eb" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#f3-dot-blue)" />
+    <text x="120" y="73.9" text-anchor="end" class="ms-lbl-blue" data-role="callout">stacked icon</text>
+    <path d="M 562,110 L 582,110" fill="none" stroke="#565e6d" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#f3-dot-ink)" />
+    <text x="588" y="113.9" text-anchor="start" class="ms-lbl-ink" data-role="callout">human hair</text>
+  </g>
+  </g>
+</svg>

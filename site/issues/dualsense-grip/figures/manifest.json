@@ -1,0 +1,158 @@
+[
+  {
+    "id": "FIG_001",
+    "file": "FIG_001.png",
+    "title": "DualSense Handle",
+    "caption": "Fig 1. Behind the matte finish sits a continuous carpet of ~40,000 PlayStation symbols molded directly into the rear ABS shell\u2014not printed, painted, or glued on afterward.",
+    "scale": 2,
+    "width_px": 1456,
+    "height_px": 890,
+    "opaque_paper_bg": true,
+    "bytes": 152173,
+    "framing": {
+      "viewBox": [
+        680,
+        300
+      ],
+      "margins": {
+        "left": 33,
+        "right": 32.6,
+        "top": 12,
+        "bottom": 32
+      },
+      "hDelta": 0.4,
+      "vDelta": 20,
+      "asymmetric": false
+    }
+  },
+  {
+    "id": "FIG_002",
+    "file": "FIG_002.png",
+    "title": "Exploded Wafer",
+    "caption": "Fig 2. An exploded isometric slice of the DualSense grip: two hand-sketched, organically rotated tiers of PlayStation icons stack at 15 \u00b5m and 30 \u00b5m above the ABS substrate so fingertips never feel a mechanical grid.",
+    "scale": 2,
+    "width_px": 1456,
+    "height_px": 1164,
+    "opaque_paper_bg": true,
+    "bytes": 194486,
+    "framing": {
+      "viewBox": [
+        680,
+        420
+      ],
+      "margins": {
+        "left": 71.2,
+        "right": 70.9,
+        "top": 28.1,
+        "bottom": 28.1
+      },
+      "hDelta": 0.3,
+      "vDelta": 0,
+      "asymmetric": false
+    }
+  },
+  {
+    "id": "FIG_003",
+    "file": "FIG_003.png",
+    "title": "Hair Scale",
+    "caption": "Fig 3. Drawn to true 1:1 height-to-width proportion: a single 70 \u00b5m circular human hair towers more than twice as high as the tallest 30 \u00b5m DualSense grip symbol.",
+    "scale": 2,
+    "width_px": 1456,
+    "height_px": 774,
+    "opaque_paper_bg": true,
+    "bytes": 80499,
+    "framing": {
+      "viewBox": [
+        680,
+        240
+      ],
+      "margins": {
+        "left": 32.3,
+        "right": 32.1,
+        "top": 44,
+        "bottom": 44
+      },
+      "hDelta": 0.2,
+      "vDelta": 0,
+      "asymmetric": false
+    }
+  },
+  {
+    "id": "FIG_004",
+    "file": "FIG_004.png",
+    "title": "Curved Mold",
+    "caption": "Fig 4. Left: projecting a flat 2D resist film onto a double-curved steel mold stretches icons along steep flanks and leaves a seam discontinuity. Right: 5-axis conformal UV mapping tilts the laser perpendicular (90\u00b0) to every local surface normal, preserving crisp 1:1 proportions everywhere.",
+    "scale": 2,
+    "width_px": 1456,
+    "height_px": 818,
+    "opaque_paper_bg": true,
+    "bytes": 165368,
+    "framing": {
+      "viewBox": [
+        680,
+        240
+      ],
+      "margins": {
+        "left": 31.9,
+        "right": 31.5,
+        "top": 12,
+        "bottom": 16.6
+      },
+      "hDelta": 0.4,
+      "vDelta": 4.6,
+      "asymmetric": false
+    }
+  },
+  {
+    "id": "FIG_005",
+    "file": "FIG_005.png",
+    "title": "Acid vs. Laser",
+    "caption": "Fig 5. 3D cutaways inside hardened tool steel. Chemical etching undercuts sideways under the resist mask, washing out micro-corners; maskless pulsed laser ablation vaporizes 3\u20135 \u00b5m per pass to sculpt both the 15 \u00b5m shelf and 30 \u00b5m pocket cleanly.",
+    "scale": 2,
+    "width_px": 1456,
+    "height_px": 816,
+    "opaque_paper_bg": true,
+    "bytes": 138136,
+    "framing": {
+      "viewBox": [
+        680,
+        240
+      ],
+      "margins": {
+        "left": 29.9,
+        "right": 29.8,
+        "top": 12,
+        "bottom": 34.9
+      },
+      "hDelta": 0.1,
+      "vDelta": 22.9,
+      "asymmetric": false
+    }
+  },
+  {
+    "id": "FIG_006",
+    "file": "FIG_006.png",
+    "title": "Mold Release",
+    "caption": "Fig 6. Scrub the cycle or toggle between an engineered 3\u00b0 draft taper and a vertical 0\u00b0 cavity wall to see how molten ABS fills the negative steel relief, solidifies, and separates cleanly on ejection.",
+    "scale": 2,
+    "width_px": 1456,
+    "height_px": 890,
+    "opaque_paper_bg": true,
+    "bytes": 108263,
+    "framing": {
+      "viewBox": [
+        680,
+        300
+      ],
+      "margins": {
+        "left": 46,
+        "right": 46,
+        "top": 12,
+        "bottom": 35
+      },
+      "hDelta": 0,
+      "vDelta": 23,
+      "asymmetric": false
+    }
+  }
+]

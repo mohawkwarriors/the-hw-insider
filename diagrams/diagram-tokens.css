@@ -1,0 +1,35 @@
+/* ==========================================================================
+   Blueprint Explainer Kit (v3) — SVG Diagram Typography & Stroke Utilities
+   Crisp smooth JetBrains Mono (400 weight) + Rotring 4-tier pen ratios.
+   ========================================================================== */
+
+svg.ms-svg {
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
+  font-weight: 400;
+  font-synthesis: none;
+  color: var(--ink, #11141a);
+  shape-rendering: geometricPrecision;
+  text-rendering: geometricPrecision;
+}
+
+svg.ms-svg text {
+  font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
+  font-weight: 400;
+  font-synthesis: none;
+}
+
+/* v4 Stroke Tiers (mirror iso_draw.STROKE; enforced by scripts/figure_lint.py) */
+.ms-sil { stroke: #11141a; stroke-width: 1.25; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+.ms-sil-blue { stroke: #2563eb; stroke-width: 1.25; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+.ms-crease { stroke: #565e6d; stroke-width: 0.75; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+.ms-crease-blue { stroke: #2563eb; stroke-width: 0.75; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+.ms-guide { stroke: #94a3b8; stroke-width: 0.5; stroke-dasharray: 2.5 2.5; fill: none; }
+.ms-leader { stroke: #687080; stroke-width: 0.6; fill: none; }
+.ms-uv { stroke: #94a3b8; stroke-width: 0.5; fill: none; }
+
+/* v4 Labels — one size (11px), tone carries meaning */
+.ms-lbl { font-size: 11px; fill: #565e6d; letter-spacing: 0.01em; }
+.ms-lbl-ink { font-size: 11px; fill: #11141a; letter-spacing: 0.01em; }
+.ms-lbl-blue { font-size: 11px; fill: #2563eb; letter-spacing: 0.01em; }
+.ms-lbl-muted { font-size: 11px; fill: #687080; letter-spacing: 0.01em; }
+.ms-lbl-defect { font-size: 11px; fill: #b93815; letter-spacing: 0.01em; }

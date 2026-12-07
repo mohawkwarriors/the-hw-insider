@@ -1,0 +1,158 @@
+[
+  {
+    "id": "FIG_001",
+    "file": "FIG_001.png",
+    "title": "2\u00d74 Brick Anatomy",
+    "caption": "Fig 1. A 30-degree isometric cutaway of the classic 2\u00d74 LEGO brick (31.8 \u00d7 15.8 \u00d7 9.6 mm): eight 4.80 mm top studs on an 8.0 mm pitch pair with three hollow 6.51 mm coupling tubes and slim 1.2 mm outer walls.",
+    "scale": 2,
+    "width_px": 1456,
+    "height_px": 932,
+    "opaque_paper_bg": true,
+    "bytes": 122175,
+    "framing": {
+      "viewBox": [
+        680,
+        300
+      ],
+      "margins": {
+        "left": 89.3,
+        "right": 88.8,
+        "top": 12,
+        "bottom": 21.5
+      },
+      "hDelta": 0.5,
+      "vDelta": 9.5,
+      "asymmetric": false
+    }
+  },
+  {
+    "id": "FIG_002",
+    "file": "FIG_002.png",
+    "title": "Hollow Shell vs. Tube Lock",
+    "caption": "Fig 2. Before 1958, studs rattled inside an empty box. Adding a central hollow tube of exact diameter 6.51 mm (8\u221a2 \u2212 4.80 mm) pinches every stud at three tangent points\u2014two outer wall ribs and one tube wall\u2014locking it against rotation and slip.",
+    "scale": 2,
+    "width_px": 1456,
+    "height_px": 818,
+    "opaque_paper_bg": true,
+    "bytes": 121411,
+    "framing": {
+      "viewBox": [
+        680,
+        240
+      ],
+      "margins": {
+        "left": 29.3,
+        "right": 29.4,
+        "top": 12,
+        "bottom": 19.3
+      },
+      "hDelta": 0.1,
+      "vDelta": 7.3,
+      "asymmetric": false
+    }
+  },
+  {
+    "id": "FIG_003",
+    "file": "FIG_003.png",
+    "title": "0.2 mm Gap & 5:6 Ratio",
+    "caption": "Fig 3. Left: shaving 0.1 mm off each exterior face leaves a deliberate 0.2 mm play gap so long walls never bind. Right: three 3.2 mm plates equal one 9.6 mm brick, and five stacked bricks (48.0 mm) match six studs across (48.0 mm) to the tenth of a millimeter.",
+    "scale": 2,
+    "width_px": 1456,
+    "height_px": 818,
+    "opaque_paper_bg": true,
+    "bytes": 84728,
+    "framing": {
+      "viewBox": [
+        680,
+        240
+      ],
+      "margins": {
+        "left": 49.5,
+        "right": 51.4,
+        "top": 12,
+        "bottom": 14.4
+      },
+      "hDelta": 1.9,
+      "vDelta": 2.4,
+      "asymmetric": false
+    }
+  },
+  {
+    "id": "FIG_004",
+    "file": "FIG_004.png",
+    "title": "Tolerance Scale vs. Hair",
+    "caption": "Fig 4. True 1:1 cross-sectional comparison: LEGO's 2 \u00b5m steel mold tolerance is 1/35th the width of a 70 \u00b5m human hair, keeping finished molded bricks cleanly inside a 10 \u00b5m fit window.",
+    "scale": 2,
+    "width_px": 1456,
+    "height_px": 774,
+    "opaque_paper_bg": true,
+    "bytes": 71348,
+    "framing": {
+      "viewBox": [
+        680,
+        240
+      ],
+      "margins": {
+        "left": 70,
+        "right": 70,
+        "top": 35.6,
+        "bottom": 34.4
+      },
+      "hDelta": 0,
+      "vDelta": 1.2,
+      "asymmetric": false
+    }
+  },
+  {
+    "id": "FIG_005",
+    "file": "FIG_005.png",
+    "title": "Mold Oversize & Shrinkage",
+    "caption": "Fig 5. Left: molten ABS at ~232\u00b0C packs under high pressure into a water-cooled steel cavity machined ~0.5% oversized. Right: during its ~7-second solidification, the amorphous polymer contracts uniformly into the exact \u00b110 \u00b5m target dimension.",
+    "scale": 2,
+    "width_px": 1456,
+    "height_px": 818,
+    "opaque_paper_bg": true,
+    "bytes": 106246,
+    "framing": {
+      "viewBox": [
+        680,
+        240
+      ],
+      "margins": {
+        "left": 40.8,
+        "right": 40.9,
+        "top": 12,
+        "bottom": 18.1
+      },
+      "hDelta": 0.1,
+      "vDelta": 6.1,
+      "asymmetric": false
+    }
+  },
+  {
+    "id": "FIG_006",
+    "file": "FIG_006.png",
+    "title": "Interactive Clutch Fit",
+    "caption": "Fig 6. Scrub the dimensional deviation \u0394 to see why LEGO invests in \u00b12 \u00b5m molds: inside \u00b110 \u00b5m, elastic wall and tube compression yields a repeatable ~2.1 N snap; outside it, bricks either lose contact completely or spike into damaging hoop stress.",
+    "scale": 2,
+    "width_px": 1456,
+    "height_px": 932,
+    "opaque_paper_bg": true,
+    "bytes": 108169,
+    "framing": {
+      "viewBox": [
+        680,
+        300
+      ],
+      "margins": {
+        "left": 48.5,
+        "right": 48.5,
+        "top": 12,
+        "bottom": 31.3
+      },
+      "hDelta": 0,
+      "vDelta": 19.3,
+      "asymmetric": false
+    }
+  }
+]

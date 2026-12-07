@@ -1,0 +1,48 @@
+<svg class="ms-svg" viewBox="0 0 680 300" data-tier="M" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interactive true-proportion section of one 4.8 mm stud between the 1.2 mm outer wall and the coupling-tube wall; scrub the deviation from minus 40 to plus 40 micrometres to go from loose to snap to jammed." id="fig-06-clutch-svg">
+  <defs>
+    <marker id="l6-dot" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.2" markerHeight="4.2"><circle cx="4" cy="4" r="2.2" fill="#687080" /></marker>
+    <marker id="l6-dot-ink" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.2" markerHeight="4.2"><circle cx="4" cy="4" r="2.2" fill="#565e6d" /></marker>
+    <marker id="l6-dot-blue" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.4" markerHeight="4.4"><circle cx="4" cy="4" r="2.3" fill="#2563eb" /></marker>
+    <marker id="l6-dot-defect" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.4" markerHeight="4.4"><circle cx="4" cy="4" r="2.3" fill="#b93815" /></marker>
+    <marker id="l6-arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#2563eb" /></marker>
+    <marker id="l6-arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#687080" /></marker>
+    <marker id="l6-arr-defect" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#b93815" /></marker>
+    <marker id="l6-tick-blue" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#2563eb" stroke-width="1" /></marker>
+    <marker id="l6-tick-muted" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#687080" stroke-width="1" /></marker>
+    <marker id="l6-tick-defect" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#b93815" stroke-width="1" /></marker>
+    <pattern id="l6-hatch-steel" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fbfcfd" /><line x1="0" y1="0" x2="0" y2="6" stroke="#cfd5e2" stroke-width="0.5" /></pattern>
+    <pattern id="l6-stipple-abs" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#f5f8ff" /><circle cx="1.8" cy="1.8" r="0.55" fill="#93b4e8" opacity="0.55" /><circle cx="5.2" cy="5.2" r="0.55" fill="#93b4e8" opacity="0.45" /></pattern>
+  </defs>
+  <g data-layer="headings" transform="translate(46.05, 0)">
+    <text x="2.42" y="22" text-anchor="start" class="ms-lbl-ink" data-role="heading">interference fit · section</text>
+    <text id="lc-state-lbl" x="585.48" y="22" text-anchor="end" class="ms-lbl-blue" data-role="heading">±10 µm spec · ~2.1 N snap</text>
+  </g>
+  <g data-auto-center="true" transform="translate(46.05, 4.72)">
+  <g data-layer="substrate">
+    <rect x="140" y="182" width="342" height="22" fill="url(#l6-stipple-abs)" stroke="#2563eb" stroke-width="1.25" />
+    <path id="lc-stud" d="M 210,183 L 210,105 L 428,105 L 428,183" fill="url(#l6-stipple-abs)" stroke="#2563eb" stroke-width="1.25" stroke-linejoin="round" />
+  </g>
+  <g data-layer="mid_relief">
+    <path id="lc-left-wall" d="M 156,88 L 210,88 L 210,182 L 156,182 Z" fill="#f4f6f9" stroke="#11141a" stroke-width="1.25" stroke-linejoin="round" />
+    <path id="lc-right-tube" d="M 428,88 L 466,88 L 466,182 L 428,182 Z" fill="#f4f6f9" stroke="#11141a" stroke-width="1.25" stroke-linejoin="round" />
+  </g>
+  <g data-layer="beam_or_flow">
+    <g id="lc-contact"><line id="lc-band-l" x1="210" y1="111" x2="210" y2="178" stroke="#2563eb" stroke-width="2.5" /><line id="lc-band-r" x1="428" y1="111" x2="428" y2="178" stroke="#2563eb" stroke-width="2.5" /></g>
+  </g>
+  <g data-layer="annotations">
+    <g id="lc-arrows-ok"><line x1="128" y1="150" x2="150" y2="150" stroke="#2563eb" stroke-width="0.75" marker-end="url(#l6-arr-blue)" /><line x1="494" y1="150" x2="472" y2="150" stroke="#2563eb" stroke-width="0.75" marker-end="url(#l6-arr-blue)" /></g><g id="lc-arrows-jam" opacity="0"><line x1="150" y1="150" x2="128" y2="150" stroke="#b93815" stroke-width="0.75" marker-end="url(#l6-arr-defect)" /><line x1="472" y1="150" x2="494" y2="150" stroke="#b93815" stroke-width="0.75" marker-end="url(#l6-arr-defect)" /></g>
+    <line x1="160" y1="238" x2="480" y2="238" stroke="#cfd5e2" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="280" y="233" width="80" height="10" fill="#ddebfd" stroke="#2563eb" stroke-width="0.75" rx="3"/>
+    <circle id="lc-gauge-dot" cx="320" cy="238" r="5" fill="#2563eb" stroke="none" />
+    <text x="160" y="260" text-anchor="start" class="ms-lbl-muted" data-role="label">−40 µm</text>
+    <text x="320" y="260" text-anchor="middle" class="ms-lbl-blue" data-role="label">±10 µm window</text>
+    <text x="480" y="260" text-anchor="end" class="ms-lbl-muted" data-role="label">+40 µm</text>
+    <path d="M 156,112 L 138,112" fill="none" stroke="#565e6d" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#l6-dot-ink)" />
+    <text x="132" y="115.9" text-anchor="end" class="ms-lbl-ink" data-role="callout">outer wall · 1.2 mm</text>
+    <path d="M 319,105 L 470,64 L 484,64" fill="none" stroke="#2563eb" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#l6-dot-blue)" />
+    <text x="490" y="67.9" text-anchor="start" class="ms-lbl-blue" data-role="callout">Ø 4.80 mm stud</text>
+    <path d="M 466,112 L 484,112" fill="none" stroke="#565e6d" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#l6-dot-ink)" />
+    <text x="490" y="115.9" text-anchor="start" class="ms-lbl-ink" data-role="callout">tube wall</text>
+  </g>
+  </g>
+</svg>

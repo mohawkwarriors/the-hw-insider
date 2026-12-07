@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sponsor — The HW Insider</title>
+  <meta name="description" content="Sponsorship info for The HW Insider" />
+  <link rel="canonical" href="https://the-hw-insider.pages.dev/sponsor/" />
+  <link rel="alternate" type="application/rss+xml" title="The HW Insider" href="../rss.xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="The HW Insider" />
+  <meta property="og:title" content="Sponsor — The HW Insider" />
+  <meta property="og:description" content="Sponsorship info for The HW Insider" />
+  <meta property="og:image" content="https://the-hw-insider.pages.dev/issues/lego-brick/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="../assets/styles/fonts.css" />
+  <link rel="stylesheet" href="../assets/styles/tokens.css" />
+  <link rel="stylesheet" href="../assets/styles/article.css" />
+  <link rel="stylesheet" href="../assets/styles/diagram-tokens.css" />
+  <link rel="stylesheet" href="../assets/styles/site.css" />
+</head>
+<body>
+  <div id="top" class="page-shell">
+    <header class="masthead">
+  <div class="masthead__left">
+    <a class="masthead__title" href="../" data-site-nav="home">The HW Insider</a>
+  </div>
+  <nav class="masthead__nav" aria-label="Publication navigation">
+    <a class="masthead__pill" href="../" data-site-nav="home">Issues</a><a class="masthead__pill" href="../about/" data-site-nav="about">About</a><a class="masthead__pill" href="../rss.xml">RSS</a><a class="masthead__pill masthead__pill--primary" href="#subscribe">Subscribe</a>
+  </nav>
+</header>
+    <main>
+      
+<header class="article-hero">
+  <div class="article-pill">
+    <span class="article-pill__kicker">Sponsorship</span>
+    <span class="article-pill__dot" aria-hidden="true">·</span>
+    <span>1 primary slot per issue</span>
+  </div>
+  <h1>Sponsor The HW Insider</h1>
+  <p class="article-subtitle">Reach engineers, product designers, and manufacturing leaders with one quiet, high-trust placement integrated cleanly into both the web monograph and the weekly Beehiiv edition.</p>
+</header>
+
+<article class="prose">
+  <h2>Format & Audience</h2>
+  <div class="spec-table-wrap">
+    <table class="spec-table">
+      <thead><tr><th>Detail</th><th>Spec</th></tr></thead>
+      <tbody>
+        <tr><td>Audience</td><td>Mechanical, industrial, embedded, and systems engineers sharing teardowns across teams and LinkedIn.</td></tr>
+        <tr><td>Cadence</td><td>Weekly · 1 quiet primary slot per issue</td></tr>
+        <tr><td>Published library</td><td>2 illustrated monographs</td></tr>
+        <tr><td>Placement</td><td>Top of web monograph + top of weekly newsletter HTML</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <h2>Sample placement</h2>
+  <aside class="sponsor-card" aria-label="Sponsor">
+  <span class="sponsor-card__kicker">Sponsored by</span>
+  <span class="sponsor-card__line"><a class="sponsor-card__link" href="mailto:hello@thehwinsider.com" target="_blank" rel="noopener sponsored">Example Metrology Tooling</a> Sub-micron optical inspection and DFM workflows for hardware teams — 1 clean placement, no tracking pixels.</span>
+</aside>
+  <h2>Book an issue</h2>
+  <p>Reach out directly to reserve upcoming weekly slots or request subscriber metrics: <a href="mailto:hello@thehwinsider.com">hello@thehwinsider.com</a>.</p>
+</article>
+
+    </main>
+    <footer class="article-colophon-footer">
+  <div class="colophon-bar">
+    <span>The HW Insider · © 2026</span>
+    <span class="colophon-links"><a href="../" data-site-nav="home">Issues</a> · <a href="../about/" data-site-nav="about">About</a> · <a href="https://saahiressa.com" target="_blank" rel="noopener">Portfolio</a> · <a href="../sponsor/" data-site-nav="sponsor">Sponsor</a> · <a href="../rss.xml">RSS</a></span>
+  </div>
+</footer>
+  </div>
+  <script>
+(function () {
+  document.querySelectorAll('[data-subscribe-form]').forEach(function (form) {
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var input = form.querySelector('input[type="email"]');
+      var note = form.parentElement ? form.parentElement.querySelector('[data-subscribe-note]') : null;
+      var email = (input && input.value ? input.value : '').trim();
+      if (!email) return;
+      var subUrl = (form.getAttribute('data-subscribe-url') || '').trim();
+      var actUrl = (form.getAttribute('data-action-url') || '').trim();
+      if (subUrl) {
+        var sep = subUrl.indexOf('?') === -1 ? '?' : '&';
+        window.open(subUrl + sep + 'email=' + encodeURIComponent(email), '_blank', 'noopener');
+        if (note) note.textContent = 'Opening Beehiiv signup for ' + email + '…';
+        return;
+      }
+      if (actUrl) {
+        form.setAttribute('action', actUrl);
+        form.setAttribute('method', 'post');
+        form.submit();
+        return;
+      }
+      if (note) {
+        note.textContent = 'Saved locally (' + email + '). Add your Beehiiv embed_src or subscribe_url in site.yaml to activate live signups.';
+      }
+      if (input) input.value = '';
+    });
+  });
+})();
+
+</script>
+</body>
+</html>

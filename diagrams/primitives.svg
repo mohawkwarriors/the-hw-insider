@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+  <!--
+    Blueprint Explainer Kit — Shared SVG <defs> Library
+    Copy needed <marker>, <pattern>, or <symbol> blocks into standalone diagrams
+    so every SVG stays self-contained for web & 2x newsletter PNG export.
+  -->
+  <defs>
+    <!-- Arrowhead Markers -->
+    <marker id="bp-arrow-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#111622" />
+    </marker>
+
+    <marker id="bp-arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1d4ed8" />
+    </marker>
+
+    <marker id="bp-arrow-signal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d9480f" />
+    </marker>
+
+    <marker id="bp-dot-ink" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="5" markerHeight="5">
+      <circle cx="4" cy="4" r="2.6" fill="#111622" />
+    </marker>
+
+    <marker id="bp-dot-blue" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="5" markerHeight="5">
+      <circle cx="4" cy="4" r="2.6" fill="#1d4ed8" />
+    </marker>
+
+    <marker id="bp-tick-blue" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="6" markerHeight="8" orient="auto">
+      <line x1="4" y1="1" x2="4" y2="9" stroke="#1d4ed8" stroke-width="1.3" />
+    </marker>
+
+    <!-- Material Cross-Section Patterns -->
+    <!-- Hardened Tool Steel: 45-degree precision drafting hatch -->
+    <pattern id="bp-hatch-steel" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#f2f5fa" />
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#94a3b8" stroke-width="1" />
+    </pattern>
+
+    <!-- Molded ABS Polymer: subtle blueprint stipple -->
+    <pattern id="bp-dots-polymer" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#eef4ff" />
+      <circle cx="2" cy="2" r="0.85" fill="#93c5fd" />
+      <circle cx="6" cy="6" r="0.85" fill="#93c5fd" />
+    </pattern>
+
+    <!-- Molten Polymer / Heat Zone -->
+    <pattern id="bp-dots-molten" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#ffedd5" />
+      <circle cx="2" cy="2" r="0.9" fill="#fb923c" />
+      <circle cx="6" cy="6" r="0.9" fill="#fb923c" />
+    </pattern>
+
+    <!-- Fine Blueprint Drafting Grid (for diagram backdrops) -->
+    <pattern id="bp-grid-16" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#e5eaf2" stroke-width="0.6" />
+    </pattern>
+
+    <!-- PlayStation Micro-Icon Vector Primitives (centered at 0,0, ~14px nominal size) -->
+    <symbol id="ps-triangle" viewBox="-10 -10 20 20">
+      <polygon points="0,-7.2 6.8,5.6 -6.8,5.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+    </symbol>
+    <symbol id="ps-circle" viewBox="-10 -10 20 20">
+      <circle cx="0" cy="0" r="6.2" fill="none" stroke="currentColor" stroke-width="1.8" />
+    </symbol>
+    <symbol id="ps-cross" viewBox="-10 -10 20 20">
+      <path d="M -5.4,-5.4 L 5.4,5.4 M 5.4,-5.4 L -5.4,5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+    </symbol>
+    <symbol id="ps-square" viewBox="-10 -10 20 20">
+      <rect x="-5.8" y="-5.8" width="11.6" height="11.6" rx="0.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+    </symbol>
+  </defs>
+</svg>

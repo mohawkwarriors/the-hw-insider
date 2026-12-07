@@ -1,0 +1,132 @@
+<svg class="ms-svg" viewBox="0 0 680 240" data-tier="S" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mirrored isometric cutaways through hardened tool steel: acid etching undercuts sideways beneath the resist mask, while maskless pulsed laser ablation sculpts a crisp 15 µm shelf and 30 µm pocket.">
+  <defs>
+    <marker id="f5-dot" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.2" markerHeight="4.2"><circle cx="4" cy="4" r="2.2" fill="#687080" /></marker>
+    <marker id="f5-dot-ink" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.2" markerHeight="4.2"><circle cx="4" cy="4" r="2.2" fill="#565e6d" /></marker>
+    <marker id="f5-dot-blue" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.4" markerHeight="4.4"><circle cx="4" cy="4" r="2.3" fill="#2563eb" /></marker>
+    <marker id="f5-dot-defect" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.4" markerHeight="4.4"><circle cx="4" cy="4" r="2.3" fill="#b93815" /></marker>
+    <marker id="f5-arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#2563eb" /></marker>
+    <marker id="f5-arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#687080" /></marker>
+    <marker id="f5-arr-defect" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#b93815" /></marker>
+    <marker id="f5-tick-blue" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#2563eb" stroke-width="1" /></marker>
+    <marker id="f5-tick-muted" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#687080" stroke-width="1" /></marker>
+    <marker id="f5-tick-defect" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#b93815" stroke-width="1" /></marker>
+    <pattern id="f5-hatch-steel" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fbfcfd" /><line x1="0" y1="0" x2="0" y2="6" stroke="#cfd5e2" stroke-width="0.5" /></pattern>
+    <pattern id="f5-stipple-abs" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#f5f8ff" /><circle cx="1.8" cy="1.8" r="0.55" fill="#93b4e8" opacity="0.55" /><circle cx="5.2" cy="5.2" r="0.55" fill="#93b4e8" opacity="0.45" /></pattern>
+  </defs>
+  <g data-layer="headings" transform="translate(3.41, 0)">
+    <text x="244.42" y="22" text-anchor="middle" class="ms-lbl-ink" data-role="heading">chemical etching</text>
+    <text x="435.58" y="22" text-anchor="middle" class="ms-lbl-blue" data-role="heading">pulsed laser ablation</text>
+  </g>
+  <g data-auto-center="true" transform="translate(3.41, 23.16)">
+  <g data-layer="substrate">
+    <polygon points="231,45.5 322.28,98.2 257.85,135.4 240.93,125.63 305.37,88.44 247.91,55.27 183.48,92.47 166.57,82.7" fill="#fbfcfd" stroke="#fbfcfd" stroke-width="0.3" />
+    <polygon points="322.28,98.2 257.85,135.4 257.85,181.9 322.28,144.7" fill="#dfe4ec" stroke="#dfe4ec" stroke-width="0.3" />
+    <polygon points="449,45.5 357.72,98.2 422.15,135.4 449,119.9 416.78,101.3 454.37,79.6 486.59,98.2 513.43,82.7" fill="#fbfcfd" stroke="#fbfcfd" stroke-width="0.3" />
+    <polygon points="357.72,98.2 422.15,135.4 422.15,181.9 357.72,144.7" fill="#eef1f5" stroke="#eef1f5" stroke-width="0.3" />
+  </g>
+  <g data-layer="cavity_interior">
+    <polygon points="247.91,55.27 248.23,59.2 249.18,63.35 250.72,67.56 252.79,71.67 255.31,75.52 258.19,78.95 261.31,81.85 264.56,84.09 288.72,98.05 291.97,99.55 295.09,100.26 297.97,100.14 300.49,99.21 302.56,97.49 304.1,95.06 305.05,92 305.37,88.44" fill="#ffe6d5" stroke="#ffe6d5" stroke-width="0.3" />
+    <polygon points="183.48,92.47 183.8,96.4 248.23,59.2 247.91,55.27" fill="#ffe6d5" stroke="#ffe6d5" stroke-width="0.3" />
+    <polygon points="183.8,96.4 184.75,100.55 249.18,63.35 248.23,59.2" fill="#ffe6d5" stroke="#ffe6d5" stroke-width="0.3" />
+    <polygon points="184.75,100.55 186.29,104.76 250.72,67.56 249.18,63.35" fill="#ffe6d5" stroke="#ffe6d5" stroke-width="0.3" />
+    <polygon points="186.29,104.76 188.36,108.87 252.79,71.67 250.72,67.56" fill="#ffe6d5" stroke="#ffe6d5" stroke-width="0.3" />
+    <polygon points="188.36,108.87 190.88,112.72 255.31,75.52 252.79,71.67" fill="#ffe6d5" stroke="#ffe6d5" stroke-width="0.3" />
+    <polygon points="190.88,112.72 193.76,116.15 258.19,78.95 255.31,75.52" fill="#ffe6d5" stroke="#ffe6d5" stroke-width="0.3" />
+    <polygon points="193.76,116.15 196.88,119.05 261.31,81.85 258.19,78.95" fill="#ffe6d5" stroke="#ffe6d5" stroke-width="0.3" />
+    <polygon points="196.88,119.05 200.13,121.29 264.56,84.09 261.31,81.85" fill="#ffe6d5" stroke="#ffe6d5" stroke-width="0.3" />
+    <polygon points="200.13,121.29 224.29,135.25 288.72,98.05 264.56,84.09" fill="#fff4ed" stroke="#fff4ed" stroke-width="0.3" />
+    <polyline points="247.91,55.27 248.23,59.2 249.18,63.35 250.72,67.56 252.79,71.67 255.31,75.52 258.19,78.95 261.31,81.85 264.56,84.09 288.72,98.05 291.97,99.55 295.09,100.26 297.97,100.14 300.49,99.21 302.56,97.49 304.1,95.06 305.05,92 305.37,88.44" fill="none" stroke="#b93815" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.6" />
+    <line x1="183.48" y1="92.47" x2="247.91" y2="55.27" stroke="#b93815" stroke-width="0.5" stroke-opacity="0.45" />
+    <line x1="183.8" y1="96.4" x2="248.23" y2="59.2" stroke="#b93815" stroke-width="0.5" stroke-opacity="0.45" />
+    <line x1="184.75" y1="100.55" x2="249.18" y2="63.35" stroke="#b93815" stroke-width="0.5" stroke-opacity="0.45" />
+    <line x1="186.29" y1="104.76" x2="250.72" y2="67.56" stroke="#b93815" stroke-width="0.5" stroke-opacity="0.45" />
+    <line x1="188.36" y1="108.87" x2="252.79" y2="71.67" stroke="#b93815" stroke-width="0.5" stroke-opacity="0.45" />
+    <line x1="190.88" y1="112.72" x2="255.31" y2="75.52" stroke="#b93815" stroke-width="0.5" stroke-opacity="0.45" />
+    <line x1="193.76" y1="116.15" x2="258.19" y2="78.95" stroke="#b93815" stroke-width="0.5" stroke-opacity="0.45" />
+    <line x1="196.88" y1="119.05" x2="261.31" y2="81.85" stroke="#b93815" stroke-width="0.5" stroke-opacity="0.45" />
+    <line x1="200.13" y1="121.29" x2="264.56" y2="84.09" stroke="#b93815" stroke-width="0.5" stroke-opacity="0.45" />
+    <line x1="224.29" y1="135.25" x2="288.72" y2="98.05" stroke="#b93815" stroke-width="0.5" stroke-opacity="0.45" />
+    <line x1="227.54" y1="136.75" x2="291.97" y2="99.55" stroke="#b93815" stroke-width="0.5" stroke-opacity="0.45" />
+    <line x1="230.66" y1="137.46" x2="295.09" y2="100.26" stroke="#b93815" stroke-width="0.5" stroke-opacity="0.45" />
+    <line x1="233.54" y1="137.34" x2="297.97" y2="100.14" stroke="#b93815" stroke-width="0.5" stroke-opacity="0.45" />
+    <line x1="236.06" y1="136.41" x2="300.49" y2="99.21" stroke="#b93815" stroke-width="0.5" stroke-opacity="0.45" />
+    <line x1="238.13" y1="134.69" x2="302.56" y2="97.49" stroke="#b93815" stroke-width="0.5" stroke-opacity="0.45" />
+    <line x1="239.67" y1="132.26" x2="304.1" y2="95.06" stroke="#b93815" stroke-width="0.5" stroke-opacity="0.45" />
+    <line x1="240.61" y1="129.2" x2="305.05" y2="92" stroke="#b93815" stroke-width="0.5" stroke-opacity="0.45" />
+    <line x1="240.93" y1="125.64" x2="305.37" y2="88.44" stroke="#b93815" stroke-width="0.5" stroke-opacity="0.45" />
+    <polygon points="454.37,79.6 453.3,92.62 442.29,98.97 441.21,112 429.94,118.5 428.86,106.72 417.86,113.08 416.78,101.3" fill="#c2dbfd" stroke="#c2dbfd" stroke-width="0.3" />
+    <polygon points="486.59,98.2 485.51,111.22 453.3,92.62 454.37,79.6" fill="#c2dbfd" stroke="#c2dbfd" stroke-width="0.3" />
+    <polygon points="485.51,111.22 474.5,117.57 442.29,98.97 453.3,92.62" fill="#f2f7ff" stroke="#f2f7ff" stroke-width="0.3" />
+    <polygon points="474.5,117.57 473.43,130.59 441.21,112 442.29,98.97" fill="#c2dbfd" stroke="#c2dbfd" stroke-width="0.3" />
+    <polygon points="473.43,130.59 462.15,137.1 429.94,118.5 441.21,112" fill="#f2f7ff" stroke="#f2f7ff" stroke-width="0.3" />
+    <polygon points="461.08,125.32 450.07,131.68 417.86,113.08 428.86,106.72" fill="#f2f7ff" stroke="#f2f7ff" stroke-width="0.3" />
+    <polyline points="454.37,79.6 453.3,92.62 442.29,98.97 441.21,112 429.94,118.5 428.86,106.72 417.86,113.08 416.78,101.3" fill="none" stroke="#2563eb" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.6" />
+    <line x1="486.59" y1="98.2" x2="454.37" y2="79.6" stroke="#2563eb" stroke-width="0.5" stroke-opacity="0.45" />
+    <line x1="485.51" y1="111.22" x2="453.3" y2="92.62" stroke="#2563eb" stroke-width="0.5" stroke-opacity="0.45" />
+    <line x1="474.5" y1="117.57" x2="442.29" y2="98.97" stroke="#2563eb" stroke-width="0.5" stroke-opacity="0.45" />
+    <line x1="473.43" y1="130.59" x2="441.21" y2="112" stroke="#2563eb" stroke-width="0.5" stroke-opacity="0.45" />
+    <line x1="462.15" y1="137.1" x2="429.94" y2="118.5" stroke="#2563eb" stroke-width="0.5" stroke-opacity="0.45" />
+    <line x1="461.08" y1="125.32" x2="428.86" y2="106.72" stroke="#2563eb" stroke-width="0.5" stroke-opacity="0.45" />
+    <line x1="450.07" y1="131.68" x2="417.86" y2="113.08" stroke="#2563eb" stroke-width="0.5" stroke-opacity="0.45" />
+    <line x1="449" y1="119.9" x2="416.78" y2="101.3" stroke="#2563eb" stroke-width="0.5" stroke-opacity="0.45" />
+    <line x1="453.56" y1="84.09" x2="417.59" y2="104.87" stroke="#2563eb" stroke-width="0.5" stroke-dasharray="2 1.6" />
+    <line x1="453.03" y1="88.75" x2="418.13" y2="108.89" stroke="#2563eb" stroke-width="0.5" stroke-dasharray="2 1.6" />
+    <line x1="441.21" y1="103.62" x2="429.94" y2="110.13" stroke="#2563eb" stroke-width="0.5" stroke-dasharray="2 1.6" />
+    <line x1="440.95" y1="108.12" x2="430.21" y2="114.32" stroke="#2563eb" stroke-width="0.5" stroke-dasharray="2 1.6" />
+  </g>
+  <g data-layer="beam_or_flow">
+    <polygon points="435.68,57.8 467.68,57.8 453.68,124.55 449.68,124.55" fill="#2563eb" fill-opacity="0.08" stroke="none" />
+    <line x1="451.68" y1="57.8" x2="451.68" y2="124.55" stroke="#2563eb" stroke-width="0.75" />
+    <circle cx="451.68" cy="124.55" r="2" fill="#2563eb" />
+  </g>
+  <g data-layer="upper_relief">
+    <polygon points="231,41.78 264.56,61.16 200.13,98.35 166.57,78.98" fill="#2a2f38" stroke="#2a2f38" stroke-width="0.3" />
+    <polygon points="166.57,78.98 200.13,98.35 200.13,102.08 166.57,82.7" fill="#1f232b" stroke="#1f232b" stroke-width="0.3" />
+    <polygon points="264.56,61.16 200.13,98.35 200.13,102.08 264.56,64.88" fill="#161a20" stroke="#161a20" stroke-width="0.3" />
+    <line x1="166.57" y1="78.98" x2="200.13" y2="98.35" stroke="#3a404b" stroke-width="0.75" stroke-linecap="round" />
+    <line x1="264.56" y1="61.16" x2="200.13" y2="98.35" stroke="#3a404b" stroke-width="0.75" stroke-linecap="round" />
+    <line x1="200.13" y1="98.35" x2="200.13" y2="102.08" stroke="#3a404b" stroke-width="0.75" stroke-linecap="round" />
+    <polygon points="231,41.78 264.56,61.16 264.56,64.88 200.13,102.08 166.57,82.7 166.57,78.98" fill="none" stroke="#11141a" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="288.72,75.1 322.28,94.48 257.85,131.68 224.29,112.3" fill="#2a2f38" stroke="#2a2f38" stroke-width="0.3" />
+    <polygon points="224.29,112.3 257.85,131.68 257.85,135.4 224.29,116.03" fill="#1f232b" stroke="#1f232b" stroke-width="0.3" />
+    <polygon points="322.28,94.48 257.85,131.68 257.85,135.4 322.28,98.2" fill="#161a20" stroke="#161a20" stroke-width="0.3" />
+    <line x1="224.29" y1="112.3" x2="257.85" y2="131.68" stroke="#3a404b" stroke-width="0.75" stroke-linecap="round" />
+    <line x1="322.28" y1="94.48" x2="257.85" y2="131.68" stroke="#3a404b" stroke-width="0.75" stroke-linecap="round" />
+    <line x1="257.85" y1="131.68" x2="257.85" y2="135.4" stroke="#3a404b" stroke-width="0.75" stroke-linecap="round" />
+    <polygon points="288.72,75.1 322.28,94.48 322.28,98.2 257.85,135.4 224.29,116.03 224.29,112.3" fill="none" stroke="#11141a" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 427.68,54.8 Q 451.68,46.8 475.68,54.8 Q 451.68,62.8 427.68,54.8 Z" fill="#f2f7ff" stroke="#2563eb" stroke-width="0.75" />
+  </g>
+  <g data-layer="front_cut">
+    <polygon points="166.57,82.7 183.48,92.47 183.8,96.4 184.75,100.55 186.29,104.76 188.36,108.87 190.88,112.72 193.76,116.15 196.88,119.05 200.13,121.29 224.29,135.25 227.54,136.75 230.66,137.46 233.54,137.34 236.06,136.41 238.13,134.69 239.67,132.26 240.61,129.2 240.93,125.64 257.85,135.4 257.85,181.9 166.57,129.2" fill="url(#f5-hatch-steel)" stroke="none" />
+    <polygon points="513.43,82.7 486.59,98.2 485.51,111.22 474.5,117.57 473.43,130.59 462.15,137.1 461.08,125.32 450.07,131.68 449,119.9 422.15,135.4 422.15,181.9 513.43,129.2" fill="url(#f5-hatch-steel)" stroke="none" />
+  </g>
+  <g data-layer="contours">
+    <line x1="257.85" y1="135.4" x2="257.85" y2="181.9" stroke="#565e6d" stroke-width="0.75" />
+    <line x1="257.85" y1="135.4" x2="322.28" y2="98.2" stroke="#565e6d" stroke-width="0.75" />
+    <line x1="166.57" y1="82.7" x2="183.48" y2="92.47" stroke="#565e6d" stroke-width="0.75" />
+    <line x1="240.93" y1="125.63" x2="257.85" y2="135.4" stroke="#565e6d" stroke-width="0.75" />
+    <polyline points="183.48,92.47 247.91,55.27 305.37,88.44 240.93,125.63" fill="none" stroke="#565e6d" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="231,45.5 322.28,98.2 322.28,144.7 257.85,181.9 166.57,129.2 166.57,82.7" fill="none" stroke="#11141a" stroke-width="1.25" stroke-linejoin="round" />
+    <polyline points="200.13,102.08 200.13,121.3 224.29,135.25 224.29,116.03" fill="none" stroke="#2563eb" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2.5 2" />
+    <polyline points="183.48,92.47 183.8,96.4 184.75,100.55 186.29,104.76 188.36,108.87 190.88,112.72 193.76,116.15 196.88,119.05 200.13,121.29 224.29,135.25 227.54,136.75 230.66,137.46 233.54,137.34 236.06,136.41 238.13,134.69 239.67,132.26 240.61,129.2 240.93,125.64" fill="none" stroke="#b93815" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" />
+    <line x1="422.15" y1="135.4" x2="422.15" y2="181.9" stroke="#565e6d" stroke-width="0.75" />
+    <line x1="422.15" y1="135.4" x2="357.72" y2="98.2" stroke="#565e6d" stroke-width="0.75" />
+    <line x1="513.43" y1="82.7" x2="486.59" y2="98.2" stroke="#565e6d" stroke-width="0.75" />
+    <line x1="449" y1="119.9" x2="422.15" y2="135.4" stroke="#565e6d" stroke-width="0.75" />
+    <polyline points="486.59,98.2 454.37,79.6 416.78,101.3 449,119.9" fill="none" stroke="#565e6d" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="449,45.5 357.72,98.2 357.72,144.7 422.15,181.9 513.43,129.2 513.43,82.7" fill="none" stroke="#11141a" stroke-width="1.25" stroke-linejoin="round" />
+    <polyline points="486.59,98.2 485.51,111.22 474.5,117.57 473.43,130.59 462.15,137.1 461.08,125.32 450.07,131.68 449,119.9" fill="none" stroke="#2563eb" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g data-layer="annotations">
+    <path d="M 166.57,80.84 L 146.57,80.84" fill="none" stroke="#565e6d" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#f5-dot-ink)" />
+    <text x="140.57" y="84.74" text-anchor="end" class="ms-lbl-ink" data-role="callout">resist mask</text>
+    <path d="M 186.49,105.23 L 146.57,105.23" fill="none" stroke="#b93815" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#f5-dot-defect)" />
+    <text x="140.57" y="109.13" text-anchor="end" class="ms-lbl-defect" data-role="callout">sideways undercut</text>
+    <path d="M 475.68,54.8 L 533.43,54.8" fill="none" stroke="#2563eb" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#f5-dot-blue)" />
+    <text x="539.43" y="58.7" text-anchor="start" class="ms-lbl-blue" data-role="callout">pulsed laser</text>
+    <text x="539.43" y="73.7" text-anchor="start" class="ms-lbl-muted" data-role="note">3–5 µm / pass</text>
+    <path d="M 473.97,124.09 L 533.43,124.09" fill="none" stroke="#2563eb" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#f5-dot-blue)" />
+    <text x="539.43" y="127.99" text-anchor="start" class="ms-lbl-blue" data-role="callout">15 + 30 µm steps</text>
+  </g>
+  </g>
+</svg>

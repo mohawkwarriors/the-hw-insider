@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The HW Insider</title>
+    <link>https://the-hw-insider.pages.dev/</link>
+    <description>Weekly illustrated monographs on mechanical craft, precision tolerances, and how physical systems work.</description>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 07 Dec 2026 02:17:02 +0000</lastBuildDate>
+    <atom:link href="https://the-hw-insider.pages.dev/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Two Microns of Click</title>
+      <link>https://the-hw-insider.pages.dev/issues/lego-brick/</link>
+      <guid isPermaLink="true">https://the-hw-insider.pages.dev/issues/lego-brick/</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
+      <description>How a 1958 sketch of three hollow tubes and tolerances 35 times finer than a human hair make every LEGO brick snap together across seven decades.</description>
+      <category>Mechanical Design</category>
+      <category>Precision Molding</category>
+      <category>Tolerances</category>
+    </item>
+    <item>
+      <title>40,000 Invisible Shapes</title>
+      <link>https://the-hw-insider.pages.dev/issues/dualsense-grip/</link>
+      <guid isPermaLink="true">https://the-hw-insider.pages.dev/issues/dualsense-grip/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
+      <description>How Sony turned the PlayStation face-button icons into a microscopic, two-layer tactile grip molded directly into the PS5 DualSense shell.</description>
+      <category>Industrial Design</category>
+      <category>Micro-Manufacturing</category>
+      <category>Injection Molding</category>
+    </item>
+  </channel>
+</rss>

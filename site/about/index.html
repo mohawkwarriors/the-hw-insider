@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — The HW Insider</title>
+  <meta name="description" content="Mechanical engineer building hardware and writing weekly visual teardowns on tolerances, precision manufacturing, and physical systems." />
+  <link rel="canonical" href="https://the-hw-insider.pages.dev/about/" />
+  <link rel="alternate" type="application/rss+xml" title="The HW Insider" href="../rss.xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="The HW Insider" />
+  <meta property="og:title" content="About — The HW Insider" />
+  <meta property="og:description" content="Mechanical engineer building hardware and writing weekly visual teardowns on tolerances, precision manufacturing, and physical systems." />
+  <meta property="og:image" content="https://the-hw-insider.pages.dev/issues/lego-brick/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="../assets/styles/fonts.css" />
+  <link rel="stylesheet" href="../assets/styles/tokens.css" />
+  <link rel="stylesheet" href="../assets/styles/article.css" />
+  <link rel="stylesheet" href="../assets/styles/diagram-tokens.css" />
+  <link rel="stylesheet" href="../assets/styles/site.css" />
+</head>
+<body>
+  <div id="top" class="page-shell">
+    <header class="masthead">
+  <div class="masthead__left">
+    <a class="masthead__title" href="../" data-site-nav="home">The HW Insider</a>
+  </div>
+  <nav class="masthead__nav" aria-label="Publication navigation">
+    <a class="masthead__pill" href="../" data-site-nav="home">Issues</a><a class="masthead__pill is-active" href="../about/" data-site-nav="about">About</a><a class="masthead__pill" href="../rss.xml">RSS</a><a class="masthead__pill masthead__pill--primary" href="#subscribe">Subscribe</a>
+  </nav>
+</header>
+    <main>
+      
+<header class="article-hero">
+  <div class="article-pill">
+    <span class="article-pill__kicker">About</span>
+    <span class="article-pill__dot" aria-hidden="true">·</span>
+    <span>The HW Insider</span>
+  </div>
+  <h1>Saahir Essa</h1>
+  <p class="article-subtitle">Mechanical Product Design Engineer — Mechanical engineer building hardware and writing weekly visual teardowns on tolerances, precision manufacturing, and physical systems.</p>
+</header>
+
+<div class="link-grid">
+  <a class="link-tile" href="https://saahiressa.com" target="_blank" rel="noopener">
+  <span class="link-tile__kicker">Portfolio</span>
+  <span class="link-tile__label">Work & Case Studies</span>
+  <span class="link-tile__arrow">Open ↗</span>
+</a><a class="link-tile" href="https://github.com/mohawkwarriors" target="_blank" rel="noopener">
+  <span class="link-tile__kicker">GitHub</span>
+  <span class="link-tile__label">Code & Tools</span>
+  <span class="link-tile__arrow">Open ↗</span>
+</a>
+</div>
+
+<article class="prose">
+  <h2>Why this publication exists</h2>
+  <p>Most engineering lessons live inside closed post-mortems, factory floor notes, or dense handbooks. Every issue here takes one real component or mechanism—a molded grip, an interference joint, a compliant latch—and strips it down to first-principles tolerances, material physics, and clear diagrams.</p>
+  <p>Writing one illustrated breakdown each week serves three goals: sharpening personal engineering judgment, building a visual reference library for engineers, and documenting hands-on systems thinking openly.</p>
+  <h2>Topics covered</h2>
+  <div class="chip-row" style="margin-bottom:2rem;"><span class="topic-chip">Industrial Design</span><span class="topic-chip">Injection Molding</span><span class="topic-chip">Mechanical Design</span><span class="topic-chip">Micro-Manufacturing</span><span class="topic-chip">Precision Molding</span><span class="topic-chip">Tolerances</span></div>
+</article>
+
+<section class="subscribe-card" id="subscribe" aria-label="Newsletter subscription">
+  <div class="subscribe-card__eyebrow">Weekly Newsletter · Beehiiv</div>
+  <h2 class="subscribe-card__title">One illustrated breakdown, every week.</h2>
+  <p class="subscribe-card__desc">Deep visual teardowns of mechanisms, micron-scale manufacturing, and engineering trade-offs—straight to your inbox.</p>
+  <form class="subscribe-form" data-subscribe-form data-provider="beehiiv" data-subscribe-url="" data-action-url="">
+  <input class="subscribe-form__input" type="email" name="email" autocomplete="email" placeholder="you@company.com" aria-label="Email address" required />
+  <button type="submit" class="subscribe-form__btn">Subscribe</button>
+</form>
+<p class="subscribe-form__note" data-subscribe-note aria-live="polite"></p>
+</section>
+
+    </main>
+    <footer class="article-colophon-footer">
+  <div class="colophon-bar">
+    <span>The HW Insider · © 2026</span>
+    <span class="colophon-links"><a href="../" data-site-nav="home">Issues</a> · <a href="../about/" data-site-nav="about">About</a> · <a href="https://saahiressa.com" target="_blank" rel="noopener">Portfolio</a> · <a href="../sponsor/" data-site-nav="sponsor">Sponsor</a> · <a href="../rss.xml">RSS</a></span>
+  </div>
+</footer>
+  </div>
+  <script>
+(function () {
+  document.querySelectorAll('[data-subscribe-form]').forEach(function (form) {
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var input = form.querySelector('input[type="email"]');
+      var note = form.parentElement ? form.parentElement.querySelector('[data-subscribe-note]') : null;
+      var email = (input && input.value ? input.value : '').trim();
+      if (!email) return;
+      var subUrl = (form.getAttribute('data-subscribe-url') || '').trim();
+      var actUrl = (form.getAttribute('data-action-url') || '').trim();
+      if (subUrl) {
+        var sep = subUrl.indexOf('?') === -1 ? '?' : '&';
+        window.open(subUrl + sep + 'email=' + encodeURIComponent(email), '_blank', 'noopener');
+        if (note) note.textContent = 'Opening Beehiiv signup for ' + email + '…';
+        return;
+      }
+      if (actUrl) {
+        form.setAttribute('action', actUrl);
+        form.setAttribute('method', 'post');
+        form.submit();
+        return;
+      }
+      if (note) {
+        note.textContent = 'Saved locally (' + email + '). Add your Beehiiv embed_src or subscribe_url in site.yaml to activate live signups.';
+      }
+      if (input) input.value = '';
+    });
+  });
+})();
+
+</script>
+</body>
+</html>

@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Two Microns of Click — The HW Insider</title>
+  <meta name="description" content="How a 1958 sketch of three hollow tubes and tolerances 35 times finer than a human hair make every LEGO brick snap together across seven decades." />
+  <link rel="canonical" href="https://the-hw-insider.pages.dev/issues/lego-brick/" />
+  <link rel="alternate" type="application/rss+xml" title="The HW Insider" href="../../rss.xml" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="The HW Insider" />
+  <meta property="og:title" content="Two Microns of Click" />
+  <meta property="og:description" content="How a 1958 sketch of three hollow tubes and tolerances 35 times finer than a human hair make every LEGO brick snap together across seven decades." />
+  <meta property="og:url" content="https://the-hw-insider.pages.dev/issues/lego-brick/" />
+  <meta property="og:image" content="https://the-hw-insider.pages.dev/issues/lego-brick/og.png" />
+  <meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Two Microns of Click" />
+  <meta name="twitter:description" content="How a 1958 sketch of three hollow tubes and tolerances 35 times finer than a human hair make every LEGO brick snap together across seven decades." />
+  <meta name="twitter:image" content="https://the-hw-insider.pages.dev/issues/lego-brick/og.png" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Two Microns of Click", "description": "How a 1958 sketch of three hollow tubes and tolerances 35 times finer than a human hair make every LEGO brick snap together across seven decades.", "datePublished": "2026-12-06", "author": {"@type": "Person", "name": "Saahir Essa"}, "publisher": {"@type": "Organization", "name": "The HW Insider"}, "mainEntityOfPage": "https://the-hw-insider.pages.dev/issues/lego-brick/", "image": "https://the-hw-insider.pages.dev/issues/lego-brick/og.png"}</script>
+  <link rel="stylesheet" href="../../assets/styles/fonts.css" />
+  <link rel="stylesheet" href="../../assets/styles/tokens.css" />
+  <link rel="stylesheet" href="../../assets/styles/article.css" />
+  <link rel="stylesheet" href="../../assets/styles/diagram-tokens.css" />
+  <link rel="stylesheet" href="../../assets/styles/site.css" />
+</head>
+<body>
+  <aside class="float-nav" data-float-nav data-export-hide aria-label="Section outline">
+    <button type="button" class="float-nav__trigger" data-float-nav-trigger aria-expanded="false" aria-label="Toggle section outline">
+        <span class="float-nav__tick is-active" aria-hidden="true"></span>
+        <span class="float-nav__tick" aria-hidden="true"></span>
+        <span class="float-nav__tick" aria-hidden="true"></span>
+        <span class="float-nav__tick" aria-hidden="true"></span>
+        <span class="float-nav__tick" aria-hidden="true"></span>
+        <span class="float-nav__tick" aria-hidden="true"></span>
+        <span class="float-nav__tick" aria-hidden="true"></span>
+    </button>
+    <div class="float-nav__panel">
+      <div class="float-nav__head">
+        <span class="float-nav__label">On this page</span>
+        <div class="float-nav__actions">
+          <button type="button" class="float-nav__icon-btn" data-float-nav-pin aria-pressed="false" title="Pin outline open">Pin</button>
+          <button type="button" class="float-nav__icon-btn" data-float-nav-close aria-label="Collapse outline" title="Collapse">×</button>
+        </div>
+      </div>
+      <div class="float-nav__meta">1,643 words · 6 figs · 8 min</div>
+      <ol class="float-nav__list">
+          <li><a class="float-nav__link is-active" href="#top"><span class="float-nav__num">00</span><span>Overview</span></a></li>
+          <li><a class="float-nav__link" href="#the-1958-geometric-breakthrough"><span class="float-nav__num">01</span><span>The 1958 Geometric Breakthrough</span></a></li>
+          <li><a class="float-nav__link" href="#the-hidden-02-mm-gap-and-the-56-grid"><span class="float-nav__num">02</span><span>The Hidden 0.2 mm Gap and the 5:6 Grid</span></a></li>
+          <li><a class="float-nav__link" href="#why-2-microns-matters-at-36-billion-bricks-a-year"><span class="float-nav__num">03</span><span>Why 2 Microns Matters at 36 Billion Bricks a Year</span></a></li>
+          <li><a class="float-nav__link" href="#taming-shrinkage-in-a-7-second-shot"><span class="float-nav__num">04</span><span>Taming Shrinkage in a 7-Second Shot</span></a></li>
+          <li><a class="float-nav__link" href="#feel-the-tolerance-window-yourself"><span class="float-nav__num">05</span><span>Feel the Tolerance Window Yourself</span></a></li>
+          <li><a class="float-nav__link" href="#glossary"><span class="float-nav__num">GL</span><span>Glossary</span></a></li>
+      </ol>
+    </div>
+  </aside>
+
+  <div id="top" class="page-shell">
+    <header class="masthead">
+  <div class="masthead__left">
+    <a class="masthead__title" href="../../" data-site-nav="home">The HW Insider</a>
+    <span class="masthead__sep" aria-hidden="true">/</span>
+    <span class="masthead__sub">Issue 02</span>
+  </div>
+  <nav class="masthead__nav" aria-label="Publication navigation">
+    <a class="masthead__pill" href="../../" data-site-nav="home">Issues</a>
+    <a class="masthead__pill" href="../../about/" data-site-nav="about">About</a>
+    <button type="button" class="masthead__pill" data-open-float-nav>Outline</button>
+    <a class="masthead__pill masthead__pill--primary" href="#subscribe">Subscribe</a>
+  </nav>
+</header>
+
+    <main>
+      <header class="article-hero">
+        <div class="article-pill">
+          <span class="article-pill__kicker">Issue 02</span>
+          <span class="article-pill__dot" aria-hidden="true">·</span>
+          <span>8 min read</span>
+          <span class="article-pill__dot" aria-hidden="true">·</span>
+          <span>6 figures</span>
+          <span class="article-pill__dot" aria-hidden="true">·</span>
+          <span>1,643 words</span>
+        </div>
+        <h1>Two Microns of Click</h1>
+        <p class="article-subtitle">How a 1958 sketch of three hollow tubes and tolerances 35 times finer than a human hair make every LEGO brick snap together across seven decades.</p>
+        <div class="chip-row" style="margin-top:0.9rem;"><span class="topic-chip">Mechanical Design</span><span class="topic-chip">Precision Molding</span><span class="topic-chip">Tolerances</span></div>
+      </header>
+
+      
+
+      <article class="prose">
+        <p class="lead-paragraph">Pick up a red 2×4 LEGO brick molded in Billund, Denmark in 1958 and press it onto a brand-new brick pulled from a box this morning. You will feel the same unmistakable, velvety resistance—and hear the exact same crisp snap.</p>
+
+<p>That cross-generational click is not luck, and it is not magic plastic. It is the result of two interlocking breakthroughs: a remarkably clever bit of Euclidean geometry patented on a Tuesday afternoon in 1958, backed by a high-volume manufacturing discipline tighter than most aerospace consumer hardware.</p>
+
+<figure class="ms-figure" id="fig-01-anatomy" data-fig-id="FIG_001" data-fig-title="2×4 Brick Anatomy">
+  <div class="ms-figure__plate">
+    <span class="ms-figure__tag ms-figure__tag--tl">FIG_001</span>
+    <span class="ms-figure__tag ms-figure__tag--tr">[ 2×4 Brick Anatomy ]</span>
+    <span class="ms-figure__tag ms-figure__tag--br">[ mm · iso 30° ]</span>
+    <svg class="ms-svg" viewBox="0 0 680 300" data-tier="M" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="30-degree isometric half-section of a 2x4 LEGO brick: 4.8 mm studs on an 8.0 mm pitch, 1.2 mm ABS walls and a hollow 6.51 mm coupling tube seen through the cut face.">
+  <defs>
+    <marker id="l1-dot" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.2" markerHeight="4.2"><circle cx="4" cy="4" r="2.2" fill="#687080" /></marker>
+    <marker id="l1-dot-ink" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.2" markerHeight="4.2"><circle cx="4" cy="4" r="2.2" fill="#565e6d" /></marker>
+    <marker id="l1-dot-blue" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.4" markerHeight="4.4"><circle cx="4" cy="4" r="2.3" fill="#2563eb" /></marker>
+    <marker id="l1-dot-defect" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.4" markerHeight="4.4"><circle cx="4" cy="4" r="2.3" fill="#b93815" /></marker>
+    <marker id="l1-arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#2563eb" /></marker>
+    <marker id="l1-arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#687080" /></marker>
+    <marker id="l1-arr-defect" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#b93815" /></marker>
+    <marker id="l1-tick-blue" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#2563eb" stroke-width="1" /></marker>
+    <marker id="l1-tick-muted" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#687080" stroke-width="1" /></marker>
+    <marker id="l1-tick-defect" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#b93815" stroke-width="1" /></marker>
+    <pattern id="l1-hatch-steel" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fbfcfd" /><line x1="0" y1="0" x2="0" y2="6" stroke="#cfd5e2" stroke-width="0.5" /></pattern>
+    <pattern id="l1-stipple-abs" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#f5f8ff" /><circle cx="1.8" cy="1.8" r="0.55" fill="#93b4e8" opacity="0.55" /><circle cx="5.2" cy="5.2" r="0.55" fill="#93b4e8" opacity="0.45" /></pattern>
+    <clipPath id="l1-hole"><path d="M 95.61,62.4 L 95.61,12 L 24.94,52.8 L 24.94,103.2 Z" /></clipPath>
+  </defs>
+  <g data-layer="headings" transform="translate(295.97, 0)">
+    <text x="24.94" y="22" text-anchor="middle" class="ms-lbl-ink" data-role="heading">half section · 31.8 × 15.8 × 9.6 mm</text>
+  </g>
+  <g data-auto-center="true" transform="translate(295.97, 120.36)">
+  <g data-layer="guides_back">
+    <path d="M 101.84,1.2 L 166.28,38.4 L 83.14,86.4 L 18.71,49.2 M 166.28,38.4 L 166.28,96 L 83.14,144 L 18.71,106.8 M 83.14,86.4 L 83.14,144" fill="none" stroke="#94a3b8" stroke-width="0.5" stroke-linejoin="round" stroke-dasharray="3 3"/>
+  </g>
+  <g data-layer="substrate">
+    <path d="M 0,-57.6 L 101.84,1.2 L 18.71,49.2 L -83.14,-9.6 Z" fill="#ffffff" stroke="none" />
+    <path d="M -83.14,-9.6 L 18.71,49.2 L 18.71,106.8 L -83.14,48 Z" fill="#f4f6f9" stroke="none" />
+    <path d="M 101.84,1.2 L 18.71,49.2 L 18.71,106.8 L 24.94,103.2 L 24.94,52.8 L 95.61,12 L 95.61,62.4 L 101.84,58.8 Z" fill="url(#l1-stipple-abs)" stroke="none" />
+  </g>
+  <g data-layer="cavity_interior">
+    <path d="M 95.61,62.4 L 95.61,12 L 24.94,52.8 L 24.94,103.2 Z" fill="#e5e8ef" stroke="none" />
+  </g>
+  <g data-layer="mid_relief">
+    <g clip-path="url(#l1-hole)"><polygon points="65.4,20.4 65.4,22.8 64.68,25.18 63.25,27.44 61.17,29.52 58.49,31.37 55.29,32.92 51.68,34.12 47.76,34.94 43.65,35.36 43.65,85.76 47.76,85.34 51.68,84.52 55.29,83.32 58.49,81.77 61.17,79.92 63.25,77.84 64.68,75.58 65.4,73.2 65.4,70.8" fill="#c2dbfd" stroke="#c2dbfd" stroke-width="0.3" /><polygon points="43.65,35.36 39.48,35.36 35.38,34.94 31.46,34.12 27.85,32.92 24.65,31.37 21.97,29.52 19.88,27.44 18.46,25.18 17.73,22.8 17.73,73.2 18.46,75.58 19.88,77.84 21.97,79.92 24.65,81.77 27.85,83.32 31.46,84.52 35.38,85.34 39.48,85.76 43.65,85.76" fill="#ddebfd" stroke="#ddebfd" stroke-width="0.3" /><polyline points="65.4,70.8 65.4,73.2 64.68,75.58 63.25,77.84 61.17,79.92 58.49,81.77 55.29,83.32 51.68,84.52 47.76,85.34 43.65,85.76 39.48,85.76 35.38,85.34 31.46,84.52 27.85,83.32 24.65,81.77 21.97,79.92 19.88,77.84 18.46,75.58 17.73,73.2" fill="none" stroke="#2563eb" stroke-width="0.75" stroke-linejoin="round" /><line x1="65.4" y1="20.4" x2="65.4" y2="70.8" stroke="#2563eb" stroke-width="0.75" /><line x1="17.73" y1="22.8" x2="17.73" y2="73.2" stroke="#2563eb" stroke-width="0.75" /><polygon points="58.49,31.37 55.29,32.92 51.68,34.12 47.76,34.94 43.65,35.36 39.48,35.36 35.38,34.94 31.46,34.12 27.85,32.92 24.65,31.37 21.97,29.52 19.88,27.44 18.46,25.18 17.73,22.8 17.73,20.4 18.46,18.02 19.88,15.76 21.97,13.68 24.65,11.83 27.85,10.28 31.46,9.08 35.38,8.26 39.48,7.84 43.65,7.84 47.76,8.26 51.68,9.08 55.29,10.28 58.49,11.83 61.17,13.68 63.25,15.76 64.68,18.02 65.4,20.4 65.4,22.8 64.68,25.18 63.25,27.44 61.17,29.52" fill="#f2f7ff" stroke="#2563eb" stroke-width="0.75" stroke-linejoin="round" /><polygon points="54.04,28.8 51.69,29.94 49.02,30.83 46.13,31.44 43.11,31.74 40.03,31.74 37,31.44 34.12,30.83 31.45,29.94 29.1,28.8 27.12,27.44 25.59,25.9 24.53,24.24 24,22.49 24,20.71 24.53,18.96 25.59,17.3 27.12,15.76 29.1,14.4 31.45,13.26 34.12,12.37 37,11.76 40.03,11.46 43.11,11.46 46.13,11.76 49.02,12.37 51.69,13.26 54.04,14.4 56.02,15.76 57.55,17.3 58.6,18.96 59.14,20.71 59.14,22.49 58.6,24.24 57.55,25.9 56.02,27.44" fill="#c2dbfd" stroke="#2563eb" stroke-width="0.5" /></g>
+  </g>
+  <g data-layer="upper_relief">
+    <g><polygon points="17.57,-44.57 17.57,-42.79 17.04,-41.04 15.98,-39.38 14.45,-37.84 12.47,-36.48 10.12,-35.34 7.45,-34.45 4.56,-33.84 1.54,-33.54 1.54,-23.46 4.56,-23.76 7.45,-24.37 10.12,-25.26 12.47,-26.4 14.45,-27.76 15.98,-29.3 17.04,-30.96 17.57,-32.71 17.57,-34.49" fill="#e5e8ef" stroke="#e5e8ef" stroke-width="0.3" /><polygon points="1.54,-33.54 -1.54,-33.54 -4.56,-33.84 -7.45,-34.45 -10.12,-35.34 -12.47,-36.48 -14.45,-37.84 -15.98,-39.38 -17.04,-41.04 -17.57,-42.79 -17.57,-32.71 -17.04,-30.96 -15.98,-29.3 -14.45,-27.76 -12.47,-26.4 -10.12,-25.26 -7.45,-24.37 -4.56,-23.76 -1.54,-23.46 1.54,-23.46" fill="#f4f6f9" stroke="#f4f6f9" stroke-width="0.3" /><polyline points="17.57,-34.49 17.57,-32.71 17.04,-30.96 15.98,-29.3 14.45,-27.76 12.47,-26.4 10.12,-25.26 7.45,-24.37 4.56,-23.76 1.54,-23.46 -1.54,-23.46 -4.56,-23.76 -7.45,-24.37 -10.12,-25.26 -12.47,-26.4 -14.45,-27.76 -15.98,-29.3 -17.04,-30.96 -17.57,-32.71" fill="none" stroke="#11141a" stroke-width="0.75" stroke-linejoin="round" /><line x1="17.57" y1="-44.57" x2="17.57" y2="-34.49" stroke="#11141a" stroke-width="0.75" /><line x1="-17.57" y1="-42.79" x2="-17.57" y2="-32.71" stroke="#11141a" stroke-width="0.75" /><polygon points="12.47,-36.48 10.12,-35.34 7.45,-34.45 4.56,-33.84 1.54,-33.54 -1.54,-33.54 -4.56,-33.84 -7.45,-34.45 -10.12,-35.34 -12.47,-36.48 -14.45,-37.84 -15.98,-39.38 -17.04,-41.04 -17.57,-42.79 -17.57,-44.57 -17.04,-46.32 -15.98,-47.98 -14.45,-49.52 -12.47,-50.88 -10.12,-52.02 -7.45,-52.91 -4.56,-53.52 -1.54,-53.82 1.54,-53.82 4.56,-53.52 7.45,-52.91 10.12,-52.02 12.47,-50.88 14.45,-49.52 15.98,-47.98 17.04,-46.32 17.57,-44.57 17.57,-42.79 17.04,-41.04 15.98,-39.38 14.45,-37.84" fill="#ffffff" stroke="#11141a" stroke-width="0.75" stroke-linejoin="round" /></g>
+    <g><polygon points="59.14,-20.57 59.14,-18.79 58.6,-17.04 57.55,-15.38 56.02,-13.84 54.04,-12.48 51.69,-11.34 49.02,-10.45 46.13,-9.84 43.11,-9.54 43.11,0.54 46.13,0.24 49.02,-0.37 51.69,-1.26 54.04,-2.4 56.02,-3.76 57.55,-5.3 58.6,-6.96 59.14,-8.71 59.14,-10.49" fill="#c2dbfd" stroke="#c2dbfd" stroke-width="0.3" /><polygon points="43.11,-9.54 40.03,-9.54 37,-9.84 34.12,-10.45 31.45,-11.34 29.1,-12.48 27.12,-13.84 25.59,-15.38 24.53,-17.04 24,-18.79 24,-8.71 24.53,-6.96 25.59,-5.3 27.12,-3.76 29.1,-2.4 31.45,-1.26 34.12,-0.37 37,0.24 40.03,0.54 43.11,0.54" fill="#ddebfd" stroke="#ddebfd" stroke-width="0.3" /><polyline points="59.14,-10.49 59.14,-8.71 58.6,-6.96 57.55,-5.3 56.02,-3.76 54.04,-2.4 51.69,-1.26 49.02,-0.37 46.13,0.24 43.11,0.54 40.03,0.54 37,0.24 34.12,-0.37 31.45,-1.26 29.1,-2.4 27.12,-3.76 25.59,-5.3 24.53,-6.96 24,-8.71" fill="none" stroke="#2563eb" stroke-width="0.75" stroke-linejoin="round" /><line x1="59.14" y1="-20.57" x2="59.14" y2="-10.49" stroke="#2563eb" stroke-width="0.75" /><line x1="24" y1="-18.79" x2="24" y2="-8.71" stroke="#2563eb" stroke-width="0.75" /><polygon points="54.04,-12.48 51.69,-11.34 49.02,-10.45 46.13,-9.84 43.11,-9.54 40.03,-9.54 37,-9.84 34.12,-10.45 31.45,-11.34 29.1,-12.48 27.12,-13.84 25.59,-15.38 24.53,-17.04 24,-18.79 24,-20.57 24.53,-22.32 25.59,-23.98 27.12,-25.52 29.1,-26.88 31.45,-28.02 34.12,-28.91 37,-29.52 40.03,-29.82 43.11,-29.82 46.13,-29.52 49.02,-28.91 51.69,-28.02 54.04,-26.88 56.02,-25.52 57.55,-23.98 58.6,-22.32 59.14,-20.57 59.14,-18.79 58.6,-17.04 57.55,-15.38 56.02,-13.84" fill="#f2f7ff" stroke="#2563eb" stroke-width="0.75" stroke-linejoin="round" /></g>
+    <g><polygon points="-24,-20.57 -24,-18.79 -24.53,-17.04 -25.59,-15.38 -27.12,-13.84 -29.1,-12.48 -31.45,-11.34 -34.12,-10.45 -37,-9.84 -40.03,-9.54 -40.03,0.54 -37,0.24 -34.12,-0.37 -31.45,-1.26 -29.1,-2.4 -27.12,-3.76 -25.59,-5.3 -24.53,-6.96 -24,-8.71 -24,-10.49" fill="#e5e8ef" stroke="#e5e8ef" stroke-width="0.3" /><polygon points="-40.03,-9.54 -43.11,-9.54 -46.13,-9.84 -49.02,-10.45 -51.69,-11.34 -54.04,-12.48 -56.02,-13.84 -57.55,-15.38 -58.6,-17.04 -59.14,-18.79 -59.14,-8.71 -58.6,-6.96 -57.55,-5.3 -56.02,-3.76 -54.04,-2.4 -51.69,-1.26 -49.02,-0.37 -46.13,0.24 -43.11,0.54 -40.03,0.54" fill="#f4f6f9" stroke="#f4f6f9" stroke-width="0.3" /><polyline points="-24,-10.49 -24,-8.71 -24.53,-6.96 -25.59,-5.3 -27.12,-3.76 -29.1,-2.4 -31.45,-1.26 -34.12,-0.37 -37,0.24 -40.03,0.54 -43.11,0.54 -46.13,0.24 -49.02,-0.37 -51.69,-1.26 -54.04,-2.4 -56.02,-3.76 -57.55,-5.3 -58.6,-6.96 -59.14,-8.71" fill="none" stroke="#11141a" stroke-width="0.75" stroke-linejoin="round" /><line x1="-24" y1="-20.57" x2="-24" y2="-10.49" stroke="#11141a" stroke-width="0.75" /><line x1="-59.14" y1="-18.79" x2="-59.14" y2="-8.71" stroke="#11141a" stroke-width="0.75" /><polygon points="-29.1,-12.48 -31.45,-11.34 -34.12,-10.45 -37,-9.84 -40.03,-9.54 -43.11,-9.54 -46.13,-9.84 -49.02,-10.45 -51.69,-11.34 -54.04,-12.48 -56.02,-13.84 -57.55,-15.38 -58.6,-17.04 -59.14,-18.79 -59.14,-20.57 -58.6,-22.32 -57.55,-23.98 -56.02,-25.52 -54.04,-26.88 -51.69,-28.02 -49.02,-28.91 -46.13,-29.52 -43.11,-29.82 -40.03,-29.82 -37,-29.52 -34.12,-28.91 -31.45,-28.02 -29.1,-26.88 -27.12,-25.52 -25.59,-23.98 -24.53,-22.32 -24,-20.57 -24,-18.79 -24.53,-17.04 -25.59,-15.38 -27.12,-13.84" fill="#ffffff" stroke="#11141a" stroke-width="0.75" stroke-linejoin="round" /></g>
+    <g><polygon points="17.57,3.43 17.57,5.21 17.04,6.96 15.98,8.62 14.45,10.16 12.47,11.52 10.12,12.66 7.45,13.55 4.56,14.16 1.54,14.46 1.54,24.54 4.56,24.24 7.45,23.63 10.12,22.74 12.47,21.6 14.45,20.24 15.98,18.7 17.04,17.04 17.57,15.29 17.57,13.51" fill="#e5e8ef" stroke="#e5e8ef" stroke-width="0.3" /><polygon points="1.54,14.46 -1.54,14.46 -4.56,14.16 -7.45,13.55 -10.12,12.66 -12.47,11.52 -14.45,10.16 -15.98,8.62 -17.04,6.96 -17.57,5.21 -17.57,15.29 -17.04,17.04 -15.98,18.7 -14.45,20.24 -12.47,21.6 -10.12,22.74 -7.45,23.63 -4.56,24.24 -1.54,24.54 1.54,24.54" fill="#f4f6f9" stroke="#f4f6f9" stroke-width="0.3" /><polyline points="17.57,13.51 17.57,15.29 17.04,17.04 15.98,18.7 14.45,20.24 12.47,21.6 10.12,22.74 7.45,23.63 4.56,24.24 1.54,24.54 -1.54,24.54 -4.56,24.24 -7.45,23.63 -10.12,22.74 -12.47,21.6 -14.45,20.24 -15.98,18.7 -17.04,17.04 -17.57,15.29" fill="none" stroke="#11141a" stroke-width="0.75" stroke-linejoin="round" /><line x1="17.57" y1="3.43" x2="17.57" y2="13.51" stroke="#11141a" stroke-width="0.75" /><line x1="-17.57" y1="5.21" x2="-17.57" y2="15.29" stroke="#11141a" stroke-width="0.75" /><polygon points="12.47,11.52 10.12,12.66 7.45,13.55 4.56,14.16 1.54,14.46 -1.54,14.46 -4.56,14.16 -7.45,13.55 -10.12,12.66 -12.47,11.52 -14.45,10.16 -15.98,8.62 -17.04,6.96 -17.57,5.21 -17.57,3.43 -17.04,1.68 -15.98,0.02 -14.45,-1.52 -12.47,-2.88 -10.12,-4.02 -7.45,-4.91 -4.56,-5.52 -1.54,-5.82 1.54,-5.82 4.56,-5.52 7.45,-4.91 10.12,-4.02 12.47,-2.88 14.45,-1.52 15.98,0.02 17.04,1.68 17.57,3.43 17.57,5.21 17.04,6.96 15.98,8.62 14.45,10.16" fill="#ffffff" stroke="#11141a" stroke-width="0.75" stroke-linejoin="round" /></g>
+  </g>
+  <g data-layer="contours">
+    <line x1="-83.14" y1="-9.6" x2="18.71" y2="49.2" stroke="#565e6d" stroke-width="0.75" stroke-linecap="round"/>
+    <line x1="101.84" y1="1.2" x2="18.71" y2="49.2" stroke="#565e6d" stroke-width="0.75" stroke-linecap="round"/>
+    <line x1="18.71" y1="49.2" x2="18.71" y2="106.8" stroke="#565e6d" stroke-width="0.75" stroke-linecap="round"/>
+    <path d="M 0,-57.6 L 101.84,1.2 L 101.84,58.8 L 95.61,62.4 L 95.61,12 L 24.94,52.8 L 24.94,103.2 L 18.71,106.8 L -83.14,48 L -83.14,-9.6 Z" fill="none" stroke="#11141a" stroke-width="1.25" stroke-linejoin="round" />
+  </g>
+  <g data-layer="annotations">
+    <line x1="-85.64" y1="48" x2="-100.64" y2="48" stroke="#687080" stroke-width="0.5" data-role="dim-ext" />
+    <line x1="-85.64" y1="-9.6" x2="-100.64" y2="-9.6" stroke="#687080" stroke-width="0.5" data-role="dim-ext" />
+    <line x1="-97.14" y1="48" x2="-97.14" y2="-9.6" stroke="#687080" stroke-width="0.75" marker-start="url(#l1-tick-muted)" marker-end="url(#l1-tick-muted)" data-role="dim" />
+    <text x="-104.14" y="23.1" text-anchor="end" class="ms-lbl" data-role="dim-text">9.6 mm</text>
+    <line x1="-22.03" y1="-47.77" x2="-33.53" y2="-67.68" stroke="#2563eb" stroke-width="0.5" data-role="dim-ext" />
+    <line x1="-63.6" y1="-23.77" x2="-75.1" y2="-43.68" stroke="#2563eb" stroke-width="0.5" data-role="dim-ext" />
+    <line x1="-31.78" y1="-64.65" x2="-73.35" y2="-40.65" stroke="#2563eb" stroke-width="0.75" marker-start="url(#l1-tick-blue)" marker-end="url(#l1-tick-blue)" data-role="dim" />
+    <text x="-59.57" y="-48.75" text-anchor="end" class="ms-lbl-blue" data-role="dim-text"></text>
+    <path d="M -52.57,-52.65 L -86.57,-52.65" fill="none" stroke="#2563eb" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#l1-dot-blue)" />
+    <text x="-92.57" y="-48.75" text-anchor="end" class="ms-lbl-blue" data-role="callout">8.0 mm stud pitch</text>
+    <path d="M 59.21,-19.68 L 174.28,-39.68 L 188.28,-39.68" fill="none" stroke="#2563eb" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#l1-dot-blue)" />
+    <text x="194.28" y="-35.78" text-anchor="start" class="ms-lbl-blue" data-role="callout">Ø 4.8 mm stud</text>
+    <path d="M 39.49,68.4 L 174.28,107.49 L 188.28,107.49" fill="none" stroke="#2563eb" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#l1-dot-blue)" />
+    <text x="194.28" y="111.39" text-anchor="start" class="ms-lbl-blue" data-role="callout">Ø 6.51 mm tube</text>
+    <path d="M 21.82,95.4 L 174.28,150.28 L 188.28,150.28" fill="none" stroke="#565e6d" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#l1-dot-ink)" />
+    <text x="194.28" y="154.18" text-anchor="start" class="ms-lbl-ink" data-role="callout">1.2 mm ABS wall</text>
+  </g>
+  </g>
+</svg>
+  </div>
+  
+  <figcaption class="ms-figure__caption"><span class="ms-figure__caption-num">Fig 1.</span> A 30-degree isometric cutaway of the classic 2×4 LEGO brick (31.8 × 15.8 × 9.6 mm): eight 4.80 mm top studs on an 8.0 mm pitch pair with three hollow 6.51 mm coupling tubes and slim 1.2 mm outer walls.</figcaption>
+</figure>
+
+<h2 id="the-1958-geometric-breakthrough"><span class="section-num">01</span>The 1958 Geometric Breakthrough<a class="heading-anchor" href="#the-1958-geometric-breakthrough" aria-label="Link to section 01">#</a></h2>
+
+<p>LEGO did not invent the hollow plastic building brick. Its first plastic bricks in 1949—called Automatic Binding Bricks—were essentially empty rectangular shells with round studs on top. They stacked neatly on a table, yet models fell apart the moment a child picked them up.</p>
+
+<p>The mechanical flaw was simple: an empty hollow box only touches a row of studs along its outer perimeter walls. Nothing pushes back from the inside. Bump a tower sideways and the studs pivot freely into the hollow void.</p>
+
+<p>On January 23, 1958, Godtfred Kirk Christiansen sketched a solution that turned a fragile stacking toy into a precision construction system. Five days later, at 1:58 PM on January 28, 1958, LEGO filed its landmark patent for <button type="button" class="term-ref" id="ref-stud-and-tube-1" data-term="stud-and-tube">stud-and-tube coupling<sup class="term-ref__sup">1</sup></button>.</p>
+
+<figure class="ms-figure" id="fig-02-coupling" data-fig-id="FIG_002" data-fig-title="Hollow Shell vs. Tube Lock">
+  <div class="ms-figure__plate">
+    <span class="ms-figure__tag ms-figure__tag--tl">FIG_002</span>
+    <span class="ms-figure__tag ms-figure__tag--tr">[ Hollow Shell vs. Tube Lock ]</span>
+    <span class="ms-figure__tag ms-figure__tag--br">[ mm · top view ]</span>
+    <svg class="ms-svg" viewBox="0 0 680 240" data-tier="S" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Top-down underside of a pre-1958 hollow brick, where studs slip in an open void, versus the 1958 stud-and-tube brick whose 6.51 mm tube and 0.3 mm wall ribs clamp each stud at three points.">
+  <defs>
+    <marker id="l2-dot" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.2" markerHeight="4.2"><circle cx="4" cy="4" r="2.2" fill="#687080" /></marker>
+    <marker id="l2-dot-ink" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.2" markerHeight="4.2"><circle cx="4" cy="4" r="2.2" fill="#565e6d" /></marker>
+    <marker id="l2-dot-blue" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.4" markerHeight="4.4"><circle cx="4" cy="4" r="2.3" fill="#2563eb" /></marker>
+    <marker id="l2-dot-defect" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.4" markerHeight="4.4"><circle cx="4" cy="4" r="2.3" fill="#b93815" /></marker>
+    <marker id="l2-arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#2563eb" /></marker>
+    <marker id="l2-arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#687080" /></marker>
+    <marker id="l2-arr-defect" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#b93815" /></marker>
+    <marker id="l2-tick-blue" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#2563eb" stroke-width="1" /></marker>
+    <marker id="l2-tick-muted" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#687080" stroke-width="1" /></marker>
+    <marker id="l2-tick-defect" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#b93815" stroke-width="1" /></marker>
+    <pattern id="l2-hatch-steel" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fbfcfd" /><line x1="0" y1="0" x2="0" y2="6" stroke="#cfd5e2" stroke-width="0.5" /></pattern>
+    <pattern id="l2-stipple-abs" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#f5f8ff" /><circle cx="1.8" cy="1.8" r="0.55" fill="#93b4e8" opacity="0.55" /><circle cx="5.2" cy="5.2" r="0.55" fill="#93b4e8" opacity="0.45" /></pattern>
+  </defs>
+  <g data-layer="headings" transform="translate(59.59, 0)">
+    <text x="150" y="22" text-anchor="middle" class="ms-lbl-ink" data-role="heading">pre-1958 hollow shell</text>
+    <text x="404" y="22" text-anchor="middle" class="ms-lbl-blue" data-role="heading">1958 stud-and-tube</text>
+  </g>
+  <g data-auto-center="true" transform="translate(59.59, 1.61)">
+  <g data-layer="substrate">
+    <rect x="78.9" y="48.9" width="142.2" height="142.2" fill="#f4f6f9" stroke="#11141a" stroke-width="1.25" />
+    <rect x="89.7" y="59.7" width="120.6" height="120.6" fill="#ffffff" stroke="#565e6d" stroke-width="0.5" />
+    <rect x="332.9" y="48.9" width="142.2" height="142.2" fill="#f4f6f9" stroke="#11141a" stroke-width="1.25" />
+    <rect x="343.7" y="59.7" width="120.6" height="120.6" fill="#ffffff" stroke="#565e6d" stroke-width="0.5" />
+  </g>
+  <g data-layer="mid_relief">
+    <circle cx="119" cy="89" r="21.6" fill="none" stroke="#b93815" stroke-width="0.5" stroke-dasharray="2.5 2" />
+    <circle cx="114" cy="84" r="21.6" fill="#ffffff" stroke="#11141a" stroke-width="0.75" />
+    <circle cx="119" cy="151" r="21.6" fill="none" stroke="#b93815" stroke-width="0.5" stroke-dasharray="2.5 2" />
+    <circle cx="114" cy="156" r="21.6" fill="#ffffff" stroke="#11141a" stroke-width="0.75" />
+    <circle cx="181" cy="89" r="21.6" fill="none" stroke="#b93815" stroke-width="0.5" stroke-dasharray="2.5 2" />
+    <circle cx="186" cy="84" r="21.6" fill="#ffffff" stroke="#11141a" stroke-width="0.75" />
+    <circle cx="181" cy="151" r="21.6" fill="none" stroke="#b93815" stroke-width="0.5" stroke-dasharray="2.5 2" />
+    <circle cx="186" cy="156" r="21.6" fill="#ffffff" stroke="#11141a" stroke-width="0.75" />
+    <rect x="365" y="59.7" width="6" height="2.7" fill="#ddebfd" stroke="#2563eb" stroke-width="0.5" />
+    <rect x="365" y="177.6" width="6" height="2.7" fill="#ddebfd" stroke="#2563eb" stroke-width="0.5" />
+    <rect x="343.7" y="81" width="2.7" height="6" fill="#ddebfd" stroke="#2563eb" stroke-width="0.5" />
+    <rect x="461.6" y="81" width="2.7" height="6" fill="#ddebfd" stroke="#2563eb" stroke-width="0.5" />
+    <rect x="437" y="59.7" width="6" height="2.7" fill="#ddebfd" stroke="#2563eb" stroke-width="0.5" />
+    <rect x="437" y="177.6" width="6" height="2.7" fill="#ddebfd" stroke="#2563eb" stroke-width="0.5" />
+    <rect x="343.7" y="153" width="2.7" height="6" fill="#ddebfd" stroke="#2563eb" stroke-width="0.5" />
+    <rect x="461.6" y="153" width="2.7" height="6" fill="#ddebfd" stroke="#2563eb" stroke-width="0.5" />
+    <circle cx="368" cy="84" r="21.6" fill="#ffffff" stroke="#11141a" stroke-width="0.75" />
+    <circle cx="368" cy="156" r="21.6" fill="#ffffff" stroke="#11141a" stroke-width="0.75" />
+    <circle cx="440" cy="84" r="21.6" fill="#ffffff" stroke="#11141a" stroke-width="0.75" />
+    <circle cx="440" cy="156" r="21.6" fill="#ffffff" stroke="#11141a" stroke-width="0.75" />
+  </g>
+  <g data-layer="upper_relief">
+    <path d="M 374.7,120 a 29.29,29.29 0 1,0 58.59,0 a 29.29,29.29 0 1,0 -58.59,0 Z M 382.4,120 a 21.6,21.6 0 1,1 43.2,0 a 21.6,21.6 0 1,1 -43.2,0 Z" fill="#ddebfd" fill-rule="evenodd" stroke="#2563eb" stroke-width="0.75" />
+  </g>
+  <g data-layer="contours">
+    <circle cx="440" cy="62.4" r="3" fill="#2563eb" stroke="none" />
+    <circle cx="461.6" cy="84" r="3" fill="#2563eb" stroke="none" />
+    <circle cx="424.71" cy="99.29" r="3" fill="#2563eb" stroke="none" />
+  </g>
+  <g data-layer="annotations">
+    <path d="M 92.4,84 L 62.9,84" fill="none" stroke="#565e6d" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#l2-dot-ink)" />
+    <text x="56.9" y="87.9" text-anchor="end" class="ms-lbl-ink" data-role="callout">Ø 4.8 mm stud</text>
+    <path d="M 138,120 L 62.9,120" fill="none" stroke="#b93815" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#l2-dot-defect)" />
+    <text x="56.9" y="123.9" text-anchor="end" class="ms-lbl-defect" data-role="callout">open void</text>
+    <path d="M 461.6,84 L 491.1,84" fill="none" stroke="#2563eb" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#l2-dot-blue)" />
+    <text x="497.1" y="87.9" text-anchor="start" class="ms-lbl-blue" data-role="callout">3-point clamp</text>
+    <path d="M 433.3,120 L 491.1,120" fill="none" stroke="#2563eb" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#l2-dot-blue)" />
+    <text x="497.1" y="123.9" text-anchor="start" class="ms-lbl-blue" data-role="callout">Ø 6.51 mm tube</text>
+    <path d="M 461.6,156 L 491.1,156" fill="none" stroke="#687080" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#l2-dot)" />
+    <text x="497.1" y="159.9" text-anchor="start" class="ms-lbl" data-role="callout">0.3 mm rib</text>
+    <text x="150" y="215.1" text-anchor="middle" class="ms-lbl-defect" data-role="label">2-edge contact · slips</text>
+    <text x="404" y="215.1" text-anchor="middle" class="ms-lbl-blue" data-role="label">8√2 − 4.80 = 6.51 mm</text>
+  </g>
+  </g>
+</svg>
+  </div>
+  
+  <figcaption class="ms-figure__caption"><span class="ms-figure__caption-num">Fig 2.</span> Before 1958, studs rattled inside an empty box. Adding a central hollow tube of exact diameter 6.51 mm (8√2 − 4.80 mm) pinches every stud at three tangent points—two outer wall ribs and one tube wall—locking it against rotation and slip.</figcaption>
+</figure>
+
+<p>Look closely at the math in that diagram, because it is pure mechanical elegance. Adjacent stud centers sit on an exact 8.0 mm square grid, so the diagonal distance between opposite stud centers is 8√2 ≈ 11.314 mm. Subtract the 4.80 mm diameter of a single stud, and the open diagonal gap right in the middle is <strong>6.514 mm</strong>.</p>
+
+<p>LEGO sets the outer diameter of every underside tube to <strong>6.51 mm</strong>. On the opposite side of each stud, tiny 0.3 mm vertical ribs molded inside the 1.2 mm outer wall bridge the remaining space (1.2 mm wall + 0.3 mm rib + 2.4 mm stud radius = 3.9 mm, matching half the brick&#x27;s 7.8 mm single-stud width).</p>
+
+<p>Every single stud is therefore gripped like a three-jaw machinist chuck: pressed inward by two outer wall ribs and wedged outward by the cylindrical tube. Even better, the tube&#x27;s <em>inner</em> diameter is 4.80 mm—so a single stud can also center cleanly inside a tube for half-stud offsets. With this one coupling rule, Danish mathematician Søren Eilers proved in 2005 that just six 2×4 bricks combine in <strong>915,103,765</strong> distinct ways.</p>
+
+<h2 id="the-hidden-02-mm-gap-and-the-56-grid"><span class="section-num">02</span>The Hidden 0.2 mm Gap and the 5:6 Grid<a class="heading-anchor" href="#the-hidden-02-mm-gap-and-the-56-grid" aria-label="Link to section 02">#</a></h2>
+
+<p>A brick that fits tightly on its own still fails if twenty bricks lined up in a row bind against their neighbors. In mechanical engineering, this cumulative error is called <button type="button" class="term-ref" id="ref-tolerance-stack-up-1" data-term="tolerance-stack-up">tolerance stack-up<sup class="term-ref__sup">2</sup></button>.</p>
+
+<p>If a nominal 8.0 mm brick were actually molded 8.00 mm wide, even a microscopic +0.02 mm bulge on fifty adjacent bricks would add up to a full millimeter of conflict—warping baseplates and making long walls impossible to press flat.</p>
+
+<p>LEGO solves this silently by shaving <strong>0.1 mm</strong> off every exterior wall. A 2×4 brick sits on a 16.0 × 32.0 mm grid, yet its physical plastic shell measures <strong>15.8 × 31.8 mm</strong>. Every time you place two bricks side by side, you leave an intentional <strong>0.2 mm</strong> breathing channel between them—wide enough to swallow decades of wear and thermal expansion, yet narrow enough to look razor-crisp to the naked eye.</p>
+
+<figure class="ms-figure" id="fig-03-modular" data-fig-id="FIG_003" data-fig-title="0.2 mm Gap &amp; 5:6 Ratio">
+  <div class="ms-figure__plate">
+    <span class="ms-figure__tag ms-figure__tag--tl">FIG_003</span>
+    <span class="ms-figure__tag ms-figure__tag--tr">[ 0.2 mm Gap &amp; 5:6 Ratio ]</span>
+    <span class="ms-figure__tag ms-figure__tag--br">[ mm · elevation ]</span>
+    <svg class="ms-svg" viewBox="0 0 680 240" data-tier="S" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Elevation: two bricks separated by the deliberate 0.2 mm play gap (0.1 mm per side), and a 48 mm square grid where five 9.6 mm bricks equal six 8.0 mm studs and three 3.2 mm plates equal one brick.">
+  <defs>
+    <marker id="l3-dot" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.2" markerHeight="4.2"><circle cx="4" cy="4" r="2.2" fill="#687080" /></marker>
+    <marker id="l3-dot-ink" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.2" markerHeight="4.2"><circle cx="4" cy="4" r="2.2" fill="#565e6d" /></marker>
+    <marker id="l3-dot-blue" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.4" markerHeight="4.4"><circle cx="4" cy="4" r="2.3" fill="#2563eb" /></marker>
+    <marker id="l3-dot-defect" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.4" markerHeight="4.4"><circle cx="4" cy="4" r="2.3" fill="#b93815" /></marker>
+    <marker id="l3-arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#2563eb" /></marker>
+    <marker id="l3-arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#687080" /></marker>
+    <marker id="l3-arr-defect" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#b93815" /></marker>
+    <marker id="l3-tick-blue" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#2563eb" stroke-width="1" /></marker>
+    <marker id="l3-tick-muted" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#687080" stroke-width="1" /></marker>
+    <marker id="l3-tick-defect" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#b93815" stroke-width="1" /></marker>
+    <pattern id="l3-hatch-steel" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fbfcfd" /><line x1="0" y1="0" x2="0" y2="6" stroke="#cfd5e2" stroke-width="0.5" /></pattern>
+    <pattern id="l3-stipple-abs" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#f5f8ff" /><circle cx="1.8" cy="1.8" r="0.55" fill="#93b4e8" opacity="0.55" /><circle cx="5.2" cy="5.2" r="0.55" fill="#93b4e8" opacity="0.45" /></pattern>
+  </defs>
+  <g data-layer="headings" transform="translate(9.53, 0)">
+    <text x="129" y="22" text-anchor="middle" class="ms-lbl-ink" data-role="heading">0.2 mm play gap</text>
+    <text x="412" y="22" text-anchor="middle" class="ms-lbl-blue" data-role="heading">5 bricks = 6 studs</text>
+  </g>
+  <g data-auto-center="true" transform="translate(9.53, 0.61)">
+  <g data-layer="guides_back">
+    <rect x="118" y="110" width="22" height="84" fill="#2563eb" stroke="none" fill-opacity="0.08"/>
+    <line x1="129" y1="90" x2="129" y2="202" stroke="#94a3b8" stroke-width="0.5" stroke-dasharray="3 3"/>
+  </g>
+  <g data-layer="substrate">
+    <rect x="62" y="94" width="34" height="16" fill="#ffffff" stroke="#11141a" stroke-width="0.75" />
+    <rect x="40" y="110" width="78" height="84" fill="#f4f6f9" stroke="#11141a" stroke-width="1.25" />
+    <rect x="162" y="94" width="34" height="16" fill="#ffffff" stroke="#11141a" stroke-width="0.75" />
+    <rect x="140" y="110" width="78" height="84" fill="#f4f6f9" stroke="#11141a" stroke-width="1.25" />
+    <rect x="344.8" y="45" width="14.4" height="5" fill="#f2f7ff" stroke="#2563eb" stroke-width="0.75" />
+    <rect x="368.8" y="45" width="14.4" height="5" fill="#f2f7ff" stroke="#2563eb" stroke-width="0.75" />
+    <rect x="392.8" y="45" width="14.4" height="5" fill="#f2f7ff" stroke="#2563eb" stroke-width="0.75" />
+    <rect x="416.8" y="45" width="14.4" height="5" fill="#f2f7ff" stroke="#2563eb" stroke-width="0.75" />
+    <rect x="440.8" y="45" width="14.4" height="5" fill="#f2f7ff" stroke="#2563eb" stroke-width="0.75" />
+    <rect x="464.8" y="45" width="14.4" height="5" fill="#f2f7ff" stroke="#2563eb" stroke-width="0.75" />
+    <rect x="340" y="50" width="144" height="28.8" fill="#ddebfd" stroke="none" />
+    <rect x="340" y="78.8" width="144" height="115.2" fill="#ffffff" stroke="none" />
+  </g>
+  <g data-layer="mid_relief">
+    <line x1="340" y1="59.6" x2="484" y2="59.6" stroke="#2563eb" stroke-width="0.75" />
+    <line x1="340" y1="69.2" x2="484" y2="69.2" stroke="#2563eb" stroke-width="0.75" />
+    <line x1="340" y1="78.8" x2="484" y2="78.8" stroke="#565e6d" stroke-width="0.75" />
+    <line x1="340" y1="107.6" x2="484" y2="107.6" stroke="#565e6d" stroke-width="0.75" />
+    <line x1="340" y1="136.4" x2="484" y2="136.4" stroke="#565e6d" stroke-width="0.75" />
+    <line x1="340" y1="165.2" x2="484" y2="165.2" stroke="#565e6d" stroke-width="0.75" />
+  </g>
+  <g data-layer="contours">
+    <rect x="340" y="50" width="144" height="144" fill="none" stroke="#11141a" stroke-width="1.25" />
+  </g>
+  <g data-layer="annotations">
+    <line x1="118" y1="107.5" x2="118" y2="76.5" stroke="#2563eb" stroke-width="0.5" data-role="dim-ext" />
+    <line x1="140" y1="107.5" x2="140" y2="76.5" stroke="#2563eb" stroke-width="0.5" data-role="dim-ext" />
+    <line x1="118" y1="80" x2="140" y2="80" stroke="#2563eb" stroke-width="0.75" marker-start="url(#l3-tick-blue)" marker-end="url(#l3-tick-blue)" data-role="dim" />
+    <text x="129" y="73" text-anchor="middle" class="ms-lbl-blue" data-role="dim-text">0.2 mm (0.1 / side)</text>
+    <text x="129" y="221" text-anchor="middle" class="ms-lbl-muted" data-role="label">no bind on long walls</text>
+    <line x1="486.5" y1="50" x2="501.5" y2="50" stroke="#2563eb" stroke-width="0.5" data-role="dim-ext" />
+    <line x1="486.5" y1="194" x2="501.5" y2="194" stroke="#2563eb" stroke-width="0.5" data-role="dim-ext" />
+    <line x1="498" y1="50" x2="498" y2="194" stroke="#2563eb" stroke-width="0.75" marker-start="url(#l3-tick-blue)" marker-end="url(#l3-tick-blue)" data-role="dim" />
+    <text x="505" y="125.9" text-anchor="start" class="ms-lbl-blue" data-role="dim-text">5 × 9.6 = 48.0 mm</text>
+    <line x1="340" y1="196.5" x2="340" y2="209.5" stroke="#2563eb" stroke-width="0.5" data-role="dim-ext" />
+    <line x1="484" y1="196.5" x2="484" y2="209.5" stroke="#2563eb" stroke-width="0.5" data-role="dim-ext" />
+    <line x1="340" y1="206" x2="484" y2="206" stroke="#2563eb" stroke-width="0.75" marker-start="url(#l3-tick-blue)" marker-end="url(#l3-tick-blue)" data-role="dim" />
+    <text x="412" y="221" text-anchor="middle" class="ms-lbl-blue" data-role="dim-text">6 × 8.0 = 48.0 mm</text>
+    <path d="M 340,64.4 L 322,64.4" fill="none" stroke="#2563eb" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#l3-dot-blue)" />
+    <text x="316" y="68.3" text-anchor="end" class="ms-lbl-blue" data-role="callout">3 × 3.2 mm</text>
+  </g>
+  </g>
+</svg>
+  </div>
+  
+  <figcaption class="ms-figure__caption"><span class="ms-figure__caption-num">Fig 3.</span> Left: shaving 0.1 mm off each exterior face leaves a deliberate 0.2 mm play gap so long walls never bind. Right: three 3.2 mm plates equal one 9.6 mm brick, and five stacked bricks (48.0 mm) match six studs across (48.0 mm) to the tenth of a millimeter.</figcaption>
+</figure>
+
+<p>The vertical math is just as disciplined. A standard brick body is <strong>9.6 mm</strong> tall—exactly three times the height of a <strong>3.2 mm</strong> flat plate. Because 5 × 9.6 mm = 48.0 mm and 6 × 8.0 mm = 48.0 mm, the entire LEGO universe obeys a clean <button type="button" class="term-ref" id="ref-snot-ratio-1" data-term="snot-ratio">5:6 modular ratio<sup class="term-ref__sup">3</sup></button>. Turn a five-brick tower on its side and its height matches a six-stud beam with zero fractional leftovers.</p>
+
+<div class="spec-table-wrap"><table class="spec-table"><thead><tr><th>Feature</th><th>Nominal Grid</th><th>Actual Molded Spec</th><th>Engineering Purpose</th></tr></thead><tbody><tr><td>Stud pitch</td><td>8.00 mm</td><td>8.00 mm</td><td>Universal X/Y coordinate lattice across all sets</td></tr><tr><td>2×4 brick width</td><td>16.00 mm</td><td>15.80 mm</td><td>0.1 mm inset/side (0.2 mm gap) eliminates stack-up bind</td></tr><tr><td>Brick height</td><td>9.60 mm</td><td>9.60 mm</td><td>Equals 3 plates (3.2 mm) and locks the 5:6 sideways ratio</td></tr><tr><td>Stud diameter</td><td>4.80 mm</td><td>4.80 mm</td><td>Mates with both outer wall ribs and tube interior bores</td></tr><tr><td>Tube outer diameter</td><td>6.514 mm</td><td>6.51 mm</td><td>Exact Pythagorean lock (8√2 − 4.80 mm) for 3-point clamp</td></tr><tr><td>Mold machining tolerance</td><td>—</td><td>±0.002 mm (2 µm)</td><td>Keeps finished bricks inside the ±10 µm clutch window</td></tr></tbody></table></div>
+
+<hr class="dashed-rule" />
+
+<h2 id="why-2-microns-matters-at-36-billion-bricks-a-year"><span class="section-num">03</span>Why 2 Microns Matters at 36 Billion Bricks a Year<a class="heading-anchor" href="#why-2-microns-matters-at-36-billion-bricks-a-year" aria-label="Link to section 03">#</a></h2>
+
+<p>Geometry alone cannot hold a castle together. What makes a LEGO brick feel alive in your hands is <button type="button" class="term-ref" id="ref-clutch-power-1" data-term="clutch-power">clutch power<sup class="term-ref__sup">4</sup></button>—an engineered elastic <button type="button" class="term-ref" id="ref-interference-fit-1" data-term="interference-fit">interference fit<sup class="term-ref__sup">5</sup></button> tuned so tightly that a brick stays locked upside down under gravity, yet releases smoothly for a six-year-old&#x27;s fingers.</p>
+
+<p>That ergonomic window is razor-thin. If the mating diameters drift just 25 micrometers too small, the elastic squeeze vanishes and the brick falls off under its own weight. Drift 25 micrometers too large, and friction spikes nonlinearly—requiring pliers to separate and leaving permanent white stretch marks called <button type="button" class="term-ref" id="ref-stress-whitening-1" data-term="stress-whitening">stress whitening<sup class="term-ref__sup">6</sup></button>.</p>
+
+<p>To keep finished bricks reliably inside a <strong>±10 µm</strong> (0.01 mm) band across roughly <strong>36 billion elements per year</strong> (~1,140 bricks every second), LEGO machines its critical hardened-steel mold cavities to <strong>±2 µm</strong> (0.002 mm) using precision grinding and <button type="button" class="term-ref" id="ref-wire-edm-1" data-term="wire-edm">wire EDM<sup class="term-ref__sup">7</sup></button>.</p>
+
+<figure class="ms-figure" id="fig-04-scale" data-fig-id="FIG_004" data-fig-title="Tolerance Scale vs. Hair">
+  <div class="ms-figure__plate">
+    <span class="ms-figure__tag ms-figure__tag--tl">FIG_004</span>
+    <span class="ms-figure__tag ms-figure__tag--tr">[ Tolerance Scale vs. Hair ]</span>
+    <span class="ms-figure__tag ms-figure__tag--br">[ µm · 1:1 ]</span>
+    <svg class="ms-svg" viewBox="0 0 680 240" data-tier="S" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="True-scale comparison on one datum: the 2 micrometre steel-mold tolerance and 10 micrometre brick tolerance next to the cross-section of a 70 micrometre human hair.">
+  <defs>
+    <marker id="l4-dot" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.2" markerHeight="4.2"><circle cx="4" cy="4" r="2.2" fill="#687080" /></marker>
+    <marker id="l4-dot-ink" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.2" markerHeight="4.2"><circle cx="4" cy="4" r="2.2" fill="#565e6d" /></marker>
+    <marker id="l4-dot-blue" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.4" markerHeight="4.4"><circle cx="4" cy="4" r="2.3" fill="#2563eb" /></marker>
+    <marker id="l4-dot-defect" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.4" markerHeight="4.4"><circle cx="4" cy="4" r="2.3" fill="#b93815" /></marker>
+    <marker id="l4-arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#2563eb" /></marker>
+    <marker id="l4-arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#687080" /></marker>
+    <marker id="l4-arr-defect" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#b93815" /></marker>
+    <marker id="l4-tick-blue" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#2563eb" stroke-width="1" /></marker>
+    <marker id="l4-tick-muted" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#687080" stroke-width="1" /></marker>
+    <marker id="l4-tick-defect" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#b93815" stroke-width="1" /></marker>
+    <pattern id="l4-hatch-steel" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fbfcfd" /><line x1="0" y1="0" x2="0" y2="6" stroke="#cfd5e2" stroke-width="0.5" /></pattern>
+    <pattern id="l4-stipple-abs" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#f5f8ff" /><circle cx="1.8" cy="1.8" r="0.55" fill="#93b4e8" opacity="0.55" /><circle cx="5.2" cy="5.2" r="0.55" fill="#93b4e8" opacity="0.45" /></pattern>
+  </defs>
+  <g data-auto-center="true" transform="translate(10, -4.39)">
+  <g data-layer="substrate">
+    <line x1="60" y1="180" x2="600" y2="180" stroke="#11141a" stroke-width="1.25" stroke-linecap="round" />
+  </g>
+  <g data-layer="mid_relief">
+    <rect x="120" y="176" width="56" height="4" fill="#2563eb" stroke="none" />
+    <rect x="250" y="160" width="56" height="20" fill="#ddebfd" stroke="#2563eb" stroke-width="0.75" />
+    <circle cx="450" cy="110" r="70" fill="#f4f6f9" stroke="none" />
+    <circle cx="410" cy="160" r="0.44" fill="#94a3b8" opacity="0.55" />
+    <circle cx="420" cy="150" r="0.44" fill="#94a3b8" opacity="0.55" />
+    <circle cx="420" cy="160" r="0.53" fill="#94a3b8" opacity="0.55" />
+    <circle cx="430" cy="140" r="0.44" fill="#94a3b8" opacity="0.55" />
+    <circle cx="430" cy="150" r="0.53" fill="#94a3b8" opacity="0.55" />
+    <circle cx="430" cy="160" r="0.62" fill="#94a3b8" opacity="0.55" />
+    <circle cx="430" cy="170" r="0.71" fill="#94a3b8" opacity="0.55" />
+    <circle cx="440" cy="130" r="0.44" fill="#94a3b8" opacity="0.55" />
+    <circle cx="440" cy="140" r="0.53" fill="#94a3b8" opacity="0.55" />
+    <circle cx="440" cy="150" r="0.62" fill="#94a3b8" opacity="0.55" />
+    <circle cx="440" cy="160" r="0.71" fill="#94a3b8" opacity="0.55" />
+    <circle cx="440" cy="170" r="0.8" fill="#94a3b8" opacity="0.55" />
+    <circle cx="450" cy="120" r="0.44" fill="#94a3b8" opacity="0.55" />
+    <circle cx="450" cy="130" r="0.53" fill="#94a3b8" opacity="0.55" />
+    <circle cx="450" cy="140" r="0.62" fill="#94a3b8" opacity="0.55" />
+    <circle cx="450" cy="150" r="0.71" fill="#94a3b8" opacity="0.55" />
+    <circle cx="450" cy="160" r="0.8" fill="#94a3b8" opacity="0.55" />
+    <circle cx="450" cy="170" r="0.89" fill="#94a3b8" opacity="0.55" />
+    <circle cx="460" cy="110" r="0.44" fill="#94a3b8" opacity="0.55" />
+    <circle cx="460" cy="120" r="0.53" fill="#94a3b8" opacity="0.55" />
+    <circle cx="460" cy="130" r="0.62" fill="#94a3b8" opacity="0.55" />
+    <circle cx="460" cy="140" r="0.71" fill="#94a3b8" opacity="0.55" />
+    <circle cx="460" cy="150" r="0.8" fill="#94a3b8" opacity="0.55" />
+    <circle cx="460" cy="160" r="0.89" fill="#94a3b8" opacity="0.55" />
+    <circle cx="460" cy="170" r="0.97" fill="#94a3b8" opacity="0.55" />
+    <circle cx="470" cy="100" r="0.44" fill="#94a3b8" opacity="0.55" />
+    <circle cx="470" cy="110" r="0.53" fill="#94a3b8" opacity="0.55" />
+    <circle cx="470" cy="120" r="0.62" fill="#94a3b8" opacity="0.55" />
+    <circle cx="470" cy="130" r="0.71" fill="#94a3b8" opacity="0.55" />
+    <circle cx="470" cy="140" r="0.8" fill="#94a3b8" opacity="0.55" />
+    <circle cx="470" cy="150" r="0.89" fill="#94a3b8" opacity="0.55" />
+    <circle cx="470" cy="160" r="0.97" fill="#94a3b8" opacity="0.55" />
+    <circle cx="470" cy="170" r="1.06" fill="#94a3b8" opacity="0.55" />
+    <circle cx="480" cy="90" r="0.44" fill="#94a3b8" opacity="0.55" />
+    <circle cx="480" cy="100" r="0.53" fill="#94a3b8" opacity="0.55" />
+    <circle cx="480" cy="110" r="0.62" fill="#94a3b8" opacity="0.55" />
+    <circle cx="480" cy="120" r="0.71" fill="#94a3b8" opacity="0.55" />
+    <circle cx="480" cy="130" r="0.8" fill="#94a3b8" opacity="0.55" />
+    <circle cx="480" cy="140" r="0.89" fill="#94a3b8" opacity="0.55" />
+    <circle cx="480" cy="150" r="0.97" fill="#94a3b8" opacity="0.55" />
+    <circle cx="480" cy="160" r="1.06" fill="#94a3b8" opacity="0.55" />
+    <circle cx="490" cy="80" r="0.44" fill="#94a3b8" opacity="0.55" />
+    <circle cx="490" cy="90" r="0.53" fill="#94a3b8" opacity="0.55" />
+    <circle cx="490" cy="100" r="0.62" fill="#94a3b8" opacity="0.55" />
+    <circle cx="490" cy="110" r="0.71" fill="#94a3b8" opacity="0.55" />
+    <circle cx="490" cy="120" r="0.8" fill="#94a3b8" opacity="0.55" />
+    <circle cx="490" cy="130" r="0.89" fill="#94a3b8" opacity="0.55" />
+    <circle cx="490" cy="140" r="0.97" fill="#94a3b8" opacity="0.55" />
+    <circle cx="490" cy="150" r="1.06" fill="#94a3b8" opacity="0.55" />
+    <circle cx="490" cy="160" r="1.15" fill="#94a3b8" opacity="0.55" />
+    <circle cx="500" cy="70" r="0.44" fill="#94a3b8" opacity="0.55" />
+    <circle cx="500" cy="80" r="0.53" fill="#94a3b8" opacity="0.55" />
+    <circle cx="500" cy="90" r="0.62" fill="#94a3b8" opacity="0.55" />
+    <circle cx="500" cy="100" r="0.71" fill="#94a3b8" opacity="0.55" />
+    <circle cx="500" cy="110" r="0.8" fill="#94a3b8" opacity="0.55" />
+    <circle cx="500" cy="120" r="0.89" fill="#94a3b8" opacity="0.55" />
+    <circle cx="500" cy="130" r="0.97" fill="#94a3b8" opacity="0.55" />
+    <circle cx="500" cy="140" r="1.06" fill="#94a3b8" opacity="0.55" />
+    <circle cx="500" cy="150" r="1.15" fill="#94a3b8" opacity="0.55" />
+    <circle cx="510" cy="90" r="0.71" fill="#94a3b8" opacity="0.55" />
+    <circle cx="510" cy="100" r="0.8" fill="#94a3b8" opacity="0.55" />
+    <circle cx="510" cy="110" r="0.89" fill="#94a3b8" opacity="0.55" />
+    <circle cx="510" cy="120" r="0.97" fill="#94a3b8" opacity="0.55" />
+    <circle cx="510" cy="130" r="1.06" fill="#94a3b8" opacity="0.55" />
+    <circle cx="450" cy="110" r="70" fill="none" stroke="#11141a" stroke-width="1.25" />
+  </g>
+  <g data-layer="annotations">
+    <line x1="522.5" y1="180" x2="541.5" y2="180" stroke="#687080" stroke-width="0.5" data-role="dim-ext" />
+    <line x1="522.5" y1="40" x2="541.5" y2="40" stroke="#687080" stroke-width="0.5" data-role="dim-ext" />
+    <line x1="538" y1="180" x2="538" y2="40" stroke="#687080" stroke-width="0.75" marker-start="url(#l4-tick-muted)" marker-end="url(#l4-tick-muted)" data-role="dim" />
+    <text x="545" y="113.9" text-anchor="start" class="ms-lbl" data-role="dim-text">Ø 70 µm</text>
+    <text x="148" y="206" text-anchor="middle" class="ms-lbl-blue" data-role="label">±2 µm mold</text>
+    <text x="278" y="206" text-anchor="middle" class="ms-lbl-ink" data-role="label">±10 µm brick</text>
+    <text x="450" y="206" text-anchor="middle" class="ms-lbl-muted" data-role="label">human hair · 35× the mold spec</text>
+  </g>
+  </g>
+</svg>
+  </div>
+  
+  <figcaption class="ms-figure__caption"><span class="ms-figure__caption-num">Fig 4.</span> True 1:1 cross-sectional comparison: LEGO&#x27;s 2 µm steel mold tolerance is 1/35th the width of a 70 µm human hair, keeping finished molded bricks cleanly inside a 10 µm fit window.</figcaption>
+</figure>
+
+<p>Each multi-cavity injection mold weighs hundreds of kilograms, costs between $200,000 and $360,000, and is tracked down to the individual cavity—look inside the underside of any LEGO brick under bright light and you will spot a tiny embossed mold and cavity number. If a single brick fails automated optical inspection or a clutch-force pull test, factory engineers can trace it back to the exact steel pocket that cast it within seconds. Once abrasive molten plastic wears a cavity near the edge of spec—often after more than 100 million cycles—the entire steel mold is retired.</p>
+
+<h2 id="taming-shrinkage-in-a-7-second-shot"><span class="section-num">04</span>Taming Shrinkage in a 7-Second Shot<a class="heading-anchor" href="#taming-shrinkage-in-a-7-second-shot" aria-label="Link to section 04">#</a></h2>
+
+<p>Machining steel to 2 microns is only half the battle. Plastic does not stay the size of its mold.</p>
+
+<p>LEGO switched from cellulose acetate (which warped over time) to <button type="button" class="term-ref" id="ref-abs-thermoplastic-1" data-term="abs-thermoplastic">ABS thermoplastic<sup class="term-ref__sup">8</sup></button> in 1963 for one decisive manufacturing reason: ABS is an <em>amorphous</em> polymer. Unlike semi-crystalline plastics (such as polypropylene or nylon) that form messy crystal pockets and shrink unevenly as they cool, amorphous ABS exhibits smooth, predictable <button type="button" class="term-ref" id="ref-isotropic-shrinkage-1" data-term="isotropic-shrinkage">isotropic shrinkage<sup class="term-ref__sup">9</sup></button> of roughly <strong>0.4% to 0.7%</strong>.</p>
+
+<figure class="ms-figure" id="fig-05-molding" data-fig-id="FIG_005" data-fig-title="Mold Oversize &amp; Shrinkage">
+  <div class="ms-figure__plate">
+    <span class="ms-figure__tag ms-figure__tag--tl">FIG_005</span>
+    <span class="ms-figure__tag ms-figure__tag--tr">[ Mold Oversize &amp; Shrinkage ]</span>
+    <span class="ms-figure__tag ms-figure__tag--br">[ section · 232°C ]</span>
+    <svg class="ms-svg" viewBox="0 0 680 240" data-tier="S" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Section of a water-cooled hardened-steel mold whose cavity is machined about 0.5 percent oversize, filled with 232 degree ABS, and the ejected brick after uniform shrinkage into the 10 micrometre window.">
+  <defs>
+    <marker id="l5-dot" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.2" markerHeight="4.2"><circle cx="4" cy="4" r="2.2" fill="#687080" /></marker>
+    <marker id="l5-dot-ink" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.2" markerHeight="4.2"><circle cx="4" cy="4" r="2.2" fill="#565e6d" /></marker>
+    <marker id="l5-dot-blue" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.4" markerHeight="4.4"><circle cx="4" cy="4" r="2.3" fill="#2563eb" /></marker>
+    <marker id="l5-dot-defect" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.4" markerHeight="4.4"><circle cx="4" cy="4" r="2.3" fill="#b93815" /></marker>
+    <marker id="l5-arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#2563eb" /></marker>
+    <marker id="l5-arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#687080" /></marker>
+    <marker id="l5-arr-defect" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#b93815" /></marker>
+    <marker id="l5-tick-blue" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#2563eb" stroke-width="1" /></marker>
+    <marker id="l5-tick-muted" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#687080" stroke-width="1" /></marker>
+    <marker id="l5-tick-defect" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#b93815" stroke-width="1" /></marker>
+    <pattern id="l5-hatch-steel" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fbfcfd" /><line x1="0" y1="0" x2="0" y2="6" stroke="#cfd5e2" stroke-width="0.5" /></pattern>
+    <pattern id="l5-stipple-abs" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#f5f8ff" /><circle cx="1.8" cy="1.8" r="0.55" fill="#93b4e8" opacity="0.55" /><circle cx="5.2" cy="5.2" r="0.55" fill="#93b4e8" opacity="0.45" /></pattern>
+  </defs>
+  <g data-layer="headings" transform="translate(29.89, 0)">
+    <text x="196.9" y="22" text-anchor="middle" class="ms-lbl-ink" data-role="heading">steel mold · fill</text>
+    <text x="438.6" y="22" text-anchor="middle" class="ms-lbl-blue" data-role="heading">ejected after ~7 s</text>
+  </g>
+  <g data-auto-center="true" transform="translate(29.89, -36.54)">
+  <g data-layer="guides_back">
+    <path d="M 363.8,184.5 L 363.8,121.6 L 385.9,121.6 L 385.9,106.3 L 414.8,106.3 L 414.8,121.6 L 462.4,121.6 L 462.4,106.3 L 491.3,106.3 L 491.3,121.6 L 513.4,121.6 L 513.4,184.5 L 498.1,184.5 L 498.1,136.9 L 447.1,136.9 L 447.1,184.5 L 430.1,184.5 L 430.1,136.9 L 379.1,136.9 L 379.1,184.5 Z" fill="none" stroke="#94a3b8" stroke-width="0.5" stroke-linejoin="round" stroke-dasharray="3 3"/>
+  </g>
+  <g data-layer="substrate">
+    <rect x="100" y="85.9" width="193.8" height="144.5" fill="url(#l5-hatch-steel)" stroke="none" />
+  </g>
+  <g data-layer="mid_relief">
+    <path d="M 122.1,184.5 L 122.1,121.6 L 144.2,121.6 L 144.2,106.3 L 173.1,106.3 L 173.1,121.6 L 220.7,121.6 L 220.7,106.3 L 249.6,106.3 L 249.6,121.6 L 271.7,121.6 L 271.7,184.5 L 256.4,184.5 L 256.4,136.9 L 205.4,136.9 L 205.4,184.5 L 188.4,184.5 L 188.4,136.9 L 137.4,136.9 L 137.4,184.5 Z" fill="#fff4ed" stroke="#b93815" stroke-width="1.25" stroke-linejoin="round" />
+    <line x1="100" y1="184.5" x2="122.1" y2="184.5" stroke="#11141a" stroke-width="0.75" />
+    <line x1="271.7" y1="184.5" x2="293.8" y2="184.5" stroke="#11141a" stroke-width="0.75" />
+    <path d="M 367.54,182.54 L 367.54,122.79 L 388.53,122.79 L 388.53,108.26 L 415.99,108.26 L 415.99,122.79 L 461.21,122.79 L 461.21,108.26 L 488.66,108.26 L 488.66,122.79 L 509.66,122.79 L 509.66,182.54 L 495.12,182.54 L 495.12,137.32 L 446.67,137.32 L 446.67,182.54 L 430.52,182.54 L 430.52,137.32 L 382.07,137.32 L 382.07,182.54 Z" fill="url(#l5-stipple-abs)" stroke="#2563eb" stroke-width="1.25" stroke-linejoin="round" />
+  </g>
+  <g data-layer="contours">
+    <rect x="100" y="85.9" width="193.8" height="144.5" fill="none" stroke="#11141a" stroke-width="1.25" />
+    <circle cx="117" cy="101.2" r="6" fill="#ddebfd" stroke="#2563eb" stroke-width="0.75" />
+    <circle cx="276.8" cy="101.2" r="6" fill="#ddebfd" stroke="#2563eb" stroke-width="0.75" />
+    <circle cx="144.2" cy="211.7" r="6" fill="#ddebfd" stroke="#2563eb" stroke-width="0.75" />
+    <circle cx="249.6" cy="211.7" r="6" fill="#ddebfd" stroke="#2563eb" stroke-width="0.75" />
+  </g>
+  <g data-layer="annotations">
+    <path d="M 111,101.2 L 84,101.2" fill="none" stroke="#2563eb" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#l5-dot-blue)" />
+    <text x="78" y="105.1" text-anchor="end" class="ms-lbl-blue" data-role="callout">cooling ×4</text>
+    <path d="M 122.1,159 L 84,159" fill="none" stroke="#b93815" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#l5-dot-defect)" />
+    <text x="78" y="162.9" text-anchor="end" class="ms-lbl-defect" data-role="callout">232°C melt</text>
+    <text x="196.9" y="254.4" text-anchor="middle" class="ms-lbl-defect" data-role="label">cavity +0.5% oversize</text>
+    <line x1="309.8" y1="153.05" x2="347.8" y2="153.05" stroke="#2563eb" stroke-width="0.75" marker-end="url(#l5-arr-blue)"/>
+    <path d="M 513.4,131.8 L 529.4,131.8" fill="none" stroke="#687080" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#l5-dot)" />
+    <text x="535.4" y="135.7" text-anchor="start" class="ms-lbl" data-role="callout">mold cavity</text>
+    <path d="M 509.66,166.39 L 529.4,166.39" fill="none" stroke="#2563eb" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#l5-dot-blue)" />
+    <text x="535.4" y="170.29" text-anchor="start" class="ms-lbl-blue" data-role="callout">±10 µm part</text>
+    <text x="438.6" y="254.4" text-anchor="middle" class="ms-lbl-muted" data-role="label">−0.5% isotropic shrink</text>
+  </g>
+  </g>
+</svg>
+  </div>
+  
+  <figcaption class="ms-figure__caption"><span class="ms-figure__caption-num">Fig 5.</span> Left: molten ABS at ~232°C packs under high pressure into a water-cooled steel cavity machined ~0.5% oversized. Right: during its ~7-second solidification, the amorphous polymer contracts uniformly into the exact ±10 µm target dimension.</figcaption>
+</figure>
+
+<p>Inside a modern LEGO molding hall, pneumatic tubes feed dried ABS granules into presses that melt the resin to <strong>~232°C</strong> (<code>450°F</code>) and inject it under <strong>25 to 150 tons</strong> of clamping pressure. Every 7-second shot is governed by closed-loop cavity pressure and coolant temperature sensors—even slight swings in packing pressure or dye pigment chemistry can shift final shrinkage by several micrometers, which is why LEGO tunes molding recipes individually for every color.</p>
+
+<div class="qa-block"><div class="qa-row"><span class="qa-row__tag">IN:</span><div>Why do cheap knockoff bricks either fall apart immediately or require teeth to separate?</div></div><div class="qa-row"><span class="qa-row__tag">OUT:</span><div>Not because they lack the 1958 CAD dimensions—those have been public for decades. Knockoffs fail on process stability: slightly worn molds, wider temperature swings, or cheaper semi-crystalline polymers easily push finished stud diameters ±30 µm outside the narrow elastic sweet spot.</div></div></div>
+
+<h2 id="feel-the-tolerance-window-yourself"><span class="section-num">05</span>Feel the Tolerance Window Yourself<a class="heading-anchor" href="#feel-the-tolerance-window-yourself" aria-label="Link to section 05">#</a></h2>
+
+<p>Slide the stud diameter deviation below from <strong>−40 µm</strong> to <strong>+40 µm</strong> (or click the presets) to watch how just a few hundredths of a millimeter—less than half the thickness of a human hair—transforms a LEGO joint from useless wobble to a crisp snap to jammed plastic.</p>
+
+<figure class="ms-figure" id="fig-06-clutch" data-fig-id="FIG_006" data-fig-title="Interactive Clutch Fit" data-clutch-sim>
+  <div class="ms-figure__plate">
+    <span class="ms-figure__tag ms-figure__tag--tl">FIG_006</span>
+    <span class="ms-figure__tag ms-figure__tag--tr">[ Interactive Clutch Fit ]</span>
+    <span class="ms-figure__tag ms-figure__tag--br">[ ±40 µm ]</span>
+    <svg class="ms-svg" viewBox="0 0 680 300" data-tier="M" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interactive true-proportion section of one 4.8 mm stud between the 1.2 mm outer wall and the coupling-tube wall; scrub the deviation from minus 40 to plus 40 micrometres to go from loose to snap to jammed." id="fig-06-clutch-svg">
+  <defs>
+    <marker id="l6-dot" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.2" markerHeight="4.2"><circle cx="4" cy="4" r="2.2" fill="#687080" /></marker>
+    <marker id="l6-dot-ink" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.2" markerHeight="4.2"><circle cx="4" cy="4" r="2.2" fill="#565e6d" /></marker>
+    <marker id="l6-dot-blue" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.4" markerHeight="4.4"><circle cx="4" cy="4" r="2.3" fill="#2563eb" /></marker>
+    <marker id="l6-dot-defect" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.4" markerHeight="4.4"><circle cx="4" cy="4" r="2.3" fill="#b93815" /></marker>
+    <marker id="l6-arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#2563eb" /></marker>
+    <marker id="l6-arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#687080" /></marker>
+    <marker id="l6-arr-defect" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#b93815" /></marker>
+    <marker id="l6-tick-blue" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#2563eb" stroke-width="1" /></marker>
+    <marker id="l6-tick-muted" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#687080" stroke-width="1" /></marker>
+    <marker id="l6-tick-defect" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#b93815" stroke-width="1" /></marker>
+    <pattern id="l6-hatch-steel" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fbfcfd" /><line x1="0" y1="0" x2="0" y2="6" stroke="#cfd5e2" stroke-width="0.5" /></pattern>
+    <pattern id="l6-stipple-abs" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#f5f8ff" /><circle cx="1.8" cy="1.8" r="0.55" fill="#93b4e8" opacity="0.55" /><circle cx="5.2" cy="5.2" r="0.55" fill="#93b4e8" opacity="0.45" /></pattern>
+  </defs>
+  <g data-layer="headings" transform="translate(46.05, 0)">
+    <text x="2.42" y="22" text-anchor="start" class="ms-lbl-ink" data-role="heading">interference fit · section</text>
+    <text id="lc-state-lbl" x="585.48" y="22" text-anchor="end" class="ms-lbl-blue" data-role="heading">±10 µm spec · ~2.1 N snap</text>
+  </g>
+  <g data-auto-center="true" transform="translate(46.05, 4.72)">
+  <g data-layer="substrate">
+    <rect x="140" y="182" width="342" height="22" fill="url(#l6-stipple-abs)" stroke="#2563eb" stroke-width="1.25" />
+    <path id="lc-stud" d="M 210,183 L 210,105 L 428,105 L 428,183" fill="url(#l6-stipple-abs)" stroke="#2563eb" stroke-width="1.25" stroke-linejoin="round" />
+  </g>
+  <g data-layer="mid_relief">
+    <path id="lc-left-wall" d="M 156,88 L 210,88 L 210,182 L 156,182 Z" fill="#f4f6f9" stroke="#11141a" stroke-width="1.25" stroke-linejoin="round" />
+    <path id="lc-right-tube" d="M 428,88 L 466,88 L 466,182 L 428,182 Z" fill="#f4f6f9" stroke="#11141a" stroke-width="1.25" stroke-linejoin="round" />
+  </g>
+  <g data-layer="beam_or_flow">
+    <g id="lc-contact"><line id="lc-band-l" x1="210" y1="111" x2="210" y2="178" stroke="#2563eb" stroke-width="2.5" /><line id="lc-band-r" x1="428" y1="111" x2="428" y2="178" stroke="#2563eb" stroke-width="2.5" /></g>
+  </g>
+  <g data-layer="annotations">
+    <g id="lc-arrows-ok"><line x1="128" y1="150" x2="150" y2="150" stroke="#2563eb" stroke-width="0.75" marker-end="url(#l6-arr-blue)" /><line x1="494" y1="150" x2="472" y2="150" stroke="#2563eb" stroke-width="0.75" marker-end="url(#l6-arr-blue)" /></g><g id="lc-arrows-jam" opacity="0"><line x1="150" y1="150" x2="128" y2="150" stroke="#b93815" stroke-width="0.75" marker-end="url(#l6-arr-defect)" /><line x1="472" y1="150" x2="494" y2="150" stroke="#b93815" stroke-width="0.75" marker-end="url(#l6-arr-defect)" /></g>
+    <line x1="160" y1="238" x2="480" y2="238" stroke="#cfd5e2" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="280" y="233" width="80" height="10" fill="#ddebfd" stroke="#2563eb" stroke-width="0.75" rx="3"/>
+    <circle id="lc-gauge-dot" cx="320" cy="238" r="5" fill="#2563eb" stroke="none" />
+    <text x="160" y="260" text-anchor="start" class="ms-lbl-muted" data-role="label">−40 µm</text>
+    <text x="320" y="260" text-anchor="middle" class="ms-lbl-blue" data-role="label">±10 µm window</text>
+    <text x="480" y="260" text-anchor="end" class="ms-lbl-muted" data-role="label">+40 µm</text>
+    <path d="M 156,112 L 138,112" fill="none" stroke="#565e6d" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#l6-dot-ink)" />
+    <text x="132" y="115.9" text-anchor="end" class="ms-lbl-ink" data-role="callout">outer wall · 1.2 mm</text>
+    <path d="M 319,105 L 470,64 L 484,64" fill="none" stroke="#2563eb" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#l6-dot-blue)" />
+    <text x="490" y="67.9" text-anchor="start" class="ms-lbl-blue" data-role="callout">Ø 4.80 mm stud</text>
+    <path d="M 466,112 L 484,112" fill="none" stroke="#565e6d" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#l6-dot-ink)" />
+    <text x="490" y="115.9" text-anchor="start" class="ms-lbl-ink" data-role="callout">tube wall</text>
+  </g>
+  </g>
+</svg>
+  </div>
+  <div class="ms-scrub" data-export-hide>
+          <div class="ms-scrub__left">
+            <label class="ms-scrub__slider-label">
+              <span class="ms-scrub__readout" data-clutch-readout>Δ = 0 µm</span>
+              <input class="ms-scrub__range" type="range" min="-40" max="40" step="1" value="0" data-clutch-slider aria-label="Stud diameter tolerance deviation in micrometers" />
+            </label>
+          </div>
+          <div class="ms-scrub__right">
+            <div class="ms-scrub__modes" role="group" aria-label="Tolerance presets">
+              <button type="button" class="ms-scrub__mode" data-clutch-preset="-34" aria-pressed="false">−34 µm loose</button>
+              <button type="button" class="ms-scrub__mode is-active" data-clutch-preset="0" aria-pressed="true">0 µm LEGO spec</button>
+              <button type="button" class="ms-scrub__mode" data-clutch-preset="34" data-sim-mode="zero" aria-pressed="false">+34 µm jammed</button>
+            </div>
+            <span class="ms-scrub__status" data-clutch-status aria-live="polite">±10 µm LEGO window · ~2.1 N crisp snap</span>
+          </div>
+        </div>
+  <figcaption class="ms-figure__caption"><span class="ms-figure__caption-num">Fig 6.</span> Scrub the dimensional deviation Δ to see why LEGO invests in ±2 µm molds: inside ±10 µm, elastic wall and tube compression yields a repeatable ~2.1 N snap; outside it, bricks either lose contact completely or spike into damaging hoop stress.</figcaption>
+</figure>
+
+<p>That tiny cobalt zone in the middle of the gauge is the entire secret of LEGO. Anyone can copy three hollow tubes in CAD. What takes seventy years of discipline—and keeps a brick from 1958 clicking crisply onto a brick made today—is holding a quarter-century-worth of plastic toys inside a tolerance band thirty-five times thinner than a single hair.</p>
+      </article>
+
+      <section id="glossary" class="glossary-section" aria-label="Glossary">
+  <div class="glossary-head">
+    <h2>Glossary</h2>
+    <span class="glossary-head__count">09 terms</span>
+  </div>
+  <ol class="glossary-list">
+    <li id="glossary-stud-and-tube" class="glossary-row" data-term-slug="stud-and-tube">
+  <span class="glossary-row__num">01</span>
+  <span class="glossary-row__term">Stud-and-Tube Coupling</span>
+  <p class="glossary-row__def">The 1958 patented underside geometry that places hollow 6.51 mm tubes between rows of 4.80 mm studs, locking every engaged stud at three distinct tangent contact points instead of sliding loosely inside an empty shell.</p>
+  <a class="glossary-row__back" href="#ref-stud-and-tube-1">↑ text</a>
+</li><li id="glossary-tolerance-stack-up" class="glossary-row" data-term-slug="tolerance-stack-up">
+  <span class="glossary-row__num">02</span>
+  <span class="glossary-row__term">Tolerance Stack-Up</span>
+  <p class="glossary-row__def">The cumulative dimensional error that builds up when dozens of manufactured parts are placed side by side; left uncompensated, tiny positive deviations quickly jam long assemblies.</p>
+  <a class="glossary-row__back" href="#ref-tolerance-stack-up-1">↑ text</a>
+</li><li id="glossary-snot-ratio" class="glossary-row" data-term-slug="snot-ratio">
+  <span class="glossary-row__num">03</span>
+  <span class="glossary-row__term">5:6 Modular Ratio</span>
+  <p class="glossary-row__def">The exact geometric alignment where 5 stacked LEGO bricks (5 × 9.6 mm = 48.0 mm) equal the width of 6 studs (6 × 8.0 mm = 48.0 mm), allowing sideways and vertical structures to lock together seamlessly.</p>
+  <a class="glossary-row__back" href="#ref-snot-ratio-1">↑ text</a>
+</li><li id="glossary-clutch-power" class="glossary-row" data-term-slug="clutch-power">
+  <span class="glossary-row__num">04</span>
+  <span class="glossary-row__term">Clutch Power</span>
+  <p class="glossary-row__def">LEGO&#x27;s internal engineering term for the calibrated friction force that holds two bricks firmly together against gravity while still letting a child pull them apart comfortably by hand (~1.5 to 2.5 newtons per stud).</p>
+  <a class="glossary-row__back" href="#ref-clutch-power-1">↑ text</a>
+</li><li id="glossary-interference-fit" class="glossary-row" data-term-slug="interference-fit">
+  <span class="glossary-row__num">05</span>
+  <span class="glossary-row__term">Interference Fit</span>
+  <p class="glossary-row__def">A mechanical joint where a mating part is deliberately sized slightly larger than the opening it enters (by tens of micrometers), relying on elastic deformation of the plastic walls to generate steady clamping friction.</p>
+  <a class="glossary-row__back" href="#ref-interference-fit-1">↑ text</a>
+</li><li id="glossary-stress-whitening" class="glossary-row" data-term-slug="stress-whitening">
+  <span class="glossary-row__num">06</span>
+  <span class="glossary-row__term">Stress Whitening</span>
+  <p class="glossary-row__def">Pale discoloration caused by microscopic crazing and polymer chain stretching when ABS plastic is forced past its elastic yield limit—a classic symptom of over-tight knockoff bricks.</p>
+  <a class="glossary-row__back" href="#ref-stress-whitening-1">↑ text</a>
+</li><li id="glossary-wire-edm" class="glossary-row" data-term-slug="wire-edm">
+  <span class="glossary-row__num">07</span>
+  <span class="glossary-row__term">Wire EDM</span>
+  <p class="glossary-row__def">Electrical Discharge Machining using a hair-thin charged brass wire to erode hardened tool steel with micrometer accuracy and mirror-clean edges—free from the mechanical deflection of rotary cutting tools.</p>
+  <a class="glossary-row__back" href="#ref-wire-edm-1">↑ text</a>
+</li><li id="glossary-abs-thermoplastic" class="glossary-row" data-term-slug="abs-thermoplastic">
+  <span class="glossary-row__num">08</span>
+  <span class="glossary-row__term">ABS Thermoplastic</span>
+  <p class="glossary-row__def">Acrylonitrile Butadiene Styrene—an amorphous engineering polymer chosen by LEGO in 1963 for its high impact toughness, glossy color retention, and hyper-predictable isotropic shrinkage (~0.5%) during cooling.</p>
+  <a class="glossary-row__back" href="#ref-abs-thermoplastic-1">↑ text</a>
+</li><li id="glossary-isotropic-shrinkage" class="glossary-row" data-term-slug="isotropic-shrinkage">
+  <span class="glossary-row__num">09</span>
+  <span class="glossary-row__term">Isotropic Shrinkage</span>
+  <p class="glossary-row__def">Uniform contraction in all three spatial directions as molten amorphous plastic cools into a solid, allowing mold engineers to oversize steel cavities predictably by roughly 0.5% to hit exact final dimensions.</p>
+  <a class="glossary-row__back" href="#ref-isotropic-shrinkage-1">↑ text</a>
+</li>
+  </ol>
+</section>
+
+      <section class="subscribe-card" id="subscribe" aria-label="Newsletter subscription">
+  <div class="subscribe-card__eyebrow">Weekly Newsletter · Beehiiv</div>
+  <h2 class="subscribe-card__title">One illustrated breakdown, every week.</h2>
+  <p class="subscribe-card__desc">Deep visual teardowns of mechanisms, micron-scale manufacturing, and engineering trade-offs—straight to your inbox.</p>
+  <form class="subscribe-form" data-subscribe-form data-provider="beehiiv" data-subscribe-url="" data-action-url="">
+  <input class="subscribe-form__input" type="email" name="email" autocomplete="email" placeholder="you@company.com" aria-label="Email address" required />
+  <button type="submit" class="subscribe-form__btn">Subscribe</button>
+</form>
+<p class="subscribe-form__note" data-subscribe-note aria-live="polite"></p>
+</section>
+<nav class="issue-pager" aria-label="Adjacent issues">
+<a class="issue-pager__card" data-site-nav="issue:dualsense-grip" href="../../issues/dualsense-grip/">
+  <span class="issue-pager__dir">← Previous issue</span>
+  <span class="issue-pager__title">40,000 Invisible Shapes</span>
+  <span class="issue-pager__sub">Issue 01 · 7 min</span>
+</a>
+</nav>
+    </main>
+
+    <footer class="article-colophon-footer">
+  <div class="colophon-bar">
+    <span>The HW Insider · Issue 02</span>
+    <span class="colophon-links"><a href="../../" data-site-nav="home">All issues</a> · <a href="https://saahiressa.com" target="_blank" rel="noopener">Portfolio</a> · <a href="../../sponsor/" data-site-nav="sponsor">Sponsor</a> · <a href="../../rss.xml">RSS</a></span>
+  </div>
+</footer>
+  </div>
+
+  <script src="../../assets/js/article-runtime.js"></script>
+  <script src="../../assets/js/fig-06-clutch-sim.js"></script>
+  <script>
+(function () {
+  document.querySelectorAll('[data-subscribe-form]').forEach(function (form) {
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var input = form.querySelector('input[type="email"]');
+      var note = form.parentElement ? form.parentElement.querySelector('[data-subscribe-note]') : null;
+      var email = (input && input.value ? input.value : '').trim();
+      if (!email) return;
+      var subUrl = (form.getAttribute('data-subscribe-url') || '').trim();
+      var actUrl = (form.getAttribute('data-action-url') || '').trim();
+      if (subUrl) {
+        var sep = subUrl.indexOf('?') === -1 ? '?' : '&';
+        window.open(subUrl + sep + 'email=' + encodeURIComponent(email), '_blank', 'noopener');
+        if (note) note.textContent = 'Opening Beehiiv signup for ' + email + '…';
+        return;
+      }
+      if (actUrl) {
+        form.setAttribute('action', actUrl);
+        form.setAttribute('method', 'post');
+        form.submit();
+        return;
+      }
+      if (note) {
+        note.textContent = 'Saved locally (' + email + '). Add your Beehiiv embed_src or subscribe_url in site.yaml to activate live signups.';
+      }
+      if (input) input.value = '';
+    });
+  });
+})();
+</script>
+</body>
+</html>

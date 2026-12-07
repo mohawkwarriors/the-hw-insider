@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Article Title — Hardware Field Notes</title>
+  <meta name="description" content="Zero-build standalone HTML monograph template using Inter and JetBrains Mono." />
+  <link rel="stylesheet" href="../styles/fonts.css" />
+  <link rel="stylesheet" href="../styles/tokens.css" />
+  <link rel="stylesheet" href="../styles/article.css" />
+  <link rel="stylesheet" href="../diagrams/diagram-tokens.css" />
+</head>
+<body>
+  <aside class="float-nav" data-float-nav data-export-hide aria-label="Section outline">
+    <button type="button" class="float-nav__trigger" data-float-nav-trigger aria-expanded="false" aria-label="Toggle section outline">
+      <span class="float-nav__tick is-active" aria-hidden="true"></span>
+      <span class="float-nav__tick" aria-hidden="true"></span>
+      <span class="float-nav__tick" aria-hidden="true"></span>
+    </button>
+    <div class="float-nav__panel">
+      <div class="float-nav__head">
+        <span class="float-nav__label">On this page</span>
+        <div class="float-nav__actions">
+          <button type="button" class="float-nav__icon-btn" data-float-nav-pin aria-pressed="false" title="Pin outline open">Pin</button>
+          <button type="button" class="float-nav__icon-btn" data-float-nav-close aria-label="Collapse outline" title="Collapse">×</button>
+        </div>
+      </div>
+      <div class="float-nav__meta">~1,200 words · 1 fig · 5 min</div>
+      <ol class="float-nav__list">
+        <li><a class="float-nav__link is-active" href="#top"><span class="float-nav__num">00</span><span>Overview</span></a></li>
+        <li><a class="float-nav__link" href="#section-1"><span class="float-nav__num">01</span><span>Peel Back One Layer at a Time</span></a></li>
+        <li><a class="float-nav__link" href="#glossary"><span class="float-nav__num">GL</span><span>Glossary</span></a></li>
+      </ol>
+    </div>
+  </aside>
+
+  <div id="top" class="page-shell">
+    <header class="masthead">
+      <div class="masthead__left">
+        <a class="masthead__title" href="#top">Hardware Field Notes</a>
+        <span class="masthead__sep" aria-hidden="true">/</span>
+        <span class="masthead__sub">Zero-Build Starter</span>
+      </div>
+      <nav class="masthead__nav" aria-label="Article navigation">
+        <button type="button" class="masthead__pill is-active" data-open-float-nav>Contents</button>
+        <a class="masthead__pill" href="#glossary">Glossary</a>
+      </nav>
+    </header>
+
+    <main>
+      <header class="article-hero">
+        <div class="article-pill">
+          <span class="article-pill__kicker">Starter Template</span>
+          <span class="article-pill__dot" aria-hidden="true">·</span>
+          <span>5 min read</span>
+          <span class="article-pill__dot" aria-hidden="true">·</span>
+          <span>1 figure</span>
+          <span class="article-pill__dot" aria-hidden="true">·</span>
+          <span>zero-build HTML</span>
+        </div>
+        <h1>Your Curiosity-Driven Explainer Title</h1>
+        <p class="article-subtitle">
+          A calm one-sentence subtitle describing the everyday physical or software mystery this piece unpacks from first principles.
+        </p>
+      </header>
+
+      <article class="prose">
+        <p>
+          Have you ever wondered how a quiet everyday mechanism actually works under the hood? Start with a vivid physical detail, keep paragraphs concise, and introduce your first diagram early. Wrap technical jargon in a
+          <button type="button" class="term-ref" data-term="glossary-chip">glossary chip</button>—the runtime script automatically adds the superscript number and opens a clean definition card on click.
+        </p>
+
+        <figure class="ms-figure" id="fig-01" data-fig-id="FIG_001" data-fig-title="Exploded Layer Example">
+          <div class="ms-figure__plate">
+            <span class="ms-figure__tag ms-figure__tag--tl">FIG_001</span>
+            <span class="ms-figure__tag ms-figure__tag--tr">[ EXPLODED LAYER EXAMPLE ]</span>
+            <span class="ms-figure__tag ms-figure__tag--br">[ 1:1 ]</span>
+
+            <svg class="ms-svg" viewBox="0 0 680 240" data-tier="S" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Example 30-degree isometric exploded two-layer technical plate.">
+  <defs>
+    <marker id="st-dot" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.2" markerHeight="4.2"><circle cx="4" cy="4" r="2.2" fill="#687080" /></marker>
+    <marker id="st-dot-ink" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.2" markerHeight="4.2"><circle cx="4" cy="4" r="2.2" fill="#565e6d" /></marker>
+    <marker id="st-dot-blue" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.4" markerHeight="4.4"><circle cx="4" cy="4" r="2.3" fill="#2563eb" /></marker>
+    <marker id="st-dot-defect" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.4" markerHeight="4.4"><circle cx="4" cy="4" r="2.3" fill="#b93815" /></marker>
+    <marker id="st-arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#2563eb" /></marker>
+    <marker id="st-arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#687080" /></marker>
+    <marker id="st-arr-defect" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#b93815" /></marker>
+    <marker id="st-tick-blue" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#2563eb" stroke-width="1" /></marker>
+    <marker id="st-tick-muted" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#687080" stroke-width="1" /></marker>
+    <marker id="st-tick-defect" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#b93815" stroke-width="1" /></marker>
+    <pattern id="st-hatch-steel" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fbfcfd" /><line x1="0" y1="0" x2="0" y2="6" stroke="#cfd5e2" stroke-width="0.5" /></pattern>
+    <pattern id="st-stipple-abs" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#f5f8ff" /><circle cx="1.8" cy="1.8" r="0.55" fill="#93b4e8" opacity="0.55" /><circle cx="5.2" cy="5.2" r="0.55" fill="#93b4e8" opacity="0.45" /></pattern>
+  </defs>
+  <g data-auto-center="true" transform="translate(-55.88, 45.57)">
+  <g data-layer="guides_back">
+    <line x1="391.45" y1="101.8" x2="391.45" y2="43.1" stroke="#94a3b8" stroke-width="0.5" stroke-dasharray="2.5 2.5" />
+    <line x1="208.55" y1="101.8" x2="208.55" y2="43.1" stroke="#94a3b8" stroke-width="0.5" stroke-dasharray="2.5 2.5" />
+  </g>
+  <g data-layer="substrate">
+    <polygon points="300,49 391.45,101.8 300,154.6 208.55,101.8" fill="#ffffff" stroke="#ffffff" stroke-width="0.3" />
+    <polygon points="208.55,101.8 300,154.6 300,165.6 208.55,112.8" fill="#f4f6f9" stroke="#f4f6f9" stroke-width="0.3" />
+    <polygon points="391.45,101.8 300,154.6 300,165.6 391.45,112.8" fill="#e5e8ef" stroke="#e5e8ef" stroke-width="0.3" />
+    <line x1="208.55" y1="101.8" x2="300" y2="154.6" stroke="#565e6d" stroke-width="0.75" stroke-linecap="round" />
+    <line x1="391.45" y1="101.8" x2="300" y2="154.6" stroke="#565e6d" stroke-width="0.75" stroke-linecap="round" />
+    <line x1="300" y1="154.6" x2="300" y2="165.6" stroke="#565e6d" stroke-width="0.75" stroke-linecap="round" />
+    <polygon points="300,49 391.45,101.8 391.45,112.8 300,165.6 208.55,112.8 208.55,101.8" fill="none" stroke="#11141a" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g data-layer="upper_relief">
+    <polygon points="300,-16.74 391.45,36.06 300,88.86 208.55,36.06" fill="#f2f7ff" stroke="#f2f7ff" stroke-width="0.3" />
+    <polygon points="208.55,36.06 300,88.86 300,95.9 208.55,43.1" fill="#ddebfd" stroke="#ddebfd" stroke-width="0.3" />
+    <polygon points="391.45,36.06 300,88.86 300,95.9 391.45,43.1" fill="#c2dbfd" stroke="#c2dbfd" stroke-width="0.3" />
+    <line x1="208.55" y1="36.06" x2="300" y2="88.86" stroke="#3b82f6" stroke-width="0.75" stroke-linecap="round" />
+    <line x1="391.45" y1="36.06" x2="300" y2="88.86" stroke="#3b82f6" stroke-width="0.75" stroke-linecap="round" />
+    <line x1="300" y1="88.86" x2="300" y2="95.9" stroke="#3b82f6" stroke-width="0.75" stroke-linecap="round" />
+    <polygon points="300,-16.74 391.45,36.06 391.45,43.1 300,95.9 208.55,43.1 208.55,36.06" fill="none" stroke="#2563eb" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g data-layer="annotations">
+    <path d="M 359.44,58.06 L 420,50.06 L 434,50.06" fill="none" stroke="#2563eb" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#st-dot-blue)" />
+    <text x="440" y="53.96" text-anchor="start" class="ms-lbl-blue" data-role="callout">focal mechanism layer</text>
+    <path d="M 359.44,126 L 420,134 L 434,134" fill="none" stroke="#687080" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#st-dot)" />
+    <text x="440" y="137.9" text-anchor="start" class="ms-lbl" data-role="callout">neutral substrate</text>
+  </g>
+  </g>
+</svg>
+          </div>
+          <figcaption class="ms-figure__caption">
+            <span class="ms-figure__caption-num">Fig 1.</span> Duplicate this file, replace the inline SVG (or generate one with <code>scripts/iso_draw.py</code>), and run <code>python3 scripts/export_figures.py template/article-starter.html</code> to export dark-mode-safe 2x PNGs for newsletters.
+          </figcaption>
+        </figure>
+
+        <h2 id="section-1">
+          <span class="section-num">01</span>Peel Back One Layer at a Time
+          <a class="heading-anchor" href="#section-1" aria-label="Link to section 01">#</a>
+        </h2>
+
+        <p>
+          Keep prose calm and aligned along one single reading spine. Let clean tables, crisp <button type="button" class="term-ref" data-term="isometric-svg">isometric SVG plates</button>, and generous white margins do the teaching.
+        </p>
+
+        <blockquote>
+          <p>Why restraint works: when 95% of the page is quiet white paper and cool charcoal ink, a single 1px line of cobalt blue immediately commands the reader's eye.</p>
+        </blockquote>
+      </article>
+
+      <section id="glossary" class="glossary-section" aria-label="Glossary">
+        <div class="glossary-head">
+          <h2>Glossary</h2>
+          <span class="glossary-head__count">02 terms</span>
+        </div>
+        <ol class="glossary-list">
+          <li id="glossary-glossary-chip" class="glossary-row" data-term-slug="glossary-chip">
+            <span class="glossary-row__num">01</span>
+            <span class="glossary-row__term">Glossary Chip</span>
+            <p class="glossary-row__def">A softly tinted inline term that reveals a rounded floating definition card without interrupting reading flow.</p>
+            <a class="glossary-row__back" href="#top">↑ text</a>
+          </li>
+          <li id="glossary-isometric-svg" class="glossary-row" data-term-slug="isometric-svg">
+            <span class="glossary-row__num">02</span>
+            <span class="glossary-row__term">Isometric SVG Plate</span>
+            <p class="glossary-row__def">A 30-degree projected vector illustration rendered on a subtle graph-paper inset with separated silhouette, crease, and shading layers.</p>
+            <a class="glossary-row__back" href="#top">↑ text</a>
+          </li>
+        </ol>
+      </section>
+    </main>
+
+    <footer class="article-colophon-footer">
+      <div class="colophon-bar">
+        <span>Hardware Field Notes</span>
+        <span>Zero-Build HTML Starter · v3.0</span>
+        <span>© 2026</span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="../scripts/article-runtime.js"></script>
+</body>
+</html>

@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diagram Component Kit — Hardware Field Notes</title>
+  <meta name="description" content="v4 Cool-Neutral Rounded Monograph SVG grammar: 4-tier stroke hierarchy, cool-neutral + surgical cobalt palette, 3-plane isometric shading, and margin-rail callouts." />
+  <link rel="stylesheet" href="../styles/fonts.css" />
+  <link rel="stylesheet" href="../styles/tokens.css" />
+  <link rel="stylesheet" href="../styles/article.css" />
+  <link rel="stylesheet" href="../diagrams/diagram-tokens.css" />
+  <style>
+    .kit-section {
+      margin: 2.6rem 0;
+    }
+    .kit-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.9rem;
+      margin-bottom: 1.1rem;
+    }
+    .kit-head__title {
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+    }
+    .kit-head__meta {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+      background: var(--surface-tint);
+      padding: 0.2rem 0.6rem;
+      border-radius: var(--radius-pill);
+      white-space: nowrap;
+    }
+    .kit-2col {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.5rem;
+    }
+    .swatch-row {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 0.85rem;
+    }
+    .swatch { font-family: var(--font-mono); font-size: 10.5px; font-weight: 400; font-synthesis: none; }
+    .swatch__box {
+      height: 44px;
+      border: 1px solid var(--rule);
+      border-radius: var(--radius-sm);
+      margin-bottom: 0.45rem;
+    }
+    .swatch__name { display: block; color: var(--ink); font-family: var(--font-sans); font-size: 12px; font-weight: 500; }
+    .swatch__val { color: var(--ink-muted); font-size: 10.5px; }
+    .kit-copy-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+      margin-top: 0.65rem;
+      font-family: var(--font-sans);
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+    }
+    .kit-copy-btn {
+      appearance: none;
+      border: 1px solid var(--rule);
+      border-radius: var(--radius-pill);
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 500;
+      padding: 0.3rem 0.72rem;
+      white-space: nowrap;
+      flex-shrink: 0;
+      box-shadow: var(--shadow-soft);
+      cursor: pointer;
+      transition: border-color 120ms ease, color 120ms ease;
+    }
+    .kit-copy-btn:hover, .kit-copy-btn.is-active {
+      border-color: var(--blueprint);
+      color: var(--blueprint);
+    }
+    @media (max-width: 680px) {
+      .kit-2col { grid-template-columns: 1fr; }
+      .swatch-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="masthead">
+      <div class="masthead__left">
+        <a class="masthead__title" href="../dist/dualsense-grip/index.html">Hardware Field Notes</a>
+        <span class="masthead__sep" aria-hidden="true">/</span>
+        <span class="masthead__sub">Diagram Component Kit</span>
+      </div>
+      <nav class="masthead__nav" aria-label="Kit navigation">
+        <a class="masthead__pill" href="../dist/dualsense-grip/index.html">Article</a>
+        <span class="masthead__pill is-active">Diagram Kit</span>
+        <a class="masthead__pill" href="../STYLE_GUIDE.md">Style Guide</a>
+      </nav>
+    </header>
+
+    <main>
+      <header class="article-hero">
+        <div class="article-pill">
+          <span class="article-pill__kicker">Visual System</span>
+          <span class="article-pill__dot" aria-hidden="true">·</span>
+          <span>4-tier stroke tokens</span>
+          <span class="article-pill__dot" aria-hidden="true">·</span>
+          <span>3-plane isometric shading</span>
+        </div>
+        <h1>Diagram Component Kit</h1>
+        <p class="article-subtitle">
+          Cool-neutral surfaces, surgical cobalt accents, and reusable Python + SVG primitives engineered to stay razor-sharp on web and in email newsletters.
+        </p>
+      </header>
+
+      <!-- 01 Palette & Type Specimen -->
+      <section class="kit-section">
+        <div class="kit-head">
+          <span class="kit-head__title">01 · Cool-Neutral + Surgical Cobalt Palette</span>
+          <span class="kit-head__meta">tokens.css</span>
+        </div>
+        <div class="swatch-row">
+          <div class="swatch"><div class="swatch__box" style="background:#ffffff;"></div><span class="swatch__name">Paper</span><span class="swatch__val">#FFFFFF</span></div>
+          <div class="swatch"><div class="swatch__box" style="background:#f4f6f9;"></div><span class="swatch__name">Tonal Tint</span><span class="swatch__val">#F4F6F9</span></div>
+          <div class="swatch"><div class="swatch__box" style="background:#11141a;"></div><span class="swatch__name">Ink</span><span class="swatch__val">#11141A</span></div>
+          <div class="swatch"><div class="swatch__box" style="background:#2563eb;"></div><span class="swatch__name">Cobalt</span><span class="swatch__val">#2563EB</span></div>
+          <div class="swatch"><div class="swatch__box" style="background:#ddebfd;"></div><span class="swatch__name">Ice Plane</span><span class="swatch__val">#DDEBFD</span></div>
+        </div>
+      </section>
+
+      <!-- 02 Stroke Hierarchy & 3-Plane Isometric Shading -->
+      <section class="kit-section">
+        <div class="kit-head">
+          <span class="kit-head__title">02 · 4-Tier Pen Hierarchy &amp; Isometric Primitives</span>
+          <span class="kit-head__meta">scripts/iso_draw.py</span>
+        </div>
+
+        <div class="kit-2col">
+          <div>
+            <div class="ms-figure__plate" style="padding:2.2rem 1.25rem 1.5rem;">
+              <span class="ms-figure__tag ms-figure__tag--tl">KIT_01</span>
+              <svg class="ms-svg" viewBox="0 0 320 170" xmlns="http://www.w3.org/2000/svg">
+                <line x1="16" y1="26" x2="140" y2="26" stroke="#11141a" stroke-width="1.25" stroke-linecap="round" />
+                <text x="154" y="30" class="ms-lbl-ink" font-size="11">1.25px silhouette</text>
+
+                <line x1="16" y1="64" x2="140" y2="64" stroke="#2563eb" stroke-width="1.25" stroke-linecap="round" />
+                <text x="154" y="68" class="ms-lbl-blue" font-size="11">1.25px focal blue</text>
+
+                <line x1="16" y1="102" x2="140" y2="102" stroke="#565e6d" stroke-width="0.75" stroke-linecap="round" />
+                <text x="154" y="106" class="ms-lbl" font-size="11">0.75px inner crease</text>
+
+                <line x1="16" y1="140" x2="140" y2="140" stroke="#94a3b8" stroke-width="0.5" stroke-dasharray="2.5 2.5" />
+                <text x="154" y="144" class="ms-lbl-muted" font-size="11">0.50px drop guide</text>
+              </svg>
+            </div>
+            <div class="kit-copy-row">
+              <span>Fixed STROKE tiers enforced by lint</span>
+              <button type="button" class="kit-copy-btn" data-copy="stroke">Copy SVG</button>
+            </div>
+          </div>
+
+          <div>
+            <div class="ms-figure__plate" style="padding:2.2rem 1.25rem 1.5rem;">
+              <span class="ms-figure__tag ms-figure__tag--tl">KIT_02</span>
+              <svg class="ms-svg" viewBox="0 0 320 170" xmlns="http://www.w3.org/2000/svg">
+                <line x1="56" y1="58" x2="56" y2="112" stroke="#94a3b8" stroke-width="0.5" stroke-dasharray="2.5 2.5" />
+                <line x1="184" y1="58" x2="184" y2="112" stroke="#94a3b8" stroke-width="0.5" stroke-dasharray="2.5 2.5" />
+                <g transform="translate(120, 112)">
+                  <polygon points="0,-24 64,0 0,24 -64,0" fill="#ffffff" stroke="#ffffff" stroke-width="0.3" />
+                  <polygon points="-64,0 0,24 0,36 -64,12" fill="#f4f6f9" stroke="#f4f6f9" stroke-width="0.3" />
+                  <polygon points="0,24 64,0 64,12 0,36" fill="#e5e8ef" stroke="#e5e8ef" stroke-width="0.3" />
+                  <line x1="-64" y1="0" x2="0" y2="24" stroke="#565e6d" stroke-width="0.75" />
+                  <line x1="64" y1="0" x2="0" y2="24" stroke="#565e6d" stroke-width="0.75" />
+                  <line x1="0" y1="24" x2="0" y2="36" stroke="#565e6d" stroke-width="0.75" />
+                  <polygon points="0,-24 64,0 64,12 0,36 -64,12 -64,0" fill="none" stroke="#11141a" stroke-width="1.25" stroke-linejoin="round" />
+                </g>
+                <g transform="translate(120, 58)">
+                  <polygon points="0,-24 64,0 0,24 -64,0" fill="#f2f7ff" stroke="#f2f7ff" stroke-width="0.3" />
+                  <polygon points="-64,0 0,24 0,32 -64,8" fill="#ddebfd" stroke="#ddebfd" stroke-width="0.3" />
+                  <polygon points="0,24 64,0 64,8 0,32" fill="#c2dbfd" stroke="#c2dbfd" stroke-width="0.3" />
+                  <line x1="-64" y1="0" x2="0" y2="24" stroke="#3b82f6" stroke-width="0.75" />
+                  <line x1="64" y1="0" x2="0" y2="24" stroke="#3b82f6" stroke-width="0.75" />
+                  <line x1="0" y1="24" x2="0" y2="32" stroke="#3b82f6" stroke-width="0.75" />
+                  <polygon points="0,-24 64,0 64,8 0,32 -64,8 -64,0" fill="none" stroke="#2563eb" stroke-width="1.25" stroke-linejoin="round" />
+                </g>
+                <line x1="186" y1="58" x2="212" y2="58" stroke="#2563eb" stroke-width="0.6" />
+                <text x="218" y="62" class="ms-lbl-blue" font-size="11">active wafer</text>
+                <line x1="186" y1="116" x2="212" y2="116" stroke="#687080" stroke-width="0.6" />
+                <text x="218" y="120" class="ms-lbl" font-size="11">substrate</text>
+              </svg>
+            </div>
+            <div class="kit-copy-row">
+              <span>Separated silhouette vs. shading</span>
+              <button type="button" class="kit-copy-btn" data-copy="iso">Copy Python</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 Material Patterns & Unboxed Callouts -->
+      <section class="kit-section">
+        <div class="kit-head">
+          <span class="kit-head__title">03 · Material Hatches, Stipple &amp; Rail Callouts</span>
+          <span class="kit-head__meta">0.50px texture · 0.60px leader</span>
+        </div>
+
+        <div class="ms-figure__plate" style="padding:2.2rem 1.5rem 1.6rem;">
+          <span class="ms-figure__tag ms-figure__tag--tl">KIT_03</span>
+          <span class="ms-figure__tag ms-figure__tag--tr">[ MATERIALS ]</span>
+          <svg class="ms-svg" viewBox="0 0 680 134" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <pattern id="ks-steel" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                <rect width="6" height="6" fill="#fbfcfd" />
+                <line x1="0" y1="0" x2="0" y2="6" stroke="#cfd5e2" stroke-width="0.5" />
+              </pattern>
+              <pattern id="ks-abs" width="7" height="7" patternUnits="userSpaceOnUse">
+                <rect width="7" height="7" fill="#f5f8ff" />
+                <circle cx="1.8" cy="1.8" r="0.55" fill="#93b4e8" opacity="0.55" />
+                <circle cx="5.2" cy="5.2" r="0.55" fill="#93b4e8" opacity="0.45" />
+              </pattern>
+              <marker id="ks-dot" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.4" markerHeight="4.4">
+                <circle cx="4" cy="4" r="2.2" fill="#2563eb" />
+              </marker>
+            </defs>
+            <rect x="44" y="18" width="128" height="74" fill="url(#ks-steel)" stroke="#11141a" stroke-width="1.25" />
+            <text x="108" y="114" text-anchor="middle" class="ms-lbl-ink" font-size="11">steel · 0.50px hatch</text>
+
+            <rect x="234" y="18" width="128" height="74" fill="url(#ks-abs)" stroke="#2563eb" stroke-width="1.25" />
+            <text x="298" y="114" text-anchor="middle" class="ms-lbl-blue" font-size="11">ABS · fine stipple</text>
+
+            <rect x="424" y="34" width="94" height="44" fill="#ffffff" stroke="#11141a" stroke-width="1.25" />
+            <path d="M 502,48 L 538,26 L 552,26" fill="none" stroke="#2563eb" stroke-width="0.6" marker-start="url(#ks-dot)" />
+            <text x="558" y="30" class="ms-lbl-blue" font-size="11">rail callout</text>
+            <text x="530" y="114" text-anchor="middle" class="ms-lbl-muted" font-size="11">0.60px dot leader</text>
+          </svg>
+        </div>
+      </section>
+    </main>
+
+    <footer class="article-colophon-footer">
+      <div class="colophon-bar">
+        <span>Diagram Component Kit</span>
+        <span>Inter + JetBrains Mono · Cool Neutral</span>
+        <span>v4.0</span>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const SNIPPETS = {
+      stroke: `<line x1="16" y1="26" x2="140" y2="26" class="ms-sil" />\n<line x1="16" y1="64" x2="140" y2="64" class="ms-sil-blue" />\n<line x1="16" y1="102" x2="140" y2="102" class="ms-crease" />\n<line x1="16" y1="140" x2="140" y2="140" class="ms-guide" />`,
+      iso: `from iso_draw import IsoCamera, SvgScene, draw_iso_box, draw_iso_symbol_relief, exploded_z_levels\nscene = SvgScene(0, 0, "fig", "Exploded isometric slice", tier="L")\ncam = IsoCamera(ox=340, oy=262, scale=31.0)\nmid_z, top_z = exploded_z_levels(2, 4.6, base_z=0.42, clearance=0.68)\ndraw_iso_box(scene, cam, 0, 0, 0, 4.6, 4.6, 0.42, palette="neutral")\ndraw_iso_symbol_relief(scene, cam, "triangle", 1.8, 2.1, top_z, 0.24, 0.9, -12, palette="blueprint")\nscene.set_rails(left=90, right=560)\nscene.callout(cam.p(4.6, 0, top_z), "30 µm upper tier", side="right", y=80, tone="blue")\nscene.auto_center()`,
+    };
+    document.querySelectorAll('[data-copy]').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const text = SNIPPETS[btn.getAttribute('data-copy')] || '';
+        try {
+          await navigator.clipboard.writeText(text);
+          const prev = btn.textContent;
+          btn.textContent = 'Copied ✓';
+          btn.classList.add('is-active');
+          setTimeout(() => { btn.textContent = prev; btn.classList.remove('is-active'); }, 1400);
+        } catch (_) {
+          btn.textContent = 'See source';
+        }
+      });
+    });
+  </script>
+</body>
+</html>

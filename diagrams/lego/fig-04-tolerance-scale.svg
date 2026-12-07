@@ -1,0 +1,100 @@
+<svg class="ms-svg" viewBox="0 0 680 240" data-tier="S" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="True-scale comparison on one datum: the 2 micrometre steel-mold tolerance and 10 micrometre brick tolerance next to the cross-section of a 70 micrometre human hair.">
+  <defs>
+    <marker id="l4-dot" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.2" markerHeight="4.2"><circle cx="4" cy="4" r="2.2" fill="#687080" /></marker>
+    <marker id="l4-dot-ink" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.2" markerHeight="4.2"><circle cx="4" cy="4" r="2.2" fill="#565e6d" /></marker>
+    <marker id="l4-dot-blue" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.4" markerHeight="4.4"><circle cx="4" cy="4" r="2.3" fill="#2563eb" /></marker>
+    <marker id="l4-dot-defect" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.4" markerHeight="4.4"><circle cx="4" cy="4" r="2.3" fill="#b93815" /></marker>
+    <marker id="l4-arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#2563eb" /></marker>
+    <marker id="l4-arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#687080" /></marker>
+    <marker id="l4-arr-defect" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#b93815" /></marker>
+    <marker id="l4-tick-blue" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#2563eb" stroke-width="1" /></marker>
+    <marker id="l4-tick-muted" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#687080" stroke-width="1" /></marker>
+    <marker id="l4-tick-defect" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#b93815" stroke-width="1" /></marker>
+    <pattern id="l4-hatch-steel" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fbfcfd" /><line x1="0" y1="0" x2="0" y2="6" stroke="#cfd5e2" stroke-width="0.5" /></pattern>
+    <pattern id="l4-stipple-abs" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#f5f8ff" /><circle cx="1.8" cy="1.8" r="0.55" fill="#93b4e8" opacity="0.55" /><circle cx="5.2" cy="5.2" r="0.55" fill="#93b4e8" opacity="0.45" /></pattern>
+  </defs>
+  <g data-auto-center="true" transform="translate(10, -4.39)">
+  <g data-layer="substrate">
+    <line x1="60" y1="180" x2="600" y2="180" stroke="#11141a" stroke-width="1.25" stroke-linecap="round" />
+  </g>
+  <g data-layer="mid_relief">
+    <rect x="120" y="176" width="56" height="4" fill="#2563eb" stroke="none" />
+    <rect x="250" y="160" width="56" height="20" fill="#ddebfd" stroke="#2563eb" stroke-width="0.75" />
+    <circle cx="450" cy="110" r="70" fill="#f4f6f9" stroke="none" />
+    <circle cx="410" cy="160" r="0.44" fill="#94a3b8" opacity="0.55" />
+    <circle cx="420" cy="150" r="0.44" fill="#94a3b8" opacity="0.55" />
+    <circle cx="420" cy="160" r="0.53" fill="#94a3b8" opacity="0.55" />
+    <circle cx="430" cy="140" r="0.44" fill="#94a3b8" opacity="0.55" />
+    <circle cx="430" cy="150" r="0.53" fill="#94a3b8" opacity="0.55" />
+    <circle cx="430" cy="160" r="0.62" fill="#94a3b8" opacity="0.55" />
+    <circle cx="430" cy="170" r="0.71" fill="#94a3b8" opacity="0.55" />
+    <circle cx="440" cy="130" r="0.44" fill="#94a3b8" opacity="0.55" />
+    <circle cx="440" cy="140" r="0.53" fill="#94a3b8" opacity="0.55" />
+    <circle cx="440" cy="150" r="0.62" fill="#94a3b8" opacity="0.55" />
+    <circle cx="440" cy="160" r="0.71" fill="#94a3b8" opacity="0.55" />
+    <circle cx="440" cy="170" r="0.8" fill="#94a3b8" opacity="0.55" />
+    <circle cx="450" cy="120" r="0.44" fill="#94a3b8" opacity="0.55" />
+    <circle cx="450" cy="130" r="0.53" fill="#94a3b8" opacity="0.55" />
+    <circle cx="450" cy="140" r="0.62" fill="#94a3b8" opacity="0.55" />
+    <circle cx="450" cy="150" r="0.71" fill="#94a3b8" opacity="0.55" />
+    <circle cx="450" cy="160" r="0.8" fill="#94a3b8" opacity="0.55" />
+    <circle cx="450" cy="170" r="0.89" fill="#94a3b8" opacity="0.55" />
+    <circle cx="460" cy="110" r="0.44" fill="#94a3b8" opacity="0.55" />
+    <circle cx="460" cy="120" r="0.53" fill="#94a3b8" opacity="0.55" />
+    <circle cx="460" cy="130" r="0.62" fill="#94a3b8" opacity="0.55" />
+    <circle cx="460" cy="140" r="0.71" fill="#94a3b8" opacity="0.55" />
+    <circle cx="460" cy="150" r="0.8" fill="#94a3b8" opacity="0.55" />
+    <circle cx="460" cy="160" r="0.89" fill="#94a3b8" opacity="0.55" />
+    <circle cx="460" cy="170" r="0.97" fill="#94a3b8" opacity="0.55" />
+    <circle cx="470" cy="100" r="0.44" fill="#94a3b8" opacity="0.55" />
+    <circle cx="470" cy="110" r="0.53" fill="#94a3b8" opacity="0.55" />
+    <circle cx="470" cy="120" r="0.62" fill="#94a3b8" opacity="0.55" />
+    <circle cx="470" cy="130" r="0.71" fill="#94a3b8" opacity="0.55" />
+    <circle cx="470" cy="140" r="0.8" fill="#94a3b8" opacity="0.55" />
+    <circle cx="470" cy="150" r="0.89" fill="#94a3b8" opacity="0.55" />
+    <circle cx="470" cy="160" r="0.97" fill="#94a3b8" opacity="0.55" />
+    <circle cx="470" cy="170" r="1.06" fill="#94a3b8" opacity="0.55" />
+    <circle cx="480" cy="90" r="0.44" fill="#94a3b8" opacity="0.55" />
+    <circle cx="480" cy="100" r="0.53" fill="#94a3b8" opacity="0.55" />
+    <circle cx="480" cy="110" r="0.62" fill="#94a3b8" opacity="0.55" />
+    <circle cx="480" cy="120" r="0.71" fill="#94a3b8" opacity="0.55" />
+    <circle cx="480" cy="130" r="0.8" fill="#94a3b8" opacity="0.55" />
+    <circle cx="480" cy="140" r="0.89" fill="#94a3b8" opacity="0.55" />
+    <circle cx="480" cy="150" r="0.97" fill="#94a3b8" opacity="0.55" />
+    <circle cx="480" cy="160" r="1.06" fill="#94a3b8" opacity="0.55" />
+    <circle cx="490" cy="80" r="0.44" fill="#94a3b8" opacity="0.55" />
+    <circle cx="490" cy="90" r="0.53" fill="#94a3b8" opacity="0.55" />
+    <circle cx="490" cy="100" r="0.62" fill="#94a3b8" opacity="0.55" />
+    <circle cx="490" cy="110" r="0.71" fill="#94a3b8" opacity="0.55" />
+    <circle cx="490" cy="120" r="0.8" fill="#94a3b8" opacity="0.55" />
+    <circle cx="490" cy="130" r="0.89" fill="#94a3b8" opacity="0.55" />
+    <circle cx="490" cy="140" r="0.97" fill="#94a3b8" opacity="0.55" />
+    <circle cx="490" cy="150" r="1.06" fill="#94a3b8" opacity="0.55" />
+    <circle cx="490" cy="160" r="1.15" fill="#94a3b8" opacity="0.55" />
+    <circle cx="500" cy="70" r="0.44" fill="#94a3b8" opacity="0.55" />
+    <circle cx="500" cy="80" r="0.53" fill="#94a3b8" opacity="0.55" />
+    <circle cx="500" cy="90" r="0.62" fill="#94a3b8" opacity="0.55" />
+    <circle cx="500" cy="100" r="0.71" fill="#94a3b8" opacity="0.55" />
+    <circle cx="500" cy="110" r="0.8" fill="#94a3b8" opacity="0.55" />
+    <circle cx="500" cy="120" r="0.89" fill="#94a3b8" opacity="0.55" />
+    <circle cx="500" cy="130" r="0.97" fill="#94a3b8" opacity="0.55" />
+    <circle cx="500" cy="140" r="1.06" fill="#94a3b8" opacity="0.55" />
+    <circle cx="500" cy="150" r="1.15" fill="#94a3b8" opacity="0.55" />
+    <circle cx="510" cy="90" r="0.71" fill="#94a3b8" opacity="0.55" />
+    <circle cx="510" cy="100" r="0.8" fill="#94a3b8" opacity="0.55" />
+    <circle cx="510" cy="110" r="0.89" fill="#94a3b8" opacity="0.55" />
+    <circle cx="510" cy="120" r="0.97" fill="#94a3b8" opacity="0.55" />
+    <circle cx="510" cy="130" r="1.06" fill="#94a3b8" opacity="0.55" />
+    <circle cx="450" cy="110" r="70" fill="none" stroke="#11141a" stroke-width="1.25" />
+  </g>
+  <g data-layer="annotations">
+    <line x1="522.5" y1="180" x2="541.5" y2="180" stroke="#687080" stroke-width="0.5" data-role="dim-ext" />
+    <line x1="522.5" y1="40" x2="541.5" y2="40" stroke="#687080" stroke-width="0.5" data-role="dim-ext" />
+    <line x1="538" y1="180" x2="538" y2="40" stroke="#687080" stroke-width="0.75" marker-start="url(#l4-tick-muted)" marker-end="url(#l4-tick-muted)" data-role="dim" />
+    <text x="545" y="113.9" text-anchor="start" class="ms-lbl" data-role="dim-text">Ø 70 µm</text>
+    <text x="148" y="206" text-anchor="middle" class="ms-lbl-blue" data-role="label">±2 µm mold</text>
+    <text x="278" y="206" text-anchor="middle" class="ms-lbl-ink" data-role="label">±10 µm brick</text>
+    <text x="450" y="206" text-anchor="middle" class="ms-lbl-muted" data-role="label">human hair · 35× the mold spec</text>
+  </g>
+  </g>
+</svg>

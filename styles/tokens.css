@@ -1,0 +1,53 @@
+/* ==========================================================================
+   Blueprint Explainer Kit (v3) — Cool-Neutral Rounded Monograph Tokens (D x E)
+   Pure white paper, crisp cool-slate tonal surfaces matching cobalt blueprint
+   diagrams, soft rounded geometry, and one unified 700px alignment spine.
+   ========================================================================== */
+
+:root {
+  /* Pure Archival White Canvas + Cool-Neutral Tonal Surfaces */
+  --paper: #ffffff;
+  --surface-tint: #f4f6f9;
+  --surface-hover: #ebeff5;
+  --grid-line: rgba(17, 24, 39, 0.045); /* ultra-faint figure-only graph paper */
+
+  /* Cool Charcoal Ink Hierarchy (WCAG AA >= 4.5:1 on #FFFFFF) */
+  --ink: #11141a;
+  --ink-body: #272c36;
+  --ink-secondary: #565e6d;
+  --ink-muted: #687080;       /* 4.96:1 contrast on #FFFFFF */
+  --rule: #e5e8ef;
+  --rule-strong: #cfd5e2;
+
+  /* Surgical Blueprint Cobalt Accent */
+  --blueprint: #2563eb;       /* 5.17:1 contrast on #FFFFFF */
+  --blueprint-deep: #1d4ed8;
+  --blueprint-chip: rgba(37, 99, 235, 0.08);
+  --blueprint-chip-hover: rgba(37, 99, 235, 0.15);
+  --blueprint-pale: #f2f7ff;  /* lit isometric top plane */
+  --blueprint-wash: #ddebfd;  /* mid isometric left plane */
+  --blueprint-shade: #c2dbfd; /* shaded isometric right plane */
+
+  /* Cool-Neutral Isometric Planes */
+  --iso-top: #ffffff;
+  --iso-left: #f4f6f9;
+  --iso-right: #e5e8ef;
+
+  /* <= 2% Muted Physical Contrast (molten polymer / sidewall drag ONLY) */
+  --defect: #b93815;
+  --defect-wash: #fff4ed;
+
+  /* Clean 2-Typeface Pairing: Inter Sans + JetBrains Mono */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace;
+
+  /* Unified Single-Column Proportions & Soft Rounded Geometry */
+  --measure: 700px;
+  --figure-width: 700px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+  --shadow-soft: 0 1px 2px rgba(17, 20, 26, 0.05);
+  --shadow-popover: 0 12px 32px -8px rgba(17, 20, 26, 0.14), 0 2px 6px rgba(17, 20, 26, 0.05);
+}

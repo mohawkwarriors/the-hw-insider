@@ -1,0 +1,77 @@
+<svg class="ms-svg" viewBox="0 0 680 300" data-tier="M" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Elevation of the PlayStation 5 DualSense rear handle; a loupe magnifies the molded carpet of about 40,000 PlayStation symbols in two height tiers.">
+  <defs>
+    <marker id="f1-dot" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.2" markerHeight="4.2"><circle cx="4" cy="4" r="2.2" fill="#687080" /></marker>
+    <marker id="f1-dot-ink" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.2" markerHeight="4.2"><circle cx="4" cy="4" r="2.2" fill="#565e6d" /></marker>
+    <marker id="f1-dot-blue" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.4" markerHeight="4.4"><circle cx="4" cy="4" r="2.3" fill="#2563eb" /></marker>
+    <marker id="f1-dot-defect" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.4" markerHeight="4.4"><circle cx="4" cy="4" r="2.3" fill="#b93815" /></marker>
+    <marker id="f1-arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#2563eb" /></marker>
+    <marker id="f1-arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#687080" /></marker>
+    <marker id="f1-arr-defect" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#b93815" /></marker>
+    <marker id="f1-tick-blue" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#2563eb" stroke-width="1" /></marker>
+    <marker id="f1-tick-muted" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#687080" stroke-width="1" /></marker>
+    <marker id="f1-tick-defect" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#b93815" stroke-width="1" /></marker>
+    <pattern id="f1-hatch-steel" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fbfcfd" /><line x1="0" y1="0" x2="0" y2="6" stroke="#cfd5e2" stroke-width="0.5" /></pattern>
+    <pattern id="f1-stipple-abs" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#f5f8ff" /><circle cx="1.8" cy="1.8" r="0.55" fill="#93b4e8" opacity="0.55" /><circle cx="5.2" cy="5.2" r="0.55" fill="#93b4e8" opacity="0.45" /></pattern>
+    <pattern id="f1-grip-stipple" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="5" height="5" fill="#f2f7ff" /><circle cx="1.4" cy="1.4" r="0.55" fill="#2563eb" opacity="0.38" /><circle cx="3.9" cy="3.9" r="0.5" fill="#2563eb" opacity="0.26" /></pattern>
+  </defs>
+  <g data-layer="headings" transform="translate(3.34, 0)">
+    <text x="235.5" y="22" text-anchor="middle" class="ms-lbl-ink" data-role="heading">rear ABS handle</text>
+    <text x="457" y="22" text-anchor="middle" class="ms-lbl-blue" data-role="heading">under the loupe</text>
+  </g>
+  <g data-auto-center="true" transform="translate(3.34, -0.25)">
+  <g data-layer="substrate">
+    <path d="M 175.2,70.9 C 180.6,57.4 204,52.9 229.2,58.3 L 231,67.3" fill="#f4f6f9" stroke="#565e6d" stroke-width="0.75" stroke-linejoin="round" />
+    <path d="M 166.2,75.4 C 186,64.6 227.4,62.8 277.8,68.2 L 321,73.6 L 321,133 C 294,134.8 272.4,147.4 258,174.4 L 229.2,241 C 220.2,262.6 200.4,271.6 180.6,267.1 C 159.9,262.6 150,242.8 155.4,215.8 L 164.4,118.6 C 166.2,95.2 159,80.8 166.2,75.4 Z" fill="#ffffff" stroke="none" />
+    <path d="M 162.9,134.8 C 175.2,115 234.6,113.2 249.05,195.1 L 229.2,241 C 220.2,262.6 200.4,271.6 180.6,267.1 C 159.9,262.6 150,242.8 155.4,215.8 Z" fill="url(#f1-grip-stipple)" stroke="none" />
+    <path d="M 162.9,134.8 C 175.2,115 234.6,113.2 249.05,195.1" fill="none" stroke="#2563eb" stroke-width="0.5" stroke-dasharray="2.5 2" />
+  </g>
+  <g data-layer="cavity_interior">
+    <circle cx="457" cy="162" r="94" fill="none" stroke="#c2dbfd" stroke-width="0.5" />
+    <circle cx="457" cy="162" r="90" fill="#ffffff" stroke="none" />
+  </g>
+  <g data-layer="mid_relief">
+    <polygon points="427.31,92.06 436.72,102.51 422.97,105.43" fill="#f4f6f9" stroke="#94a3b8" stroke-width="0.75" stroke-linejoin="round" />
+    <path d="M 486.96,94.4 L 495.04,109.6 M 498.6,97.96 L 483.4,106.04" fill="none" stroke="#94a3b8" stroke-width="0.75" stroke-linecap="round" />
+    <polygon points="394.56,122.62 406.38,125.56 403.44,137.38 391.62,134.44" fill="#f4f6f9" stroke="#94a3b8" stroke-width="0.75" stroke-linejoin="round" />
+    <polygon points="465.78,120.37 468.22,134.22 455,129.41" fill="#f4f6f9" stroke="#94a3b8" stroke-width="0.75" stroke-linejoin="round" />
+    <circle cx="417" cy="158" r="6.67" fill="#f4f6f9" stroke="#94a3b8" stroke-width="0.75" />
+    <polygon points="469.47,153.82 481.18,150.47 484.53,162.18 472.82,165.53" fill="#f4f6f9" stroke="#94a3b8" stroke-width="0.75" stroke-linejoin="round" />
+    <path d="M 394.18,180.86 L 403.82,195.14 M 406.14,183.18 L 391.86,192.82" fill="none" stroke="#94a3b8" stroke-width="0.75" stroke-linecap="round" />
+    <circle cx="461" cy="188" r="6.67" fill="#f4f6f9" stroke="#94a3b8" stroke-width="0.75" />
+    <circle cx="521" cy="192" r="6.67" fill="#f4f6f9" stroke="#94a3b8" stroke-width="0.75" />
+    <path d="M 446.03,212.94 L 459.97,223.06 M 458.06,211.03 L 447.94,224.97" fill="none" stroke="#94a3b8" stroke-width="0.75" stroke-linecap="round" />
+    <polygon points="504.13,207.96 509.4,221 495.47,219.04" fill="#f4f6f9" stroke="#94a3b8" stroke-width="0.75" stroke-linejoin="round" />
+  </g>
+  <g data-layer="upper_relief">
+    <polygon points="453.95,93.06 465.94,90.95 468.05,102.94 456.06,105.05" fill="#f2f7ff" stroke="#2563eb" stroke-width="0.75" stroke-linejoin="round" />
+    <circle cx="431" cy="128" r="6.67" fill="#f2f7ff" stroke="#2563eb" stroke-width="0.75" />
+    <polygon points="491.04,122.12 500.81,132.24 487.16,135.64" fill="#f2f7ff" stroke="#2563eb" stroke-width="0.75" stroke-linejoin="round" />
+    <circle cx="519" cy="132" r="6.67" fill="#f2f7ff" stroke="#2563eb" stroke-width="0.75" />
+    <polygon points="389.51,150.28 392.43,164.03 379.06,159.69" fill="#f2f7ff" stroke="#2563eb" stroke-width="0.75" stroke-linejoin="round" />
+    <path d="M 442.56,150.62 L 451.44,165.38 M 454.38,153.56 L 439.62,162.44" fill="none" stroke="#2563eb" stroke-width="0.75" stroke-linecap="round" />
+    <path d="M 499.78,155.31 L 514.22,164.69 M 511.69,152.78 L 502.31,167.22" fill="none" stroke="#2563eb" stroke-width="0.75" stroke-linecap="round" />
+    <polygon points="425.94,181.03 437.97,182.94 436.06,194.97 424.03,193.06" fill="#f2f7ff" stroke="#2563eb" stroke-width="0.75" stroke-linejoin="round" />
+    <circle cx="491" cy="188" r="6.67" fill="#f2f7ff" stroke="#2563eb" stroke-width="0.75" />
+    <polygon points="420.49,210.28 430.94,219.69 417.57,224.03" fill="#f2f7ff" stroke="#2563eb" stroke-width="0.75" stroke-linejoin="round" />
+    <polygon points="472.31,212.78 484.22,215.31 481.69,227.22 469.78,224.69" fill="#f2f7ff" stroke="#2563eb" stroke-width="0.75" stroke-linejoin="round" />
+  </g>
+  <g data-layer="contours">
+    <path d="M 166.2,75.4 C 186,64.6 227.4,62.8 277.8,68.2 L 321,73.6 L 321,133 C 294,134.8 272.4,147.4 258,174.4 L 229.2,241 C 220.2,262.6 200.4,271.6 180.6,267.1 C 159.9,262.6 150,242.8 155.4,215.8 L 164.4,118.6 C 166.2,95.2 159,80.8 166.2,75.4 Z" fill="none" stroke="#11141a" stroke-width="1.25" stroke-linejoin="round" />
+    <line x1="192.94" y1="203.2" x2="440.12" y2="250.4" stroke="#2563eb" stroke-width="0.5" stroke-dasharray="3 2.5" />
+    <line x1="190.52" y1="182.35" x2="420.33" y2="79.81" stroke="#2563eb" stroke-width="0.5" stroke-dasharray="3 2.5" />
+    <circle cx="195" cy="192.4" r="11" fill="#ffffff" fill-opacity="0.55" stroke="#2563eb" stroke-width="0.75" />
+    <circle cx="195" cy="192.4" r="1.5" fill="#2563eb" />
+    <circle cx="457" cy="162" r="90" fill="none" stroke="#2563eb" stroke-width="1.25" />
+  </g>
+  <g data-layer="annotations">
+    <path d="M 191.4,98.8 L 129.6,98.8" fill="none" stroke="#565e6d" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#f1-dot-ink)" />
+    <text x="123.6" y="102.7" text-anchor="end" class="ms-lbl-ink" data-role="callout">rear ABS shell</text>
+    <path d="M 177,233.8 L 129.6,233.8" fill="none" stroke="#2563eb" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#f1-dot-blue)" />
+    <text x="123.6" y="237.7" text-anchor="end" class="ms-lbl-blue" data-role="callout">~40,000 icons</text>
+    <path d="M 525.67,132 L 571,132" fill="none" stroke="#2563eb" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#f1-dot-blue)" />
+    <text x="577" y="135.9" text-anchor="start" class="ms-lbl-blue" data-role="callout">30 µm tier</text>
+    <path d="M 527.67,192 L 571,192" fill="none" stroke="#687080" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#f1-dot)" />
+    <text x="577" y="195.9" text-anchor="start" class="ms-lbl" data-role="callout">15 µm tier</text>
+  </g>
+  </g>
+</svg>

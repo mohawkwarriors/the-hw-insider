@@ -1,0 +1,68 @@
+<svg class="ms-svg" viewBox="0 0 680 240" data-tier="S" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Elevation: two bricks separated by the deliberate 0.2 mm play gap (0.1 mm per side), and a 48 mm square grid where five 9.6 mm bricks equal six 8.0 mm studs and three 3.2 mm plates equal one brick.">
+  <defs>
+    <marker id="l3-dot" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.2" markerHeight="4.2"><circle cx="4" cy="4" r="2.2" fill="#687080" /></marker>
+    <marker id="l3-dot-ink" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.2" markerHeight="4.2"><circle cx="4" cy="4" r="2.2" fill="#565e6d" /></marker>
+    <marker id="l3-dot-blue" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.4" markerHeight="4.4"><circle cx="4" cy="4" r="2.3" fill="#2563eb" /></marker>
+    <marker id="l3-dot-defect" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="4.4" markerHeight="4.4"><circle cx="4" cy="4" r="2.3" fill="#b93815" /></marker>
+    <marker id="l3-arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#2563eb" /></marker>
+    <marker id="l3-arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#687080" /></marker>
+    <marker id="l3-arr-defect" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.2" markerHeight="5.2" orient="auto-start-reverse"><path d="M 1.5 2 L 8.5 5 L 1.5 8 z" fill="#b93815" /></marker>
+    <marker id="l3-tick-blue" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#2563eb" stroke-width="1" /></marker>
+    <marker id="l3-tick-muted" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#687080" stroke-width="1" /></marker>
+    <marker id="l3-tick-defect" viewBox="0 0 8 10" refX="4" refY="5" markerWidth="5.5" markerHeight="7.5" orient="auto"><line x1="4" y1="1.2" x2="4" y2="8.8" stroke="#b93815" stroke-width="1" /></marker>
+    <pattern id="l3-hatch-steel" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fbfcfd" /><line x1="0" y1="0" x2="0" y2="6" stroke="#cfd5e2" stroke-width="0.5" /></pattern>
+    <pattern id="l3-stipple-abs" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#f5f8ff" /><circle cx="1.8" cy="1.8" r="0.55" fill="#93b4e8" opacity="0.55" /><circle cx="5.2" cy="5.2" r="0.55" fill="#93b4e8" opacity="0.45" /></pattern>
+  </defs>
+  <g data-layer="headings" transform="translate(9.53, 0)">
+    <text x="129" y="22" text-anchor="middle" class="ms-lbl-ink" data-role="heading">0.2 mm play gap</text>
+    <text x="412" y="22" text-anchor="middle" class="ms-lbl-blue" data-role="heading">5 bricks = 6 studs</text>
+  </g>
+  <g data-auto-center="true" transform="translate(9.53, 0.61)">
+  <g data-layer="guides_back">
+    <rect x="118" y="110" width="22" height="84" fill="#2563eb" stroke="none" fill-opacity="0.08"/>
+    <line x1="129" y1="90" x2="129" y2="202" stroke="#94a3b8" stroke-width="0.5" stroke-dasharray="3 3"/>
+  </g>
+  <g data-layer="substrate">
+    <rect x="62" y="94" width="34" height="16" fill="#ffffff" stroke="#11141a" stroke-width="0.75" />
+    <rect x="40" y="110" width="78" height="84" fill="#f4f6f9" stroke="#11141a" stroke-width="1.25" />
+    <rect x="162" y="94" width="34" height="16" fill="#ffffff" stroke="#11141a" stroke-width="0.75" />
+    <rect x="140" y="110" width="78" height="84" fill="#f4f6f9" stroke="#11141a" stroke-width="1.25" />
+    <rect x="344.8" y="45" width="14.4" height="5" fill="#f2f7ff" stroke="#2563eb" stroke-width="0.75" />
+    <rect x="368.8" y="45" width="14.4" height="5" fill="#f2f7ff" stroke="#2563eb" stroke-width="0.75" />
+    <rect x="392.8" y="45" width="14.4" height="5" fill="#f2f7ff" stroke="#2563eb" stroke-width="0.75" />
+    <rect x="416.8" y="45" width="14.4" height="5" fill="#f2f7ff" stroke="#2563eb" stroke-width="0.75" />
+    <rect x="440.8" y="45" width="14.4" height="5" fill="#f2f7ff" stroke="#2563eb" stroke-width="0.75" />
+    <rect x="464.8" y="45" width="14.4" height="5" fill="#f2f7ff" stroke="#2563eb" stroke-width="0.75" />
+    <rect x="340" y="50" width="144" height="28.8" fill="#ddebfd" stroke="none" />
+    <rect x="340" y="78.8" width="144" height="115.2" fill="#ffffff" stroke="none" />
+  </g>
+  <g data-layer="mid_relief">
+    <line x1="340" y1="59.6" x2="484" y2="59.6" stroke="#2563eb" stroke-width="0.75" />
+    <line x1="340" y1="69.2" x2="484" y2="69.2" stroke="#2563eb" stroke-width="0.75" />
+    <line x1="340" y1="78.8" x2="484" y2="78.8" stroke="#565e6d" stroke-width="0.75" />
+    <line x1="340" y1="107.6" x2="484" y2="107.6" stroke="#565e6d" stroke-width="0.75" />
+    <line x1="340" y1="136.4" x2="484" y2="136.4" stroke="#565e6d" stroke-width="0.75" />
+    <line x1="340" y1="165.2" x2="484" y2="165.2" stroke="#565e6d" stroke-width="0.75" />
+  </g>
+  <g data-layer="contours">
+    <rect x="340" y="50" width="144" height="144" fill="none" stroke="#11141a" stroke-width="1.25" />
+  </g>
+  <g data-layer="annotations">
+    <line x1="118" y1="107.5" x2="118" y2="76.5" stroke="#2563eb" stroke-width="0.5" data-role="dim-ext" />
+    <line x1="140" y1="107.5" x2="140" y2="76.5" stroke="#2563eb" stroke-width="0.5" data-role="dim-ext" />
+    <line x1="118" y1="80" x2="140" y2="80" stroke="#2563eb" stroke-width="0.75" marker-start="url(#l3-tick-blue)" marker-end="url(#l3-tick-blue)" data-role="dim" />
+    <text x="129" y="73" text-anchor="middle" class="ms-lbl-blue" data-role="dim-text">0.2 mm (0.1 / side)</text>
+    <text x="129" y="221" text-anchor="middle" class="ms-lbl-muted" data-role="label">no bind on long walls</text>
+    <line x1="486.5" y1="50" x2="501.5" y2="50" stroke="#2563eb" stroke-width="0.5" data-role="dim-ext" />
+    <line x1="486.5" y1="194" x2="501.5" y2="194" stroke="#2563eb" stroke-width="0.5" data-role="dim-ext" />
+    <line x1="498" y1="50" x2="498" y2="194" stroke="#2563eb" stroke-width="0.75" marker-start="url(#l3-tick-blue)" marker-end="url(#l3-tick-blue)" data-role="dim" />
+    <text x="505" y="125.9" text-anchor="start" class="ms-lbl-blue" data-role="dim-text">5 × 9.6 = 48.0 mm</text>
+    <line x1="340" y1="196.5" x2="340" y2="209.5" stroke="#2563eb" stroke-width="0.5" data-role="dim-ext" />
+    <line x1="484" y1="196.5" x2="484" y2="209.5" stroke="#2563eb" stroke-width="0.5" data-role="dim-ext" />
+    <line x1="340" y1="206" x2="484" y2="206" stroke="#2563eb" stroke-width="0.75" marker-start="url(#l3-tick-blue)" marker-end="url(#l3-tick-blue)" data-role="dim" />
+    <text x="412" y="221" text-anchor="middle" class="ms-lbl-blue" data-role="dim-text">6 × 8.0 = 48.0 mm</text>
+    <path d="M 340,64.4 L 322,64.4" fill="none" stroke="#2563eb" stroke-width="0.6" data-role="leader" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#l3-dot-blue)" />
+    <text x="316" y="68.3" text-anchor="end" class="ms-lbl-blue" data-role="callout">3 × 3.2 mm</text>
+  </g>
+  </g>
+</svg>

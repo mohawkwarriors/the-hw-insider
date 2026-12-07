@@ -1,0 +1,44 @@
+# ==========================================================================
+# Blueprint Kit — Multi-Article Publication & Newsletter Configuration
+# Zero third-party dependencies (parsed directly by scripts/build_site.py)
+# ==========================================================================
+
+site:
+  title: The HW Insider
+  tagline: Weekly illustrated monographs on mechanical craft, precision tolerances, and how physical systems work.
+  base_url: https://the-hw-insider.pages.dev
+  language: en-us
+  copyright_year: 2026
+
+author:
+  name: Saahir Essa
+  role: Mechanical Product Design Engineer
+  bio: Mechanical engineer building hardware and writing weekly visual teardowns on tolerances, precision manufacturing, and physical systems.
+  portfolio_url: https://saahiressa.com
+  linkedin_url: ""
+  github_url: https://github.com/mohawkwarriors
+  email: ""
+
+subscribe:
+  provider: beehiiv
+  # Option A (fastest): Paste your Beehiiv Publication -> Subscribe Forms -> Embed iframe URL (e.g. https://embeds.beehiiv.com/...)
+  embed_src: ""
+  # Option B (recommended native style): Set your Beehiiv hosted subscribe URL (e.g. https://yourpub.beehiiv.com/subscribe)
+  subscribe_url: ""
+  # Option C: Direct POST endpoint if using a custom form handler
+  action_url: ""
+  cta_heading: One illustrated breakdown, every week.
+  cta_body: Deep visual teardowns of mechanisms, micron-scale manufacturing, and engineering trade-offs—straight to your inbox.
+  button_label: Subscribe
+
+sponsor_page:
+  enabled: true
+  show_in_nav: false
+  contact_email: hello@thehwinsider.com
+  audience_summary: Mechanical, industrial, embedded, and systems engineers sharing teardowns across teams and LinkedIn.
+  cadence: Weekly · 1 quiet primary slot per issue
+
+social:
+  og_enabled: true
+  carousel_enabled: false
+  handle: @thehwinsider
